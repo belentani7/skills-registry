@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Práctica vocabulario 15 · Skills Registry</title>
+  <meta name="description" content="Skills Registry — práctica interactiva de inglés." />
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html"><span>Lingua<strong>Aberta</strong></span></a>
+      <button class="hamburger" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav">
+        <a href="../index.html">Inicio</a>
+        <a href="../curso/index.html">Curso</a>
+        <a href="../alumno/dashboard.html">Mi progreso</a>
+        <a href="../docente/dashboard.html">Docente</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido"><section class="section"><div class="wrap narrow">
+      <h1>Práctica de vocabulario 15</h1>
+      <p class="lead">Colours</p>
+      <ul class="vocab">
+        <li><button class="speak" data-say="red">🔊</button><strong>red</strong><span class="es">rojo</span></li><li><button class="speak" data-say="blue">🔊</button><strong>blue</strong><span class="es">azul</span></li><li><button class="speak" data-say="green">🔊</button><strong>green</strong><span class="es">verde</span></li><li><button class="speak" data-say="yellow">🔊</button><strong>yellow</strong><span class="es">amarillo</span></li><li><button class="speak" data-say="black">🔊</button><strong>black</strong><span class="es">negro</span></li>
+      </ul>
+      <div class="quiz" id="quiz">
+        <fieldset class="q" data-answer="0"><legend>1. «Red» significa:</legend><label><input type="radio" name="q0" value="0"> rojo</label><label><input type="radio" name="q0" value="1"> azul</label><label><input type="radio" name="q0" value="2"> verde</label></fieldset><fieldset class="q" data-answer="0"><legend>2. «Blue» significa:</legend><label><input type="radio" name="q1" value="0"> azul</label><label><input type="radio" name="q1" value="1"> rojo</label><label><input type="radio" name="q1" value="2"> verde</label></fieldset><fieldset class="q" data-answer="0"><legend>3. What color ___ it?</legend><label><input type="radio" name="q2" value="0"> is</label><label><input type="radio" name="q2" value="1"> are</label><label><input type="radio" name="q2" value="2"> am</label></fieldset><fieldset class="q" data-answer="0"><legend>4. «Green» significa:</legend><label><input type="radio" name="q3" value="0"> verde</label><label><input type="radio" name="q3" value="1"> rojo</label><label><input type="radio" name="q3" value="2"> azul</label></fieldset><fieldset class="q" data-answer="0"><legend>5. «Yellow» significa:</legend><label><input type="radio" name="q4" value="0"> amarillo</label><label><input type="radio" name="q4" value="1"> rojo</label><label><input type="radio" name="q4" value="2"> azul</label></fieldset>
+        <button class="btn btn-primary" id="check-quiz">Comprobar</button>
+        <p class="score" id="quiz-score" aria-live="polite"></p>
+      </div>
+    </div></section></main>
+  <footer class="site-footer"><div class="wrap">© 2026 Skills Registry · MIT</div></footer>
+  <script src="../assets/js/app.js" defer></script>
+</body>
+</html>

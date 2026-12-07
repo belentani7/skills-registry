@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Lección 13: Comparatives · Lingua Aberta</title>
+  <title>Lección 13: Time · Lingua Aberta</title>
   <meta name="description" content="Curso de inglés interactivo de Lingua Aberta: lecciones que abren, enseñan y se practican." />
   <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="../assets/css/tokens.css" />
@@ -22,6 +22,8 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Principal"><a href="../index.html">Inicio</a><a href="../nosotros.html">Quiénes somos</a><a href="../propuesta.html">Propuesta</a><a href="../curso/index.html" aria-current="page">Curso</a><a href="../licencia.html">Licencia</a></nav>
+      <span class="xp" id="xp" title="Experiencia">XP 0</span>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
     </div>
   </header>
   <main id="contenido">
@@ -30,85 +32,108 @@
       <nav class="breadcrumb" aria-label="Ruta">
         <a href="../index.html">Inicio</a> ›
         <a href="index.html">Curso</a> ›
-        <span>A2</span> ›
+        <span>A1</span> ›
         <span aria-current="page">Lección 13</span>
       </nav>
-      <p class="eyebrow">A2 · Básico</p>
-      <h1>Comparatives</h1>
-      <p class="objective"><strong>Objetivo:</strong> Comparar personas, lugares y cosas.</p>
-
+      <p class="eyebrow">A1 · Principiante</p>
+      <h1>Time</h1>
+      <p class="objective"><strong>Objetivo:</strong> Decir la hora y las fechas.</p>
       <h2>Vocabulario</h2>
       <ul class="vocab">
         
           <li>
-            <button type="button" class="speak" data-say="big" aria-label="Escuchar big">🔊</button>
-            <strong>big</strong>
-            <span class="pt">grande</span>
-            <span class="es">grande</span>
+            <button type="button" class="speak" data-say="o&#39;clock" aria-label="Escuchar o&#39;clock">🔊</button>
+            <strong>o&#39;clock</strong>
+            <span class="pt">em ponto</span>
+            <span class="es">en punto</span>
           </li>
           <li>
-            <button type="button" class="speak" data-say="small" aria-label="Escuchar small">🔊</button>
-            <strong>small</strong>
-            <span class="pt">pequeno</span>
-            <span class="es">pequeño</span>
+            <button type="button" class="speak" data-say="half past" aria-label="Escuchar half past">🔊</button>
+            <strong>half past</strong>
+            <span class="pt">meia</span>
+            <span class="es">y media</span>
           </li>
           <li>
-            <button type="button" class="speak" data-say="expensive" aria-label="Escuchar expensive">🔊</button>
-            <strong>expensive</strong>
-            <span class="pt">caro</span>
-            <span class="es">caro</span>
+            <button type="button" class="speak" data-say="quarter" aria-label="Escuchar quarter">🔊</button>
+            <strong>quarter</strong>
+            <span class="pt">quarto</span>
+            <span class="es">cuarto</span>
           </li>
           <li>
-            <button type="button" class="speak" data-say="than" aria-label="Escuchar than">🔊</button>
-            <strong>than</strong>
-            <span class="pt">que</span>
-            <span class="es">que</span>
+            <button type="button" class="speak" data-say="date" aria-label="Escuchar date">🔊</button>
+            <strong>date</strong>
+            <span class="pt">data</span>
+            <span class="es">fecha</span>
+          </li>
+          <li>
+            <button type="button" class="speak" data-say="morning" aria-label="Escuchar morning">🔊</button>
+            <strong>morning</strong>
+            <span class="pt">manhã</span>
+            <span class="es">mañana</span>
           </li>
       </ul>
-
       <h2>Gramática</h2>
-      <div class="grammar"><h3>Regla</h3><p>big → bigger, small → smaller; expensive → more expensive.</p></div><div class="grammar"><h3>Estructura</h3><p>A is bigger than B.</p></div>
-
+      <div class="grammar"><h3>Hora</h3><p>It is half past nine. It is a quarter to ten.</p></div><div class="grammar"><h3>Fecha</h3><p>It is the 6th of December.</p></div>
       <h2>Ejemplos</h2>
-      <ul class="examples"><li>My city is bigger than my village.</li><li>This book is more expensive than that one.</li></ul>
-
+      <ul class="examples"><li>It is half past eight.</li><li>My birthday is on the 3rd of May.</li><li>It is a quarter to ten.</li></ul>
       <h2>Diálogo</h2>
       <div class="dialogue">
-        <p><span class="who">A</span> Which city is bigger?</p><p><span class="who">B</span> London is bigger than Oxford.</p><p><span class="who">A</span> Is it more expensive?</p><p><span class="who">B</span> Yes, it is.</p>
+        <p><span class="who">A</span> What time is it?</p><p><span class="who">B</span> It is half past nine.</p><p><span class="who">A</span> What is the date today?</p><p><span class="who">B</span> It is the 6th of December.</p>
       </div>
-
       <h2>Pon a prueba lo aprendido</h2>
       <div class="quiz" id="quiz">
         
           <fieldset class="q" data-answer="0">
-            <legend>1. Comparativo de big:</legend>
-            <label><input type="radio" name="q0" value="0" aria-label="bigger" /> bigger</label><label><input type="radio" name="q0" value="1" aria-label="more big" /> more big</label><label><input type="radio" name="q0" value="2" aria-label="biggest" /> biggest</label>
-            <p class="why" hidden>big → bigger.</p>
+            <legend>1. «Half past nine» son las:</legend>
+            <label><input type="radio" name="q0" value="0" /> 9:30</label><label><input type="radio" name="q0" value="1" /> 9:00</label><label><input type="radio" name="q0" value="2" /> 10:30</label>
+            <p class="why" hidden>Half past = y media.</p>
           </fieldset>
           <fieldset class="q" data-answer="0">
-            <legend>2. Comparativo de expensive:</legend>
-            <label><input type="radio" name="q1" value="0" aria-label="more expensive" /> more expensive</label><label><input type="radio" name="q1" value="1" aria-label="expensiver" /> expensiver</label><label><input type="radio" name="q1" value="2" aria-label="most expensive" /> most expensive</label>
-            <p class="why" hidden>Larga → more.</p>
+            <legend>2. «Quarter to ten» son las:</legend>
+            <label><input type="radio" name="q1" value="0" /> 9:45</label><label><input type="radio" name="q1" value="1" /> 10:15</label><label><input type="radio" name="q1" value="2" /> 9:15</label>
+            <p class="why" hidden>Quarter to = menos cuarto.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>3. «O&#39;clock» significa:</legend>
+            <label><input type="radio" name="q2" value="0" /> en punto</label><label><input type="radio" name="q2" value="1" /> y media</label><label><input type="radio" name="q2" value="2" /> menos cuarto</label>
+            <p class="why" hidden>O&#39;clock = en punto.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>4. Completa: It is half ___ eight.</legend>
+            <label><input type="radio" name="q3" value="0" /> past</label><label><input type="radio" name="q3" value="1" /> to</label><label><input type="radio" name="q3" value="2" /> at</label>
+            <p class="why" hidden>half past.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>5. «Date» significa:</legend>
+            <label><input type="radio" name="q4" value="0" /> fecha</label><label><input type="radio" name="q4" value="1" /> hora</label><label><input type="radio" name="q4" value="2" /> día</label>
+            <p class="why" hidden>Date = fecha.</p>
           </fieldset>
         <button type="button" class="btn btn-primary" id="check-quiz">Comprobar respuestas</button>
         <p class="score" id="quiz-score" role="status" aria-live="polite"></p>
       </div>
-
       <div class="fill" id="fill">
         
-          <div class="fill-item" data-answer="than">
-            <label>1. Completa: She is taller ___ me.</label>
+          <div class="fill-item" data-answer="date">
+            <label>1. Escribe «fecha» en inglés.</label>
             <input type="text" autocomplete="off" aria-label="Respuesta 1" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
+          <div class="fill-item" data-answer="morning">
+            <label>2. Escribe «mañana» en inglés.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 2" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
+          <div class="fill-item" data-answer="o&#39;clock">
+            <label>3. Escribe «en punto» en inglés.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 3" />
             <p class="fb" role="status" aria-live="polite"></p>
           </div>
         <button type="button" class="btn btn-primary" id="check-fill">Corregir</button>
       </div>
-
       <div class="complete">
         <button type="button" class="btn btn-complete" id="mark-complete">Marcar lección como completada</button>
         <p id="complete-status" role="status" aria-live="polite"></p>
       </div>
-
       <nav class="pager" aria-label="Navegación de lecciones">
         <a class="btn btn-ghost" href="leccion-12.html">← Lección 12</a>
         <a class="btn btn-ghost" href="index.html">Índice</a>
@@ -122,7 +147,7 @@
     <div class="wrap footer-grid">
       <div>
         <img src="../assets/img/logo.svg" alt="" width="28" height="28" class="footer-logo" />
-        <p>Lingua Aberta — plataforma abierta y gratuita para aprender una lengua desde cero.</p>
+        <p>Lingua Aberta — Plataforma abierta y gratuita para aprender una lengua desde cero.</p>
       </div>
       <div>
         <h3>Legal</h3>

@@ -5,23 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Curso de inglés · Lingua Aberta</title>
   <meta name="description" content="Curso de inglés interactivo de Lingua Aberta: lecciones que abren, enseñan y se practican." />
-  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="../assets/css/tokens.css" />
-  <link rel="stylesheet" href="../assets/css/site.css" />
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
+  <link rel="stylesheet" href="assets/css/site.css" />
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
   
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="../index.html" aria-label="Lingua Aberta, inicio">
-        <img src="../assets/img/logo.svg" alt="" width="36" height="36" />
+      <a class="brand" href="index.html" aria-label="Lingua Aberta, inicio">
+        <img src="assets/img/logo.svg" alt="" width="36" height="36" />
         <span>Lingua<strong>Aberta</strong></span>
       </a>
       <button class="hamburger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú">
         <span></span><span></span><span></span>
       </button>
-      <nav id="site-nav" class="site-nav" aria-label="Principal"><a href="../index.html">Inicio</a><a href="../nosotros.html">Quiénes somos</a><a href="../propuesta.html">Propuesta</a><a href="../curso/index.html" aria-current="page">Curso</a><a href="../licencia.html">Licencia</a></nav>
+      <nav id="site-nav" class="site-nav" aria-label="Principal"><a href="index.html">Inicio</a><a href="nosotros.html">Quiénes somos</a><a href="propuesta.html">Propuesta</a><a href="curso/index.html" aria-current="page">Curso</a><a href="licencia.html">Licencia</a></nav>
+      <span class="xp" id="xp" title="Experiencia">XP 0</span>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
     </div>
   </header>
   <main id="contenido">
@@ -29,7 +31,12 @@
     <div class="wrap">
       <p class="eyebrow">Curso completo</p>
       <h1>Elige una lección y empieza</h1>
-      <p class="lead">24 lecciones en 3 niveles. Cada tarjeta abre una lección real con ejercicios.</p>
+      <p class="lead">54 lecciones en 6 niveles. Cada tarjeta abre una lección real con ejercicios.</p>
+      <input id="lesson-search" class="search" type="search" placeholder="Buscar lección…" aria-label="Buscar lección" />
+      <div class="progress" role="group" aria-label="Progreso del curso">
+        <div class="bar"><i id="progress-fill"></i></div>
+        <span id="progress-text">0 de 54</span>
+      </div>
       
         <section class="level-block" id="A1">
           <h2>A1 · Principiante</h2>
@@ -75,50 +82,155 @@
                 <span class="lesson-title">Daily routine</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
+              <a class="lesson-card" href="leccion-09.html">
+                <span class="lesson-n">9</span>
+                <span class="lesson-title">Family</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-10.html">
+                <span class="lesson-n">10</span>
+                <span class="lesson-title">House</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-11.html">
+                <span class="lesson-n">11</span>
+                <span class="lesson-title">Food</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-12.html">
+                <span class="lesson-n">12</span>
+                <span class="lesson-title">Clothes</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-13.html">
+                <span class="lesson-n">13</span>
+                <span class="lesson-title">Time</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-14.html">
+                <span class="lesson-n">14</span>
+                <span class="lesson-title">Weather</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-15.html">
+                <span class="lesson-n">15</span>
+                <span class="lesson-title">Colours</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-16.html">
+                <span class="lesson-n">16</span>
+                <span class="lesson-title">Animals</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-17.html">
+                <span class="lesson-n">17</span>
+                <span class="lesson-title">Sports</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-18.html">
+                <span class="lesson-n">18</span>
+                <span class="lesson-title">Transport</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-19.html">
+                <span class="lesson-n">19</span>
+                <span class="lesson-title">Review A1</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
           </div>
         </section>
         <section class="level-block" id="A2">
           <h2>A2 · Básico</h2>
           <div class="lesson-grid">
             
-              <a class="lesson-card" href="leccion-09.html">
-                <span class="lesson-n">9</span>
+              <a class="lesson-card" href="leccion-20.html">
+                <span class="lesson-n">20</span>
                 <span class="lesson-title">Past simple: was / were</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-10.html">
-                <span class="lesson-n">10</span>
+              <a class="lesson-card" href="leccion-21.html">
+                <span class="lesson-n">21</span>
                 <span class="lesson-title">Past simple: regular verbs</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-11.html">
-                <span class="lesson-n">11</span>
+              <a class="lesson-card" href="leccion-22.html">
+                <span class="lesson-n">22</span>
+                <span class="lesson-title">Past simple: irregular verbs</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-23.html">
+                <span class="lesson-n">23</span>
                 <span class="lesson-title">Present continuous</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-12.html">
-                <span class="lesson-n">12</span>
+              <a class="lesson-card" href="leccion-24.html">
+                <span class="lesson-n">24</span>
                 <span class="lesson-title">Future: going to</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-13.html">
-                <span class="lesson-n">13</span>
+              <a class="lesson-card" href="leccion-25.html">
+                <span class="lesson-n">25</span>
                 <span class="lesson-title">Comparatives</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-14.html">
-                <span class="lesson-n">14</span>
+              <a class="lesson-card" href="leccion-26.html">
+                <span class="lesson-n">26</span>
                 <span class="lesson-title">Food and drink</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-15.html">
-                <span class="lesson-n">15</span>
+              <a class="lesson-card" href="leccion-27.html">
+                <span class="lesson-n">27</span>
                 <span class="lesson-title">Directions</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-16.html">
-                <span class="lesson-n">16</span>
+              <a class="lesson-card" href="leccion-28.html">
+                <span class="lesson-n">28</span>
                 <span class="lesson-title">Time and dates</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-29.html">
+                <span class="lesson-n">29</span>
+                <span class="lesson-title">Present perfect</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-30.html">
+                <span class="lesson-n">30</span>
+                <span class="lesson-title">First conditional</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-31.html">
+                <span class="lesson-n">31</span>
+                <span class="lesson-title">Second conditional</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-32.html">
+                <span class="lesson-n">32</span>
+                <span class="lesson-title">Passive voice</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-33.html">
+                <span class="lesson-n">33</span>
+                <span class="lesson-title">Reported speech</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-34.html">
+                <span class="lesson-n">34</span>
+                <span class="lesson-title">Relative clauses</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-35.html">
+                <span class="lesson-n">35</span>
+                <span class="lesson-title">Modals of deduction</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-36.html">
+                <span class="lesson-n">36</span>
+                <span class="lesson-title">Writing an email</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-37.html">
+                <span class="lesson-n">37</span>
+                <span class="lesson-title">Review A2</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
           </div>
@@ -127,46 +239,109 @@
           <h2>B1 · Intermedio</h2>
           <div class="lesson-grid">
             
-              <a class="lesson-card" href="leccion-17.html">
-                <span class="lesson-n">17</span>
+              <a class="lesson-card" href="leccion-38.html">
+                <span class="lesson-n">38</span>
                 <span class="lesson-title">Present perfect</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-18.html">
-                <span class="lesson-n">18</span>
+              <a class="lesson-card" href="leccion-39.html">
+                <span class="lesson-n">39</span>
                 <span class="lesson-title">First conditional</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-19.html">
-                <span class="lesson-n">19</span>
+              <a class="lesson-card" href="leccion-40.html">
+                <span class="lesson-n">40</span>
                 <span class="lesson-title">Second conditional</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-20.html">
-                <span class="lesson-n">20</span>
+              <a class="lesson-card" href="leccion-41.html">
+                <span class="lesson-n">41</span>
                 <span class="lesson-title">Passive voice</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-21.html">
-                <span class="lesson-n">21</span>
+              <a class="lesson-card" href="leccion-42.html">
+                <span class="lesson-n">42</span>
                 <span class="lesson-title">Reported speech</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-22.html">
-                <span class="lesson-n">22</span>
+              <a class="lesson-card" href="leccion-43.html">
+                <span class="lesson-n">43</span>
                 <span class="lesson-title">Relative clauses</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-23.html">
-                <span class="lesson-n">23</span>
+              <a class="lesson-card" href="leccion-44.html">
+                <span class="lesson-n">44</span>
                 <span class="lesson-title">Modals of deduction</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
-              <a class="lesson-card" href="leccion-24.html">
-                <span class="lesson-n">24</span>
+              <a class="lesson-card" href="leccion-45.html">
+                <span class="lesson-n">45</span>
                 <span class="lesson-title">Writing an email</span>
                 <span class="lesson-go">Abrir →</span>
               </a>
+              <a class="lesson-card" href="leccion-46.html">
+                <span class="lesson-n">46</span>
+                <span class="lesson-title">Phrasal verbs</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-47.html">
+                <span class="lesson-n">47</span>
+                <span class="lesson-title">Wish / if only</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-48.html">
+                <span class="lesson-n">48</span>
+                <span class="lesson-title">Used to</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-49.html">
+                <span class="lesson-n">49</span>
+                <span class="lesson-title">Get used to</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-50.html">
+                <span class="lesson-n">50</span>
+                <span class="lesson-title">Causative</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-51.html">
+                <span class="lesson-n">51</span>
+                <span class="lesson-title">Discourse markers</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-52.html">
+                <span class="lesson-n">52</span>
+                <span class="lesson-title">Academic vocabulary</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-53.html">
+                <span class="lesson-n">53</span>
+                <span class="lesson-title">Exam skills</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+              <a class="lesson-card" href="leccion-54.html">
+                <span class="lesson-n">54</span>
+                <span class="lesson-title">Review B1</span>
+                <span class="lesson-go">Abrir →</span>
+              </a>
+          </div>
+        </section>
+        <section class="level-block" id="B2">
+          <h2>B2 · Intermedio Alto</h2>
+          <div class="lesson-grid">
+            
+          </div>
+        </section>
+        <section class="level-block" id="C1">
+          <h2>C1 · Avanzado</h2>
+          <div class="lesson-grid">
+            
+          </div>
+        </section>
+        <section class="level-block" id="C2">
+          <h2>C2 · Maestría</h2>
+          <div class="lesson-grid">
+            
           </div>
         </section>
     </div>
@@ -175,23 +350,23 @@
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div>
-        <img src="../assets/img/logo.svg" alt="" width="28" height="28" class="footer-logo" />
-        <p>Lingua Aberta — plataforma abierta y gratuita para aprender una lengua desde cero.</p>
+        <img src="assets/img/logo.svg" alt="" width="28" height="28" class="footer-logo" />
+        <p>Lingua Aberta — Plataforma abierta y gratuita para aprender una lengua desde cero.</p>
       </div>
       <div>
         <h3>Legal</h3>
-        <a href="../licencia.html">Licencia MIT</a>
-        <a href="../aviso-legal.html">Aviso legal</a>
-        <a href="../privacidad.html">Privacidad</a>
+        <a href="licencia.html">Licencia MIT</a>
+        <a href="aviso-legal.html">Aviso legal</a>
+        <a href="privacidad.html">Privacidad</a>
       </div>
       <div>
         <h3>Curso</h3>
-        <a href="../curso/index.html">Todos los niveles</a>
-        <a href="../curso/leccion-01.html">Empezar por la lección 1</a>
+        <a href="curso/index.html">Todos los niveles</a>
+        <a href="curso/leccion-01.html">Empezar por la lección 1</a>
       </div>
     </div>
     <div class="wrap footer-bottom">© 2026 Lingua Aberta · Contenido bajo MIT</div>
   </footer>
-  <script src="../assets/js/app.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
 </body>
 </html>

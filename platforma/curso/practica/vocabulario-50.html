@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Práctica vocabulario 50 · Skills Registry</title>
+  <meta name="description" content="Skills Registry — práctica interactiva de inglés." />
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html"><span>Lingua<strong>Aberta</strong></span></a>
+      <button class="hamburger" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav">
+        <a href="../index.html">Inicio</a>
+        <a href="../curso/index.html">Curso</a>
+        <a href="../alumno/dashboard.html">Mi progreso</a>
+        <a href="../docente/dashboard.html">Docente</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido"><section class="section"><div class="wrap narrow">
+      <h1>Práctica de vocabulario 50</h1>
+      <p class="lead">Causative</p>
+      <ul class="vocab">
+        <li><button class="speak" data-say="have">🔊</button><strong>have</strong><span class="es">tener</span></li><li><button class="speak" data-say="make">🔊</button><strong>make</strong><span class="es">hacer</span></li><li><button class="speak" data-say="let">🔊</button><strong>let</strong><span class="es">dejar</span></li><li><button class="speak" data-say="get">🔊</button><strong>get</strong><span class="es">conseguir</span></li><li><button class="speak" data-say="service">🔊</button><strong>service</strong><span class="es">servicio</span></li>
+      </ul>
+      <div class="quiz" id="quiz">
+        <fieldset class="q" data-answer="0"><legend>1. I had my car ___.</legend><label><input type="radio" name="q0" value="0"> repaired</label><label><input type="radio" name="q0" value="1"> repair</label><label><input type="radio" name="q0" value="2"> repairing</label></fieldset><fieldset class="q" data-answer="0"><legend>2. «Make somebody do»:</legend><label><input type="radio" name="q1" value="0"> make me laugh</label><label><input type="radio" name="q1" value="1"> make me to laugh</label><label><input type="radio" name="q1" value="2"> make me laughing</label></fieldset><fieldset class="q" data-answer="0"><legend>3. «Let somebody do»:</legend><label><input type="radio" name="q2" value="0"> let me go</label><label><input type="radio" name="q2" value="1"> let me to go</label><label><input type="radio" name="q2" value="2"> let me going</label></fieldset><fieldset class="q" data-answer="0"><legend>4. She had her hair ___.</legend><label><input type="radio" name="q3" value="0"> cut</label><label><input type="radio" name="q3" value="1"> cutted</label><label><input type="radio" name="q3" value="2"> cutting</label></fieldset><fieldset class="q" data-answer="0"><legend>5. «Causative» describe:</legend><label><input type="radio" name="q4" value="0"> acciones causadas</label><label><input type="radio" name="q4" value="1"> pasado</label><label><input type="radio" name="q4" value="2"> futuro</label></fieldset>
+        <button class="btn btn-primary" id="check-quiz">Comprobar</button>
+        <p class="score" id="quiz-score" aria-live="polite"></p>
+      </div>
+    </div></section></main>
+  <footer class="site-footer"><div class="wrap">© 2026 Skills Registry · MIT</div></footer>
+  <script src="../assets/js/app.js" defer></script>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Lección 14: Food and drink · Lingua Aberta</title>
+  <title>Lección 14: Weather · Lingua Aberta</title>
   <meta name="description" content="Curso de inglés interactivo de Lingua Aberta: lecciones que abren, enseñan y se practican." />
   <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="../assets/css/tokens.css" />
@@ -22,6 +22,8 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Principal"><a href="../index.html">Inicio</a><a href="../nosotros.html">Quiénes somos</a><a href="../propuesta.html">Propuesta</a><a href="../curso/index.html" aria-current="page">Curso</a><a href="../licencia.html">Licencia</a></nav>
+      <span class="xp" id="xp" title="Experiencia">XP 0</span>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
     </div>
   </header>
   <main id="contenido">
@@ -30,85 +32,108 @@
       <nav class="breadcrumb" aria-label="Ruta">
         <a href="../index.html">Inicio</a> ›
         <a href="index.html">Curso</a> ›
-        <span>A2</span> ›
+        <span>A1</span> ›
         <span aria-current="page">Lección 14</span>
       </nav>
-      <p class="eyebrow">A2 · Básico</p>
-      <h1>Food and drink</h1>
-      <p class="objective"><strong>Objetivo:</strong> Pedir comida y bebida con cortesía.</p>
-
+      <p class="eyebrow">A1 · Principiante</p>
+      <h1>Weather</h1>
+      <p class="objective"><strong>Objetivo:</strong> Hablar del clima y la temperatura.</p>
       <h2>Vocabulario</h2>
       <ul class="vocab">
         
           <li>
-            <button type="button" class="speak" data-say="water" aria-label="Escuchar water">🔊</button>
-            <strong>water</strong>
-            <span class="pt">água</span>
-            <span class="es">agua</span>
+            <button type="button" class="speak" data-say="sun" aria-label="Escuchar sun">🔊</button>
+            <strong>sun</strong>
+            <span class="pt">sol</span>
+            <span class="es">sol</span>
           </li>
           <li>
-            <button type="button" class="speak" data-say="bread" aria-label="Escuchar bread">🔊</button>
-            <strong>bread</strong>
-            <span class="pt">pão</span>
-            <span class="es">pan</span>
+            <button type="button" class="speak" data-say="rain" aria-label="Escuchar rain">🔊</button>
+            <strong>rain</strong>
+            <span class="pt">chuva</span>
+            <span class="es">lluvia</span>
           </li>
           <li>
-            <button type="button" class="speak" data-say="coffee" aria-label="Escuchar coffee">🔊</button>
-            <strong>coffee</strong>
-            <span class="pt">café</span>
-            <span class="es">café</span>
+            <button type="button" class="speak" data-say="cold" aria-label="Escuchar cold">🔊</button>
+            <strong>cold</strong>
+            <span class="pt">frio</span>
+            <span class="es">frío</span>
           </li>
           <li>
-            <button type="button" class="speak" data-say="bill" aria-label="Escuchar bill">🔊</button>
-            <strong>bill</strong>
-            <span class="pt">conta</span>
-            <span class="es">cuenta</span>
+            <button type="button" class="speak" data-say="hot" aria-label="Escuchar hot">🔊</button>
+            <strong>hot</strong>
+            <span class="pt">calor</span>
+            <span class="es">calor</span>
+          </li>
+          <li>
+            <button type="button" class="speak" data-say="snow" aria-label="Escuchar snow">🔊</button>
+            <strong>snow</strong>
+            <span class="pt">neve</span>
+            <span class="es">nieve</span>
           </li>
       </ul>
-
       <h2>Gramática</h2>
-      <div class="grammar"><h3>Count / uncount</h3><p>an apple, two apples; some water, some bread.</p></div><div class="grammar"><h3>Pedir</h3><p>I would like a coffee, please.</p></div>
-
+      <div class="grammar"><h3>It is + adjetivo</h3><p>It is sunny. It is cold.</p></div><div class="grammar"><h3>What is the weather like?</h3><p>What is the weather like? — It is rainy.</p></div>
       <h2>Ejemplos</h2>
-      <ul class="examples"><li>I would like some water.</li><li>Can I have the bill, please?</li></ul>
-
+      <ul class="examples"><li>It is sunny today.</li><li>It is very cold.</li><li>What is the weather like?</li></ul>
       <h2>Diálogo</h2>
       <div class="dialogue">
-        <p><span class="who">A</span> Good morning. What would you like?</p><p><span class="who">B</span> I would like a coffee and some bread.</p><p><span class="who">A</span> Anything else?</p><p><span class="who">B</span> No, thank you. The bill, please.</p>
+        <p><span class="who">A</span> What is the weather like?</p><p><span class="who">B</span> It is rainy and cold.</p><p><span class="who">A</span> Is it going to snow?</p><p><span class="who">B</span> No, it is going to be sunny.</p>
       </div>
-
       <h2>Pon a prueba lo aprendido</h2>
       <div class="quiz" id="quiz">
         
           <fieldset class="q" data-answer="0">
-            <legend>1. «Bill» significa:</legend>
-            <label><input type="radio" name="q0" value="0" aria-label="cuenta" /> cuenta</label><label><input type="radio" name="q0" value="1" aria-label="café" /> café</label><label><input type="radio" name="q0" value="2" aria-label="pan" /> pan</label>
-            <p class="why" hidden>Bill = cuenta.</p>
+            <legend>1. «Sun» significa:</legend>
+            <label><input type="radio" name="q0" value="0" /> sol</label><label><input type="radio" name="q0" value="1" /> lluvia</label><label><input type="radio" name="q0" value="2" /> nieve</label>
+            <p class="why" hidden>Sun = sol.</p>
           </fieldset>
           <fieldset class="q" data-answer="0">
-            <legend>2. Elige correcto:</legend>
-            <label><input type="radio" name="q1" value="0" aria-label="some water" /> some water</label><label><input type="radio" name="q1" value="1" aria-label="a water" /> a water</label><label><input type="radio" name="q1" value="2" aria-label="an water" /> an water</label>
-            <p class="why" hidden>Incontable → some.</p>
+            <legend>2. «Cold» significa:</legend>
+            <label><input type="radio" name="q1" value="0" /> frío</label><label><input type="radio" name="q1" value="1" /> calor</label><label><input type="radio" name="q1" value="2" /> sol</label>
+            <p class="why" hidden>Cold = frío.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>3. It ___ sunny.</legend>
+            <label><input type="radio" name="q2" value="0" /> is</label><label><input type="radio" name="q2" value="1" /> are</label><label><input type="radio" name="q2" value="2" /> am</label>
+            <p class="why" hidden>It → is.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>4. «Rain» significa:</legend>
+            <label><input type="radio" name="q3" value="0" /> lluvia</label><label><input type="radio" name="q3" value="1" /> sol</label><label><input type="radio" name="q3" value="2" /> nieve</label>
+            <p class="why" hidden>Rain = lluvia.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>5. «Hot» significa:</legend>
+            <label><input type="radio" name="q4" value="0" /> calor</label><label><input type="radio" name="q4" value="1" /> frío</label><label><input type="radio" name="q4" value="2" /> lluvia</label>
+            <p class="why" hidden>Hot = calor.</p>
           </fieldset>
         <button type="button" class="btn btn-primary" id="check-quiz">Comprobar respuestas</button>
         <p class="score" id="quiz-score" role="status" aria-live="polite"></p>
       </div>
-
       <div class="fill" id="fill">
         
-          <div class="fill-item" data-answer="water">
-            <label>1. Escribe «agua» en inglés.</label>
+          <div class="fill-item" data-answer="sun">
+            <label>1. Escribe «sol» en inglés.</label>
             <input type="text" autocomplete="off" aria-label="Respuesta 1" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
+          <div class="fill-item" data-answer="rain">
+            <label>2. Escribe «lluvia» en inglés.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 2" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
+          <div class="fill-item" data-answer="cold">
+            <label>3. Escribe «frío» en inglés.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 3" />
             <p class="fb" role="status" aria-live="polite"></p>
           </div>
         <button type="button" class="btn btn-primary" id="check-fill">Corregir</button>
       </div>
-
       <div class="complete">
         <button type="button" class="btn btn-complete" id="mark-complete">Marcar lección como completada</button>
         <p id="complete-status" role="status" aria-live="polite"></p>
       </div>
-
       <nav class="pager" aria-label="Navegación de lecciones">
         <a class="btn btn-ghost" href="leccion-13.html">← Lección 13</a>
         <a class="btn btn-ghost" href="index.html">Índice</a>
@@ -122,7 +147,7 @@
     <div class="wrap footer-grid">
       <div>
         <img src="../assets/img/logo.svg" alt="" width="28" height="28" class="footer-logo" />
-        <p>Lingua Aberta — plataforma abierta y gratuita para aprender una lengua desde cero.</p>
+        <p>Lingua Aberta — Plataforma abierta y gratuita para aprender una lengua desde cero.</p>
       </div>
       <div>
         <h3>Legal</h3>

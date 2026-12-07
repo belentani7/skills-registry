@@ -22,6 +22,8 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Principal"><a href="../index.html">Inicio</a><a href="../nosotros.html">Quiénes somos</a><a href="../propuesta.html">Propuesta</a><a href="../curso/index.html" aria-current="page">Curso</a><a href="../licencia.html">Licencia</a></nav>
+      <span class="xp" id="xp" title="Experiencia">XP 0</span>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
     </div>
   </header>
   <main id="contenido">
@@ -36,7 +38,6 @@
       <p class="eyebrow">A1 · Principiante</p>
       <h1>Questions: what, where</h1>
       <p class="objective"><strong>Objetivo:</strong> Preguntar y responder con what y where.</p>
-
       <h2>Vocabulario</h2>
       <ul class="vocab">
         
@@ -64,51 +65,75 @@
             <span class="pt">casa</span>
             <span class="es">hogar</span>
           </li>
+          <li>
+            <button type="button" class="speak" data-say="country" aria-label="Escuchar country">🔊</button>
+            <strong>country</strong>
+            <span class="pt">país</span>
+            <span class="es">país</span>
+          </li>
       </ul>
-
       <h2>Gramática</h2>
       <div class="grammar"><h3>What</h3><p>What is this? — It is a pen.</p></div><div class="grammar"><h3>Where</h3><p>Where are you from? — I am from Brazil.</p></div>
-
       <h2>Ejemplos</h2>
-      <ul class="examples"><li>What is your name?</li><li>Where is the school?</li></ul>
-
+      <ul class="examples"><li>What is your name?</li><li>Where is the school?</li><li>Where are you from?</li></ul>
       <h2>Diálogo</h2>
       <div class="dialogue">
         <p><span class="who">A</span> Where are you from?</p><p><span class="who">B</span> I am from Brazil.</p><p><span class="who">A</span> What is your city?</p><p><span class="who">B</span> My city is Recife.</p>
       </div>
-
       <h2>Pon a prueba lo aprendido</h2>
       <div class="quiz" id="quiz">
         
           <fieldset class="q" data-answer="0">
             <legend>1. Pregunta por un lugar:</legend>
-            <label><input type="radio" name="q0" value="0" aria-label="Where?" /> Where?</label><label><input type="radio" name="q0" value="1" aria-label="What?" /> What?</label><label><input type="radio" name="q0" value="2" aria-label="Who?" /> Who?</label>
+            <label><input type="radio" name="q0" value="0" /> Where?</label><label><input type="radio" name="q0" value="1" /> What?</label><label><input type="radio" name="q0" value="2" /> Who?</label>
             <p class="why" hidden>Where = dónde.</p>
           </fieldset>
           <fieldset class="q" data-answer="0">
             <legend>2. What ___ this?</legend>
-            <label><input type="radio" name="q1" value="0" aria-label="is" /> is</label><label><input type="radio" name="q1" value="1" aria-label="are" /> are</label><label><input type="radio" name="q1" value="2" aria-label="am" /> am</label>
+            <label><input type="radio" name="q1" value="0" /> is</label><label><input type="radio" name="q1" value="1" /> are</label><label><input type="radio" name="q1" value="2" /> am</label>
             <p class="why" hidden>this → is.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>3. «Where» significa:</legend>
+            <label><input type="radio" name="q2" value="0" /> dónde</label><label><input type="radio" name="q2" value="1" /> qué</label><label><input type="radio" name="q2" value="2" /> quién</label>
+            <p class="why" hidden>Where = dónde.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>4. Completa: ___ is your name?</legend>
+            <label><input type="radio" name="q3" value="0" /> What</label><label><input type="radio" name="q3" value="1" /> Where</label><label><input type="radio" name="q3" value="2" /> Who</label>
+            <p class="why" hidden>What is your name?</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>5. Elige correcto:</legend>
+            <label><input type="radio" name="q4" value="0" /> Where is the school?</label><label><input type="radio" name="q4" value="1" /> Where are the school?</label><label><input type="radio" name="q4" value="2" /> Where am the school?</label>
+            <p class="why" hidden>school → is.</p>
           </fieldset>
         <button type="button" class="btn btn-primary" id="check-quiz">Comprobar respuestas</button>
         <p class="score" id="quiz-score" role="status" aria-live="polite"></p>
       </div>
-
       <div class="fill" id="fill">
         
           <div class="fill-item" data-answer="where">
-            <label>1. Escribe la palabra de «dónde».</label>
+            <label>1. Escribe «dónde» en inglés.</label>
             <input type="text" autocomplete="off" aria-label="Respuesta 1" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
+          <div class="fill-item" data-answer="what">
+            <label>2. Escribe «qué» en inglés.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 2" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
+          <div class="fill-item" data-answer="city">
+            <label>3. Escribe «ciudad» en inglés.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 3" />
             <p class="fb" role="status" aria-live="polite"></p>
           </div>
         <button type="button" class="btn btn-primary" id="check-fill">Corregir</button>
       </div>
-
       <div class="complete">
         <button type="button" class="btn btn-complete" id="mark-complete">Marcar lección como completada</button>
         <p id="complete-status" role="status" aria-live="polite"></p>
       </div>
-
       <nav class="pager" aria-label="Navegación de lecciones">
         <a class="btn btn-ghost" href="leccion-05.html">← Lección 5</a>
         <a class="btn btn-ghost" href="index.html">Índice</a>
@@ -122,7 +147,7 @@
     <div class="wrap footer-grid">
       <div>
         <img src="../assets/img/logo.svg" alt="" width="28" height="28" class="footer-logo" />
-        <p>Lingua Aberta — plataforma abierta y gratuita para aprender una lengua desde cero.</p>
+        <p>Lingua Aberta — Plataforma abierta y gratuita para aprender una lengua desde cero.</p>
       </div>
       <div>
         <h3>Legal</h3>

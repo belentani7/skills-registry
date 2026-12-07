@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Práctica vocabulario 6 · Skills Registry</title>
+  <meta name="description" content="Skills Registry — práctica interactiva de inglés." />
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html"><span>Lingua<strong>Aberta</strong></span></a>
+      <button class="hamburger" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav">
+        <a href="../index.html">Inicio</a>
+        <a href="../curso/index.html">Curso</a>
+        <a href="../alumno/dashboard.html">Mi progreso</a>
+        <a href="../docente/dashboard.html">Docente</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido"><section class="section"><div class="wrap narrow">
+      <h1>Práctica de vocabulario 6</h1>
+      <p class="lead">Questions: what, where</p>
+      <ul class="vocab">
+        <li><button class="speak" data-say="what">🔊</button><strong>what</strong><span class="es">qué</span></li><li><button class="speak" data-say="where">🔊</button><strong>where</strong><span class="es">dónde</span></li><li><button class="speak" data-say="city">🔊</button><strong>city</strong><span class="es">ciudad</span></li><li><button class="speak" data-say="home">🔊</button><strong>home</strong><span class="es">hogar</span></li><li><button class="speak" data-say="country">🔊</button><strong>country</strong><span class="es">país</span></li>
+      </ul>
+      <div class="quiz" id="quiz">
+        <fieldset class="q" data-answer="0"><legend>1. Pregunta por un lugar:</legend><label><input type="radio" name="q0" value="0"> Where?</label><label><input type="radio" name="q0" value="1"> What?</label><label><input type="radio" name="q0" value="2"> Who?</label></fieldset><fieldset class="q" data-answer="0"><legend>2. What ___ this?</legend><label><input type="radio" name="q1" value="0"> is</label><label><input type="radio" name="q1" value="1"> are</label><label><input type="radio" name="q1" value="2"> am</label></fieldset><fieldset class="q" data-answer="0"><legend>3. «Where» significa:</legend><label><input type="radio" name="q2" value="0"> dónde</label><label><input type="radio" name="q2" value="1"> qué</label><label><input type="radio" name="q2" value="2"> quién</label></fieldset><fieldset class="q" data-answer="0"><legend>4. Completa: ___ is your name?</legend><label><input type="radio" name="q3" value="0"> What</label><label><input type="radio" name="q3" value="1"> Where</label><label><input type="radio" name="q3" value="2"> Who</label></fieldset><fieldset class="q" data-answer="0"><legend>5. Elige correcto:</legend><label><input type="radio" name="q4" value="0"> Where is the school?</label><label><input type="radio" name="q4" value="1"> Where are the school?</label><label><input type="radio" name="q4" value="2"> Where am the school?</label></fieldset>
+        <button class="btn btn-primary" id="check-quiz">Comprobar</button>
+        <p class="score" id="quiz-score" aria-live="polite"></p>
+      </div>
+    </div></section></main>
+  <footer class="site-footer"><div class="wrap">© 2026 Skills Registry · MIT</div></footer>
+  <script src="../assets/js/app.js" defer></script>
+</body>
+</html>

@@ -22,6 +22,8 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Principal"><a href="../index.html">Inicio</a><a href="../nosotros.html">Quiénes somos</a><a href="../propuesta.html">Propuesta</a><a href="../curso/index.html" aria-current="page">Curso</a><a href="../licencia.html">Licencia</a></nav>
+      <span class="xp" id="xp" title="Experiencia">XP 0</span>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
     </div>
   </header>
   <main id="contenido">
@@ -36,7 +38,6 @@
       <p class="eyebrow">A1 · Principiante</p>
       <h1>Daily routine</h1>
       <p class="objective"><strong>Objetivo:</strong> Describir tu día con adverbios de frecuencia.</p>
-
       <h2>Vocabulario</h2>
       <ul class="vocab">
         
@@ -64,36 +65,52 @@
             <span class="pt">sempre</span>
             <span class="es">siempre</span>
           </li>
+          <li>
+            <button type="button" class="speak" data-say="usually" aria-label="Escuchar usually">🔊</button>
+            <strong>usually</strong>
+            <span class="pt">geralmente</span>
+            <span class="es">normalmente</span>
+          </li>
       </ul>
-
       <h2>Gramática</h2>
       <div class="grammar"><h3>Frecuencia</h3><p>always, usually, sometimes, never. Antes del verbo principal.</p></div><div class="grammar"><h3>Hora</h3><p>I get up at seven o&#39;clock.</p></div>
-
       <h2>Ejemplos</h2>
-      <ul class="examples"><li>I always have breakfast at home.</li><li>She never goes to bed late.</li></ul>
-
+      <ul class="examples"><li>I always have breakfast at home.</li><li>She never goes to bed late.</li><li>I usually wake up at 7.</li></ul>
       <h2>Diálogo</h2>
       <div class="dialogue">
         <p><span class="who">A</span> What time do you wake up?</p><p><span class="who">B</span> I wake up at six.</p><p><span class="who">A</span> Do you always have breakfast?</p><p><span class="who">B</span> Yes, always.</p>
       </div>
-
       <h2>Pon a prueba lo aprendido</h2>
       <div class="quiz" id="quiz">
         
           <fieldset class="q" data-answer="0">
             <legend>1. Orden correcto:</legend>
-            <label><input type="radio" name="q0" value="0" aria-label="I always wake up early" /> I always wake up early</label><label><input type="radio" name="q0" value="1" aria-label="I wake always up early" /> I wake always up early</label><label><input type="radio" name="q0" value="2" aria-label="Always I wake up early" /> Always I wake up early</label>
+            <label><input type="radio" name="q0" value="0" /> I always wake up early</label><label><input type="radio" name="q0" value="1" /> I wake always up early</label><label><input type="radio" name="q0" value="2" /> Always I wake up early</label>
             <p class="why" hidden>Frecuencia antes del verbo.</p>
           </fieldset>
           <fieldset class="q" data-answer="0">
             <legend>2. «Never» significa:</legend>
-            <label><input type="radio" name="q1" value="0" aria-label="nunca" /> nunca</label><label><input type="radio" name="q1" value="1" aria-label="siempre" /> siempre</label><label><input type="radio" name="q1" value="2" aria-label="a veces" /> a veces</label>
+            <label><input type="radio" name="q1" value="0" /> nunca</label><label><input type="radio" name="q1" value="1" /> siempre</label><label><input type="radio" name="q1" value="2" /> a veces</label>
             <p class="why" hidden>Never = nunca.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>3. «Usually» significa:</legend>
+            <label><input type="radio" name="q2" value="0" /> normalmente</label><label><input type="radio" name="q2" value="1" /> nunca</label><label><input type="radio" name="q2" value="2" /> siempre</label>
+            <p class="why" hidden>Usually = normalmente.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>4. Completa: I ___ have breakfast.</legend>
+            <label><input type="radio" name="q3" value="0" /> always</label><label><input type="radio" name="q3" value="1" /> am</label><label><input type="radio" name="q3" value="2" /> is</label>
+            <p class="why" hidden>always + verbo.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>5. «Sometimes» significa:</legend>
+            <label><input type="radio" name="q4" value="0" /> a veces</label><label><input type="radio" name="q4" value="1" /> nunca</label><label><input type="radio" name="q4" value="2" /> siempre</label>
+            <p class="why" hidden>Sometimes = a veces.</p>
           </fieldset>
         <button type="button" class="btn btn-primary" id="check-quiz">Comprobar respuestas</button>
         <p class="score" id="quiz-score" role="status" aria-live="polite"></p>
       </div>
-
       <div class="fill" id="fill">
         
           <div class="fill-item" data-answer="breakfast">
@@ -101,14 +118,22 @@
             <input type="text" autocomplete="off" aria-label="Respuesta 1" />
             <p class="fb" role="status" aria-live="polite"></p>
           </div>
+          <div class="fill-item" data-answer="always">
+            <label>2. Escribe «siempre» en inglés.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 2" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
+          <div class="fill-item" data-answer="wake up">
+            <label>3. Escribe «despertarse» en inglés.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 3" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
         <button type="button" class="btn btn-primary" id="check-fill">Corregir</button>
       </div>
-
       <div class="complete">
         <button type="button" class="btn btn-complete" id="mark-complete">Marcar lección como completada</button>
         <p id="complete-status" role="status" aria-live="polite"></p>
       </div>
-
       <nav class="pager" aria-label="Navegación de lecciones">
         <a class="btn btn-ghost" href="leccion-07.html">← Lección 7</a>
         <a class="btn btn-ghost" href="index.html">Índice</a>
@@ -122,7 +147,7 @@
     <div class="wrap footer-grid">
       <div>
         <img src="../assets/img/logo.svg" alt="" width="28" height="28" class="footer-logo" />
-        <p>Lingua Aberta — plataforma abierta y gratuita para aprender una lengua desde cero.</p>
+        <p>Lingua Aberta — Plataforma abierta y gratuita para aprender una lengua desde cero.</p>
       </div>
       <div>
         <h3>Legal</h3>

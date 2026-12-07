@@ -22,6 +22,8 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Principal"><a href="../index.html">Inicio</a><a href="../nosotros.html">Quiénes somos</a><a href="../propuesta.html">Propuesta</a><a href="../curso/index.html" aria-current="page">Curso</a><a href="../licencia.html">Licencia</a></nav>
+      <span class="xp" id="xp" title="Experiencia">XP 0</span>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
     </div>
   </header>
   <main id="contenido">
@@ -36,7 +38,6 @@
       <p class="eyebrow">A1 · Principiante</p>
       <h1>The alphabet</h1>
       <p class="objective"><strong>Objetivo:</strong> Deletrear tu nombre y entender el alfabeto inglés.</p>
-
       <h2>Vocabulario</h2>
       <ul class="vocab">
         
@@ -64,36 +65,52 @@
             <span class="pt">palavra</span>
             <span class="es">palabra</span>
           </li>
+          <li>
+            <button type="button" class="speak" data-say="alphabet" aria-label="Escuchar alphabet">🔊</button>
+            <strong>alphabet</strong>
+            <span class="pt">alfabeto</span>
+            <span class="es">alfabeto</span>
+          </li>
       </ul>
-
       <h2>Gramática</h2>
       <div class="grammar"><h3>A / an</h3><p>A antes de sonido consonante; an antes de sonido vocal: a book, an apple.</p></div><div class="grammar"><h3>Deletrear</h3><p>How do you spell it? — B-O-O-K.</p></div>
-
       <h2>Ejemplos</h2>
-      <ul class="examples"><li>It is a book.</li><li>It is an apple.</li></ul>
-
+      <ul class="examples"><li>It is a book.</li><li>It is an apple.</li><li>How do you spell your name?</li></ul>
       <h2>Diálogo</h2>
       <div class="dialogue">
         <p><span class="who">A</span> How do you spell your name?</p><p><span class="who">B</span> A-N-A.</p><p><span class="who">A</span> Thank you!</p>
       </div>
-
       <h2>Pon a prueba lo aprendido</h2>
       <div class="quiz" id="quiz">
         
           <fieldset class="q" data-answer="0">
             <legend>1. Elige correcto:</legend>
-            <label><input type="radio" name="q0" value="0" aria-label="an apple" /> an apple</label><label><input type="radio" name="q0" value="1" aria-label="a apple" /> a apple</label><label><input type="radio" name="q0" value="2" aria-label="an book" /> an book</label>
+            <label><input type="radio" name="q0" value="0" /> an apple</label><label><input type="radio" name="q0" value="1" /> a apple</label><label><input type="radio" name="q0" value="2" /> an book</label>
             <p class="why" hidden>an antes de sonido vocal.</p>
           </fieldset>
           <fieldset class="q" data-answer="0">
             <legend>2. ¿Qué significa «spell»?</legend>
-            <label><input type="radio" name="q1" value="0" aria-label="deletrear" /> deletrear</label><label><input type="radio" name="q1" value="1" aria-label="comprar" /> comprar</label><label><input type="radio" name="q1" value="2" aria-label="correr" /> correr</label>
+            <label><input type="radio" name="q1" value="0" /> deletrear</label><label><input type="radio" name="q1" value="1" /> comprar</label><label><input type="radio" name="q1" value="2" /> correr</label>
             <p class="why" hidden>Spell = deletrear.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>3. Elige correcto:</legend>
+            <label><input type="radio" name="q2" value="0" /> a book</label><label><input type="radio" name="q2" value="1" /> an book</label><label><input type="radio" name="q2" value="2" /> a an</label>
+            <p class="why" hidden>a antes de consonante.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>4. «Vowel» significa:</legend>
+            <label><input type="radio" name="q3" value="0" /> vocal</label><label><input type="radio" name="q3" value="1" /> letra</label><label><input type="radio" name="q3" value="2" /> palabra</label>
+            <p class="why" hidden>Vowel = vocal.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>5. Completa: It is ___ book.</legend>
+            <label><input type="radio" name="q4" value="0" /> a</label><label><input type="radio" name="q4" value="1" /> an</label><label><input type="radio" name="q4" value="2" /> the</label>
+            <p class="why" hidden>a book.</p>
           </fieldset>
         <button type="button" class="btn btn-primary" id="check-quiz">Comprobar respuestas</button>
         <p class="score" id="quiz-score" role="status" aria-live="polite"></p>
       </div>
-
       <div class="fill" id="fill">
         
           <div class="fill-item" data-answer="an">
@@ -101,14 +118,22 @@
             <input type="text" autocomplete="off" aria-label="Respuesta 1" />
             <p class="fb" role="status" aria-live="polite"></p>
           </div>
+          <div class="fill-item" data-answer="letter">
+            <label>2. Escribe «letra» en inglés.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 2" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
+          <div class="fill-item" data-answer="spell">
+            <label>3. Escribe «deletrear» en inglés.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 3" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
         <button type="button" class="btn btn-primary" id="check-fill">Corregir</button>
       </div>
-
       <div class="complete">
         <button type="button" class="btn btn-complete" id="mark-complete">Marcar lección como completada</button>
         <p id="complete-status" role="status" aria-live="polite"></p>
       </div>
-
       <nav class="pager" aria-label="Navegación de lecciones">
         <a class="btn btn-ghost" href="leccion-01.html">← Lección 1</a>
         <a class="btn btn-ghost" href="index.html">Índice</a>
@@ -122,7 +147,7 @@
     <div class="wrap footer-grid">
       <div>
         <img src="../assets/img/logo.svg" alt="" width="28" height="28" class="footer-logo" />
-        <p>Lingua Aberta — plataforma abierta y gratuita para aprender una lengua desde cero.</p>
+        <p>Lingua Aberta — Plataforma abierta y gratuita para aprender una lengua desde cero.</p>
       </div>
       <div>
         <h3>Legal</h3>

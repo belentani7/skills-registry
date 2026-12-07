@@ -22,6 +22,8 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Principal"><a href="../index.html">Inicio</a><a href="../nosotros.html">Quiénes somos</a><a href="../propuesta.html">Propuesta</a><a href="../curso/index.html" aria-current="page">Curso</a><a href="../licencia.html">Licencia</a></nav>
+      <span class="xp" id="xp" title="Experiencia">XP 0</span>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
     </div>
   </header>
   <main id="contenido">
@@ -36,7 +38,6 @@
       <p class="eyebrow">A1 · Principiante</p>
       <h1>To be: am, is, are</h1>
       <p class="objective"><strong>Objetivo:</strong> Usar el verbo to be en presente.</p>
-
       <h2>Vocabulario</h2>
       <ul class="vocab">
         
@@ -64,36 +65,52 @@
             <span class="pt">cansado</span>
             <span class="es">cansado</span>
           </li>
+          <li>
+            <button type="button" class="speak" data-say="doctor" aria-label="Escuchar doctor">🔊</button>
+            <strong>doctor</strong>
+            <span class="pt">médico</span>
+            <span class="es">médico</span>
+          </li>
       </ul>
-
       <h2>Gramática</h2>
       <div class="grammar"><h3>Formas</h3><p>I am, you/we/they are, he/she/it is.</p></div><div class="grammar"><h3>Negativo</h3><p>I am not, she is not (isn&#39;t), they are not (aren&#39;t).</p></div>
-
       <h2>Ejemplos</h2>
-      <ul class="examples"><li>She is a teacher.</li><li>We are students.</li></ul>
-
+      <ul class="examples"><li>She is a teacher.</li><li>We are students.</li><li>He is not tired.</li></ul>
       <h2>Diálogo</h2>
       <div class="dialogue">
         <p><span class="who">A</span> Are you a student?</p><p><span class="who">B</span> Yes, I am.</p><p><span class="who">A</span> Is he your teacher?</p><p><span class="who">B</span> Yes, he is.</p>
       </div>
-
       <h2>Pon a prueba lo aprendido</h2>
       <div class="quiz" id="quiz">
         
           <fieldset class="q" data-answer="0">
             <legend>1. They ___ happy.</legend>
-            <label><input type="radio" name="q0" value="0" aria-label="are" /> are</label><label><input type="radio" name="q0" value="1" aria-label="is" /> is</label><label><input type="radio" name="q0" value="2" aria-label="am" /> am</label>
+            <label><input type="radio" name="q0" value="0" /> are</label><label><input type="radio" name="q0" value="1" /> is</label><label><input type="radio" name="q0" value="2" /> am</label>
             <p class="why" hidden>They → are.</p>
           </fieldset>
           <fieldset class="q" data-answer="0">
             <legend>2. Negativo de she is:</legend>
-            <label><input type="radio" name="q1" value="0" aria-label="she isn&#39;t" /> she isn&#39;t</label><label><input type="radio" name="q1" value="1" aria-label="she aren&#39;t" /> she aren&#39;t</label><label><input type="radio" name="q1" value="2" aria-label="she am not" /> she am not</label>
+            <label><input type="radio" name="q1" value="0" /> she isn&#39;t</label><label><input type="radio" name="q1" value="1" /> she aren&#39;t</label><label><input type="radio" name="q1" value="2" /> she am not</label>
             <p class="why" hidden>she is → isn&#39;t.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>3. I ___ a doctor.</legend>
+            <label><input type="radio" name="q2" value="0" /> am</label><label><input type="radio" name="q2" value="1" /> is</label><label><input type="radio" name="q2" value="2" /> are</label>
+            <p class="why" hidden>I → am.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>4. We ___ students.</legend>
+            <label><input type="radio" name="q3" value="0" /> are</label><label><input type="radio" name="q3" value="1" /> is</label><label><input type="radio" name="q3" value="2" /> am</label>
+            <p class="why" hidden>We → are.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>5. Negativo de they are:</legend>
+            <label><input type="radio" name="q4" value="0" /> they aren&#39;t</label><label><input type="radio" name="q4" value="1" /> they isn&#39;t</label><label><input type="radio" name="q4" value="2" /> they am not</label>
+            <p class="why" hidden>they are → aren&#39;t.</p>
           </fieldset>
         <button type="button" class="btn btn-primary" id="check-quiz">Comprobar respuestas</button>
         <p class="score" id="quiz-score" role="status" aria-live="polite"></p>
       </div>
-
       <div class="fill" id="fill">
         
           <div class="fill-item" data-answer="am">
@@ -101,14 +118,22 @@
             <input type="text" autocomplete="off" aria-label="Respuesta 1" />
             <p class="fb" role="status" aria-live="polite"></p>
           </div>
+          <div class="fill-item" data-answer="is">
+            <label>2. Completa: She ___ a teacher.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 2" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
+          <div class="fill-item" data-answer="are">
+            <label>3. Completa: They ___ happy.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 3" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
         <button type="button" class="btn btn-primary" id="check-fill">Corregir</button>
       </div>
-
       <div class="complete">
         <button type="button" class="btn btn-complete" id="mark-complete">Marcar lección como completada</button>
         <p id="complete-status" role="status" aria-live="polite"></p>
       </div>
-
       <nav class="pager" aria-label="Navegación de lecciones">
         <a class="btn btn-ghost" href="leccion-03.html">← Lección 3</a>
         <a class="btn btn-ghost" href="index.html">Índice</a>
@@ -122,7 +147,7 @@
     <div class="wrap footer-grid">
       <div>
         <img src="../assets/img/logo.svg" alt="" width="28" height="28" class="footer-logo" />
-        <p>Lingua Aberta — plataforma abierta y gratuita para aprender una lengua desde cero.</p>
+        <p>Lingua Aberta — Plataforma abierta y gratuita para aprender una lengua desde cero.</p>
       </div>
       <div>
         <h3>Legal</h3>

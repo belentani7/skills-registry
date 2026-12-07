@@ -159,6 +159,58 @@ p { margin: 0 0 var(--la-space-3); }
 .site-footer a:hover { color: var(--la-open); }
 .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.1); margin-top: var(--la-space-4); padding-top: var(--la-space-3); font-size: var(--la-step--1); }
 
+/* Tema oscuro */
+[data-theme="dark"] {
+  --la-paper: #0b1220;
+  --la-surface: #131c2e;
+  --la-line: #24324a;
+  --la-text: #e6edf7;
+  --la-muted: #93a4bd;
+  --la-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+[data-theme="dark"] .card,
+[data-theme="dark"] .lesson-card,
+[data-theme="dark"] .grammar,
+[data-theme="dark"] .dialogue,
+[data-theme="dark"] .quiz .q,
+[data-theme="dark"] .fill-item { background: var(--la-surface); }
+[data-theme="dark"] .objective { background: #10241c; }
+[data-theme="dark"] .examples { background: #241f10; border-color: #4a3f16; }
+[data-theme="dark"] .site-footer { background: #060b14; }
+
+/* Toggle de tema */
+.theme-toggle {
+  margin-left: var(--la-space-2); background: rgba(255,255,255,0.1); color: #fff;
+  border: 1px solid rgba(255,255,255,0.2); border-radius: 999px;
+  width: 38px; height: 34px; cursor: pointer; font-size: 15px;
+}
+.theme-toggle:hover { background: rgba(255,255,255,0.2); }
+
+/* Progreso */
+.progress { display: flex; align-items: center; gap: var(--la-space-3); margin: var(--la-space-3) 0 var(--la-space-4); flex-wrap: wrap; }
+.progress .bar { flex: 1; min-width: 200px; height: 12px; background: var(--la-line); border-radius: 99px; overflow: hidden; }
+.progress .bar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--la-open), var(--la-warm)); transition: width 0.4s ease; }
+.progress span { font-weight: 700; font-size: var(--la-step--1); color: var(--la-muted); }
+
+/* Buscador y XP */
+.search {
+  width: 100%; max-width: 420px; padding: 10px 14px; border: 1px solid var(--la-line);
+  border-radius: 999px; background: var(--la-surface); color: var(--la-text);
+  font-family: inherit; font-size: var(--la-step-0); margin-bottom: var(--la-space-3);
+}
+.xp {
+  margin-left: var(--la-space-2); padding: 4px 10px; border-radius: 999px;
+  background: var(--la-warm); color: var(--la-night); font-weight: 800; font-size: 12px;
+  white-space: nowrap;
+}
+
+/* Impresión */
+@media print {
+  .site-header, .site-footer, .taskbar, .start-menu, .desktop-icons, .theme-toggle, .xp { display: none !important; }
+  body { background: #fff; }
+  .paper { box-shadow: none; width: 100%; min-height: auto; }
+}
+
 /* Responsive */
 @media (max-width: 720px) {
   .hamburger { display: flex; }

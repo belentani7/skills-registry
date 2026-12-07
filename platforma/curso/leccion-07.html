@@ -22,6 +22,8 @@
         <span></span><span></span><span></span>
       </button>
       <nav id="site-nav" class="site-nav" aria-label="Principal"><a href="../index.html">Inicio</a><a href="../nosotros.html">Quiénes somos</a><a href="../propuesta.html">Propuesta</a><a href="../curso/index.html" aria-current="page">Curso</a><a href="../licencia.html">Licencia</a></nav>
+      <span class="xp" id="xp" title="Experiencia">XP 0</span>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
     </div>
   </header>
   <main id="contenido">
@@ -36,7 +38,6 @@
       <p class="eyebrow">A1 · Principiante</p>
       <h1>Present simple</h1>
       <p class="objective"><strong>Objetivo:</strong> Hablar de hábitos y rutinas en presente.</p>
-
       <h2>Vocabulario</h2>
       <ul class="vocab">
         
@@ -64,36 +65,52 @@
             <span class="pt">geralmente</span>
             <span class="es">normalmente</span>
           </li>
+          <li>
+            <button type="button" class="speak" data-say="play" aria-label="Escuchar play">🔊</button>
+            <strong>play</strong>
+            <span class="pt">jogar</span>
+            <span class="es">jugar</span>
+          </li>
       </ul>
-
       <h2>Gramática</h2>
       <div class="grammar"><h3>He/She + s</h3><p>I work, he works. She studies (y → ies).</p></div><div class="grammar"><h3>Negativo</h3><p>I don&#39;t work, he doesn&#39;t work.</p></div>
-
       <h2>Ejemplos</h2>
-      <ul class="examples"><li>I study every day.</li><li>She works in a hospital.</li></ul>
-
+      <ul class="examples"><li>I study every day.</li><li>She works in a hospital.</li><li>He doesn&#39;t play tennis.</li></ul>
       <h2>Diálogo</h2>
       <div class="dialogue">
         <p><span class="who">A</span> Do you work?</p><p><span class="who">B</span> Yes, I work in a shop.</p><p><span class="who">A</span> Does she study?</p><p><span class="who">B</span> Yes, she studies every day.</p>
       </div>
-
       <h2>Pon a prueba lo aprendido</h2>
       <div class="quiz" id="quiz">
         
           <fieldset class="q" data-answer="0">
             <legend>1. He ___ coffee.</legend>
-            <label><input type="radio" name="q0" value="0" aria-label="drinks" /> drinks</label><label><input type="radio" name="q0" value="1" aria-label="drink" /> drink</label><label><input type="radio" name="q0" value="2" aria-label="drinking" /> drinking</label>
+            <label><input type="radio" name="q0" value="0" /> drinks</label><label><input type="radio" name="q0" value="1" /> drink</label><label><input type="radio" name="q0" value="2" /> drinking</label>
             <p class="why" hidden>He → drinks.</p>
           </fieldset>
           <fieldset class="q" data-answer="0">
             <legend>2. Negativo de I work:</legend>
-            <label><input type="radio" name="q1" value="0" aria-label="I don&#39;t work" /> I don&#39;t work</label><label><input type="radio" name="q1" value="1" aria-label="I doesn&#39;t work" /> I doesn&#39;t work</label><label><input type="radio" name="q1" value="2" aria-label="I am not work" /> I am not work</label>
+            <label><input type="radio" name="q1" value="0" /> I don&#39;t work</label><label><input type="radio" name="q1" value="1" /> I doesn&#39;t work</label><label><input type="radio" name="q1" value="2" /> I am not work</label>
             <p class="why" hidden>I don&#39;t + verbo.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>3. She ___ every day.</legend>
+            <label><input type="radio" name="q2" value="0" /> studies</label><label><input type="radio" name="q2" value="1" /> study</label><label><input type="radio" name="q2" value="2" /> studying</label>
+            <p class="why" hidden>She → studies.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>4. Do you ___ English?</legend>
+            <label><input type="radio" name="q3" value="0" /> speak</label><label><input type="radio" name="q3" value="1" /> speaks</label><label><input type="radio" name="q3" value="2" /> speaking</label>
+            <p class="why" hidden>you → speak.</p>
+          </fieldset>
+          <fieldset class="q" data-answer="0">
+            <legend>5. He ___ like fish.</legend>
+            <label><input type="radio" name="q4" value="0" /> doesn&#39;t</label><label><input type="radio" name="q4" value="1" /> don&#39;t</label><label><input type="radio" name="q4" value="2" /> isn&#39;t</label>
+            <p class="why" hidden>He doesn&#39;t.</p>
           </fieldset>
         <button type="button" class="btn btn-primary" id="check-quiz">Comprobar respuestas</button>
         <p class="score" id="quiz-score" role="status" aria-live="polite"></p>
       </div>
-
       <div class="fill" id="fill">
         
           <div class="fill-item" data-answer="studies">
@@ -101,14 +118,22 @@
             <input type="text" autocomplete="off" aria-label="Respuesta 1" />
             <p class="fb" role="status" aria-live="polite"></p>
           </div>
+          <div class="fill-item" data-answer="work">
+            <label>2. Completa: I ___ (trabajar) in a bank.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 2" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
+          <div class="fill-item" data-answer="plays">
+            <label>3. Completa: He ___ (jugar) football.</label>
+            <input type="text" autocomplete="off" aria-label="Respuesta 3" />
+            <p class="fb" role="status" aria-live="polite"></p>
+          </div>
         <button type="button" class="btn btn-primary" id="check-fill">Corregir</button>
       </div>
-
       <div class="complete">
         <button type="button" class="btn btn-complete" id="mark-complete">Marcar lección como completada</button>
         <p id="complete-status" role="status" aria-live="polite"></p>
       </div>
-
       <nav class="pager" aria-label="Navegación de lecciones">
         <a class="btn btn-ghost" href="leccion-06.html">← Lección 6</a>
         <a class="btn btn-ghost" href="index.html">Índice</a>
@@ -122,7 +147,7 @@
     <div class="wrap footer-grid">
       <div>
         <img src="../assets/img/logo.svg" alt="" width="28" height="28" class="footer-logo" />
-        <p>Lingua Aberta — plataforma abierta y gratuita para aprender una lengua desde cero.</p>
+        <p>Lingua Aberta — Plataforma abierta y gratuita para aprender una lengua desde cero.</p>
       </div>
       <div>
         <h3>Legal</h3>

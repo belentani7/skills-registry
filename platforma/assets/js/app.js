@@ -108,4 +108,53 @@
     });
     refreshComplete();
   }
+
+  /* Tema claro/oscuro */
+  var themeBtn = document.getElementById('theme-toggle');
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    try { localStorage.setItem('la_theme', t); } catch (e) {}
+    if (themeBtn) themeBtn.textContent = t === 'dark' ? '☀️' : '🌙';
+  }
+  var savedTheme = 'light';
+  try { savedTheme = localStorage.getItem('la_theme') || 'light'; } catch (e) {}
+  applyTheme(savedTheme);
+  if (themeBtn) themeBtn.addEventListener('click', function () {
+    applyTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+
+  /* Barra de progreso del curso */
+  var fill = document.getElementById('progress-fill');
+  var text = document.getElementById('progress-text');
+  if (fill && text) {
+    var p = readProgress();
+    var total = parseInt(text.textContent.split(' de ')[1], 10) || 0;
+    var done = p.completed.length;
+    fill.style.width = (total ? Math.min(100, (done / total) * 100) : 0) + '%';
+    text.textContent = done + ' de ' + total;
+  }
+
+  /* PWA offline */
+  if ('serviceWorker' in navigator) {
+    var swPath = location.pathname.indexOf('/curso/') >= 0 ? '../sw.js' : './sw.js';
+    window.addEventListener('load', function () { navigator.serviceWorker.register(swPath).catch(function () {}); });
+  }
+
+  /* Buscador de lecciones */
+  var search = document.getElementById('lesson-search');
+  if (search) {
+    search.addEventListener('input', function () {
+      var q = search.value.toLowerCase().trim();
+      document.querySelectorAll('.lesson-card').forEach(function (c) {
+        c.style.display = c.textContent.toLowerCase().indexOf(q) >= 0 ? '' : 'none';
+      });
+    });
+  }
+
+  /* XP por lección completada */
+  var xpEl = document.getElementById('xp');
+  if (xpEl) {
+    var pp = readProgress();
+    xpEl.textContent = 'XP ' + (pp.completed.length * 10);
+  }
 })();

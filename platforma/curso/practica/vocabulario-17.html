@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Práctica vocabulario 17 · Skills Registry</title>
+  <meta name="description" content="Skills Registry — práctica interactiva de inglés." />
+  <link rel="icon" href="../assets/img/logo.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/css/tokens.css" />
+  <link rel="stylesheet" href="../assets/css/site.css" />
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html"><span>Lingua<strong>Aberta</strong></span></a>
+      <button class="hamburger" type="button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+      <nav id="site-nav" class="site-nav">
+        <a href="../index.html">Inicio</a>
+        <a href="../curso/index.html">Curso</a>
+        <a href="../alumno/dashboard.html">Mi progreso</a>
+        <a href="../docente/dashboard.html">Docente</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido"><section class="section"><div class="wrap narrow">
+      <h1>Práctica de vocabulario 17</h1>
+      <p class="lead">Sports</p>
+      <ul class="vocab">
+        <li><button class="speak" data-say="football">🔊</button><strong>football</strong><span class="es">fútbol</span></li><li><button class="speak" data-say="swim">🔊</button><strong>swim</strong><span class="es">nadar</span></li><li><button class="speak" data-say="run">🔊</button><strong>run</strong><span class="es">correr</span></li><li><button class="speak" data-say="team">🔊</button><strong>team</strong><span class="es">equipo</span></li><li><button class="speak" data-say="win">🔊</button><strong>win</strong><span class="es">ganar</span></li>
+      </ul>
+      <div class="quiz" id="quiz">
+        <fieldset class="q" data-answer="0"><legend>1. «Football» significa:</legend><label><input type="radio" name="q0" value="0"> fútbol</label><label><input type="radio" name="q0" value="1"> nadar</label><label><input type="radio" name="q0" value="2"> correr</label></fieldset><fieldset class="q" data-answer="0"><legend>2. Can ___ swim?</legend><label><input type="radio" name="q1" value="0"> I</label><label><input type="radio" name="q1" value="1"> me</label><label><input type="radio" name="q1" value="2"> my</label></fieldset><fieldset class="q" data-answer="0"><legend>3. «Swim» significa:</legend><label><input type="radio" name="q2" value="0"> nadar</label><label><input type="radio" name="q2" value="1"> correr</label><label><input type="radio" name="q2" value="2"> ganar</label></fieldset><fieldset class="q" data-answer="0"><legend>4. She likes ___ football.</legend><label><input type="radio" name="q3" value="0"> playing</label><label><input type="radio" name="q3" value="1"> play</label><label><input type="radio" name="q3" value="2"> plays</label></fieldset><fieldset class="q" data-answer="0"><legend>5. «Win» significa:</legend><label><input type="radio" name="q4" value="0"> ganar</label><label><input type="radio" name="q4" value="1"> perder</label><label><input type="radio" name="q4" value="2"> correr</label></fieldset>
+        <button class="btn btn-primary" id="check-quiz">Comprobar</button>
+        <p class="score" id="quiz-score" aria-live="polite"></p>
+      </div>
+    </div></section></main>
+  <footer class="site-footer"><div class="wrap">© 2026 Skills Registry · MIT</div></footer>
+  <script src="../assets/js/app.js" defer></script>
+</body>
+</html>
