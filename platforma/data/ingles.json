@@ -1,0 +1,651 @@
+{
+  "meta": {
+    "title": "Curso completo de inglés",
+    "brand": "Skills Registry",
+    "tagline": "Aprende inglés abriendo, tocando y practicando. Sin muros de pago.",
+    "license": "MIT",
+    "version": "1.0.0"
+  },
+  "levels": [
+    {
+      "id": "A1",
+      "label": "A1 · Principiante",
+      "lessons": [
+        {
+          "n": 1, "id": "leccion-01", "title": "Hello! Saludos",
+          "objective": "Saludar, presentarte y despedirte en inglés.",
+          "vocab": [
+            {"en": "hello", "pt": "olá", "es": "hola"},
+            {"en": "goodbye", "pt": "adeus", "es": "adiós"},
+            {"en": "name", "pt": "nome", "es": "nombre"},
+            {"en": "please", "pt": "por favor", "es": "por favor"}
+          ],
+          "grammar": [
+            {"title": "Verbo to be", "text": "I am, you are, he/she is. Las contracciones: I'm, you're, he's."},
+            {"title": "Preguntar el nombre", "text": "What is your name? — My name is Ana."}
+          ],
+          "examples": ["Hello, I am Pedro.", "Goodbye, see you tomorrow."],
+          "dialogue": [
+            {"who": "A", "text": "Hello! What is your name?"},
+            {"who": "B", "text": "Hi! My name is Ana. And you?"},
+            {"who": "A", "text": "I am Pedro. Nice to meet you."}
+          ],
+          "quiz": [
+            {"q": "¿Cómo preguntas el nombre?", "options": ["What is your name?", "Where are you?", "How are you?"], "answer": 0, "why": "What is your name? pregunta el nombre."},
+            {"q": "Completa: I ___ Pedro.", "options": ["am", "is", "are"], "answer": 0, "why": "Con I se usa am."}
+          ],
+          "fill": [{"q": "Escribe la palabra inglesa de «adiós».", "answer": "goodbye"}]
+        },
+        {
+          "n": 2, "id": "leccion-02", "title": "The alphabet",
+          "objective": "Deletrear tu nombre y entender el alfabeto inglés.",
+          "vocab": [
+            {"en": "letter", "pt": "letra", "es": "letra"},
+            {"en": "vowel", "pt": "vogal", "es": "vocal"},
+            {"en": "spell", "pt": "soletrar", "es": "deletrear"},
+            {"en": "word", "pt": "palavra", "es": "palabra"}
+          ],
+          "grammar": [
+            {"title": "A / an", "text": "A antes de sonido consonante; an antes de sonido vocal: a book, an apple."},
+            {"title": "Deletrear", "text": "How do you spell it? — B-O-O-K."}
+          ],
+          "examples": ["It is a book.", "It is an apple."],
+          "dialogue": [
+            {"who": "A", "text": "How do you spell your name?"},
+            {"who": "B", "text": "A-N-A."},
+            {"who": "A", "text": "Thank you!"}
+          ],
+          "quiz": [
+            {"q": "Elige correcto:", "options": ["an apple", "a apple", "an book"], "answer": 0, "why": "an antes de sonido vocal."},
+            {"q": "¿Qué significa «spell»?", "options": ["deletrear", "comprar", "correr"], "answer": 0, "why": "Spell = deletrear."}
+          ],
+          "fill": [{"q": "Completa: It is ___ apple.", "answer": "an"}]
+        },
+        {
+          "n": 3, "id": "leccion-03", "title": "Numbers 1–20",
+          "objective": "Contar, decir tu edad y pedir cantidades.",
+          "vocab": [
+            {"en": "one", "pt": "um", "es": "uno"},
+            {"en": "ten", "pt": "dez", "es": "diez"},
+            {"en": "twenty", "pt": "vinte", "es": "veinte"},
+            {"en": "how many", "pt": "quantos", "es": "cuántos"}
+          ],
+          "grammar": [
+            {"title": "How many", "text": "How many books? — Three books."},
+            {"title": "Edad", "text": "I am 14 years old."}
+          ],
+          "examples": ["I have two brothers.", "She is ten years old."],
+          "dialogue": [
+            {"who": "A", "text": "How many apples?"},
+            {"who": "B", "text": "Five apples."},
+            {"who": "A", "text": "How old are you?"},
+            {"who": "B", "text": "I am fourteen."}
+          ],
+          "quiz": [
+            {"q": "¿Cómo dices 15?", "options": ["fifteen", "fiveteen", "fifty"], "answer": 0, "why": "15 = fifteen."},
+            {"q": "How ___ are you?", "options": ["old", "many", "name"], "answer": 0, "why": "How old = ¿cuántos años?"}
+          ],
+          "fill": [{"q": "Escribe 20 en inglés.", "answer": "twenty"}]
+        },
+        {
+          "n": 4, "id": "leccion-04", "title": "To be: am, is, are",
+          "objective": "Usar el verbo to be en presente.",
+          "vocab": [
+            {"en": "teacher", "pt": "professor", "es": "profesor"},
+            {"en": "student", "pt": "estudante", "es": "estudiante"},
+            {"en": "happy", "pt": "feliz", "es": "feliz"},
+            {"en": "tired", "pt": "cansado", "es": "cansado"}
+          ],
+          "grammar": [
+            {"title": "Formas", "text": "I am, you/we/they are, he/she/it is."},
+            {"title": "Negativo", "text": "I am not, she is not (isn't), they are not (aren't)."}
+          ],
+          "examples": ["She is a teacher.", "We are students."],
+          "dialogue": [
+            {"who": "A", "text": "Are you a student?"},
+            {"who": "B", "text": "Yes, I am."},
+            {"who": "A", "text": "Is he your teacher?"},
+            {"who": "B", "text": "Yes, he is."}
+          ],
+          "quiz": [
+            {"q": "They ___ happy.", "options": ["are", "is", "am"], "answer": 0, "why": "They → are."},
+            {"q": "Negativo de she is:", "options": ["she isn't", "she aren't", "she am not"], "answer": 0, "why": "she is → isn't."}
+          ],
+          "fill": [{"q": "Completa: I ___ a student.", "answer": "am"}]
+        },
+        {
+          "n": 5, "id": "leccion-05", "title": "Pronouns",
+          "objective": "Sustituir nombres por pronombres personales.",
+          "vocab": [
+            {"en": "I", "pt": "eu", "es": "yo"},
+            {"en": "you", "pt": "tu", "es": "tú"},
+            {"en": "they", "pt": "eles", "es": "ellos"},
+            {"en": "we", "pt": "nós", "es": "nosotros"}
+          ],
+          "grammar": [
+            {"title": "Sujeto", "text": "I, you, he, she, it, we, they."},
+            {"title": "Objeto", "text": "me, you, him, her, it, us, them."}
+          ],
+          "examples": ["He is my friend. I know him.", "They are here. Look at them."],
+          "dialogue": [
+            {"who": "A", "text": "Who is she?"},
+            {"who": "B", "text": "She is my sister."},
+            {"who": "A", "text": "Do you like her?"},
+            {"who": "B", "text": "Yes, I like her a lot."}
+          ],
+          "quiz": [
+            {"q": "Objeto de they:", "options": ["them", "their", "they"], "answer": 0, "why": "Objeto = them."},
+            {"q": "Sujeto de «os»: ", "options": ["we", "us", "our"], "answer": 0, "why": "Sujeto = we."}
+          ],
+          "fill": [{"q": "Objeto de he: ___", "answer": "him"}]
+        },
+        {
+          "n": 6, "id": "leccion-06", "title": "Questions: what, where",
+          "objective": "Preguntar y responder con what y where.",
+          "vocab": [
+            {"en": "what", "pt": "o que", "es": "qué"},
+            {"en": "where", "pt": "onde", "es": "dónde"},
+            {"en": "city", "pt": "cidade", "es": "ciudad"},
+            {"en": "home", "pt": "casa", "es": "hogar"}
+          ],
+          "grammar": [
+            {"title": "What", "text": "What is this? — It is a pen."},
+            {"title": "Where", "text": "Where are you from? — I am from Brazil."}
+          ],
+          "examples": ["What is your name?", "Where is the school?"],
+          "dialogue": [
+            {"who": "A", "text": "Where are you from?"},
+            {"who": "B", "text": "I am from Brazil."},
+            {"who": "A", "text": "What is your city?"},
+            {"who": "B", "text": "My city is Recife."}
+          ],
+          "quiz": [
+            {"q": "Pregunta por un lugar:", "options": ["Where?", "What?", "Who?"], "answer": 0, "why": "Where = dónde."},
+            {"q": "What ___ this?", "options": ["is", "are", "am"], "answer": 0, "why": "this → is."}
+          ],
+          "fill": [{"q": "Escribe la palabra de «dónde».", "answer": "where"}]
+        },
+        {
+          "n": 7, "id": "leccion-07", "title": "Present simple",
+          "objective": "Hablar de hábitos y rutinas en presente.",
+          "vocab": [
+            {"en": "work", "pt": "trabalhar", "es": "trabajar"},
+            {"en": "study", "pt": "estudar", "es": "estudar"},
+            {"en": "every day", "pt": "todos os dias", "es": "cada día"},
+            {"en": "usually", "pt": "geralmente", "es": "normalmente"}
+          ],
+          "grammar": [
+            {"title": "He/She + s", "text": "I work, he works. She studies (y → ies)."},
+            {"title": "Negativo", "text": "I don't work, he doesn't work."}
+          ],
+          "examples": ["I study every day.", "She works in a hospital."],
+          "dialogue": [
+            {"who": "A", "text": "Do you work?"},
+            {"who": "B", "text": "Yes, I work in a shop."},
+            {"who": "A", "text": "Does she study?"},
+            {"who": "B", "text": "Yes, she studies every day."}
+          ],
+          "quiz": [
+            {"q": "He ___ coffee.", "options": ["drinks", "drink", "drinking"], "answer": 0, "why": "He → drinks."},
+            {"q": "Negativo de I work:", "options": ["I don't work", "I doesn't work", "I am not work"], "answer": 0, "why": "I don't + verbo."}
+          ],
+          "fill": [{"q": "Completa: She ___ (estudar) every day.", "answer": "studies"}]
+        },
+        {
+          "n": 8, "id": "leccion-08", "title": "Daily routine",
+          "objective": "Describir tu día con adverbios de frecuencia.",
+          "vocab": [
+            {"en": "wake up", "pt": "acordar", "es": "despertarse"},
+            {"en": "breakfast", "pt": "café da manhã", "es": "desayuno"},
+            {"en": "go to bed", "pt": "ir dormir", "es": "acostarse"},
+            {"en": "always", "pt": "sempre", "es": "siempre"}
+          ],
+          "grammar": [
+            {"title": "Frecuencia", "text": "always, usually, sometimes, never. Antes del verbo principal."},
+            {"title": "Hora", "text": "I get up at seven o'clock."}
+          ],
+          "examples": ["I always have breakfast at home.", "She never goes to bed late."],
+          "dialogue": [
+            {"who": "A", "text": "What time do you wake up?"},
+            {"who": "B", "text": "I wake up at six."},
+            {"who": "A", "text": "Do you always have breakfast?"},
+            {"who": "B", "text": "Yes, always."}
+          ],
+          "quiz": [
+            {"q": "Orden correcto:", "options": ["I always wake up early", "I wake always up early", "Always I wake up early"], "answer": 0, "why": "Frecuencia antes del verbo."},
+            {"q": "«Never» significa:", "options": ["nunca", "siempre", "a veces"], "answer": 0, "why": "Never = nunca."}
+          ],
+          "fill": [{"q": "Escribe «desayuno» en inglés.", "answer": "breakfast"}]
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "label": "A2 · Básico",
+      "lessons": [
+        {
+          "n": 9, "id": "leccion-09", "title": "Past simple: was / were",
+          "objective": "Contar cómo eras y dónde estabas.",
+          "vocab": [
+            {"en": "yesterday", "pt": "ontem", "es": "ayer"},
+            {"en": "last year", "pt": "ano passado", "es": "el año pasado"},
+            {"en": "born", "pt": "nascido", "es": "nacido"},
+            {"en": "child", "pt": "criança", "es": "niño"}
+          ],
+          "grammar": [
+            {"title": "Was / were", "text": "I/he/she was; you/we/they were."},
+            {"title": "Negativo", "text": "wasn't, weren't."}
+          ],
+          "examples": ["I was born in 2012.", "They were at home yesterday."],
+          "dialogue": [
+            {"who": "A", "text": "Where were you yesterday?"},
+            {"who": "B", "text": "I was at school."},
+            {"who": "A", "text": "Was it fun?"},
+            {"who": "B", "text": "Yes, it was."}
+          ],
+          "quiz": [
+            {"q": "They ___ at home.", "options": ["were", "was", "are"], "answer": 0, "why": "They → were."},
+            {"q": "Negativo de I was:", "options": ["I wasn't", "I weren't", "I am not"], "answer": 0, "why": "I was → wasn't."}
+          ],
+          "fill": [{"q": "Completa: She ___ born in Brazil.", "answer": "was"}]
+        },
+        {
+          "n": 10, "id": "leccion-10", "title": "Past simple: regular verbs",
+          "objective": "Narrar acciones pasadas con verbos regulares.",
+          "vocab": [
+            {"en": "play", "pt": "jogar", "es": "jugar"},
+            {"en": "watch", "pt": "assistir", "es": "ver"},
+            {"en": "visit", "pt": "visitar", "es": "visitar"},
+            {"en": "finished", "pt": "terminado", "es": "terminado"}
+          ],
+          "grammar": [
+            {"title": "Regla -ed", "text": "play → played, watch → watched, visit → visited."},
+            {"title": "Pronunciación", "text": "/t/, /d/ o /ɪd/ según el sonido final."}
+          ],
+          "examples": ["I watched a film last night.", "We visited our grandparents."],
+          "dialogue": [
+            {"who": "A", "text": "What did you do last weekend?"},
+            {"who": "B", "text": "I visited my family."},
+            {"who": "A", "text": "Did you play football?"},
+            {"who": "B", "text": "Yes, we played in the park."}
+          ],
+          "quiz": [
+            {"q": "Pasado de play:", "options": ["played", "plaied", "playing"], "answer": 0, "why": "play + ed = played."},
+            {"q": "We ___ a film.", "options": ["watched", "watch", "watches"], "answer": 0, "why": "watch + ed = watched."}
+          ],
+          "fill": [{"q": "Pasado de visit: ___", "answer": "visited"}]
+        },
+        {
+          "n": 11, "id": "leccion-11", "title": "Present continuous",
+          "objective": "Describir lo que ocurre ahora mismo.",
+          "vocab": [
+            {"en": "now", "pt": "agora", "es": "ahora"},
+            {"en": "right now", "pt": "agora mesmo", "es": "ahora mismo"},
+            {"en": "eat", "pt": "comer", "es": "comer"},
+            {"en": "sleep", "pt": "dormir", "es": "dormir"}
+          ],
+          "grammar": [
+            {"title": "Estructura", "text": "verbo to be + verbo-ing: I am eating."},
+            {"title": "Uso", "text": "Acción en curso, no un hábito."}
+          ],
+          "examples": ["She is sleeping now.", "They are playing football."],
+          "dialogue": [
+            {"who": "A", "text": "What are you doing?"},
+            {"who": "B", "text": "I am studying."},
+            {"who": "A", "text": "Is he sleeping?"},
+            {"who": "B", "text": "No, he is eating."}
+          ],
+          "quiz": [
+            {"q": "I ___ studying.", "options": ["am", "is", "are"], "answer": 0, "why": "I → am."},
+            {"q": "They ___ playing.", "options": ["are", "is", "am"], "answer": 0, "why": "They → are."}
+          ],
+          "fill": [{"q": "Completa: She is ___ (dormir) now.", "answer": "sleeping"}]
+        },
+        {
+          "n": 12, "id": "leccion-12", "title": "Future: going to",
+          "objective": "Hablar de planes e intenciones.",
+          "vocab": [
+            {"en": "plan", "pt": "plano", "es": "plan"},
+            {"en": "next week", "pt": "próxima semana", "es": "la próxima semana"},
+            {"en": "travel", "pt": "viajar", "es": "viajar"},
+            {"en": "study", "pt": "estudar", "es": "estudar"}
+          ],
+          "grammar": [
+            {"title": "Estructura", "text": "am/is/are + going to + verbo."},
+            {"title": "Predicción", "text": "Look at the clouds! It is going to rain."}
+          ],
+          "examples": ["I am going to travel next week.", "She is going to study tonight."],
+          "dialogue": [
+            {"who": "A", "text": "What are you going to do?"},
+            {"who": "B", "text": "I am going to visit London."},
+            {"who": "A", "text": "When?"},
+            {"who": "B", "text": "Next week."}
+          ],
+          "quiz": [
+            {"q": "I ___ going to travel.", "options": ["am", "is", "are"], "answer": 0, "why": "I → am."},
+            {"q": "«Next week» significa:", "options": ["la próxima semana", "ayer", "hoy"], "answer": 0, "why": "Next week = próxima semana."}
+          ],
+          "fill": [{"q": "Completa: She is going to ___ (viajar).", "answer": "travel"}]
+        },
+        {
+          "n": 13, "id": "leccion-13", "title": "Comparatives",
+          "objective": "Comparar personas, lugares y cosas.",
+          "vocab": [
+            {"en": "big", "pt": "grande", "es": "grande"},
+            {"en": "small", "pt": "pequeno", "es": "pequeño"},
+            {"en": "expensive", "pt": "caro", "es": "caro"},
+            {"en": "than", "pt": "que", "es": "que"}
+          ],
+          "grammar": [
+            {"title": "Regla", "text": "big → bigger, small → smaller; expensive → more expensive."},
+            {"title": "Estructura", "text": "A is bigger than B."}
+          ],
+          "examples": ["My city is bigger than my village.", "This book is more expensive than that one."],
+          "dialogue": [
+            {"who": "A", "text": "Which city is bigger?"},
+            {"who": "B", "text": "London is bigger than Oxford."},
+            {"who": "A", "text": "Is it more expensive?"},
+            {"who": "B", "text": "Yes, it is."}
+          ],
+          "quiz": [
+            {"q": "Comparativo de big:", "options": ["bigger", "more big", "biggest"], "answer": 0, "why": "big → bigger."},
+            {"q": "Comparativo de expensive:", "options": ["more expensive", "expensiver", "most expensive"], "answer": 0, "why": "Larga → more."}
+          ],
+          "fill": [{"q": "Completa: She is taller ___ me.", "answer": "than"}]
+        },
+        {
+          "n": 14, "id": "leccion-14", "title": "Food and drink",
+          "objective": "Pedir comida y bebida con cortesía.",
+          "vocab": [
+            {"en": "water", "pt": "água", "es": "agua"},
+            {"en": "bread", "pt": "pão", "es": "pan"},
+            {"en": "coffee", "pt": "café", "es": "café"},
+            {"en": "bill", "pt": "conta", "es": "cuenta"}
+          ],
+          "grammar": [
+            {"title": "Count / uncount", "text": "an apple, two apples; some water, some bread."},
+            {"title": "Pedir", "text": "I would like a coffee, please."}
+          ],
+          "examples": ["I would like some water.", "Can I have the bill, please?"],
+          "dialogue": [
+            {"who": "A", "text": "Good morning. What would you like?"},
+            {"who": "B", "text": "I would like a coffee and some bread."},
+            {"who": "A", "text": "Anything else?"},
+            {"who": "B", "text": "No, thank you. The bill, please."}
+          ],
+          "quiz": [
+            {"q": "«Bill» significa:", "options": ["cuenta", "café", "pan"], "answer": 0, "why": "Bill = cuenta."},
+            {"q": "Elige correcto:", "options": ["some water", "a water", "an water"], "answer": 0, "why": "Incontable → some."}
+          ],
+          "fill": [{"q": "Escribe «agua» en inglés.", "answer": "water"}]
+        },
+        {
+          "n": 15, "id": "leccion-15", "title": "Directions",
+          "objective": "Pedir y dar direcciones sencillas.",
+          "vocab": [
+            {"en": "left", "pt": "esquerda", "es": "izquierda"},
+            {"en": "right", "pt": "direita", "es": "derecha"},
+            {"en": "straight", "pt": "reto", "es": "recto"},
+            {"en": "station", "pt": "estação", "es": "estación"}
+          ],
+          "grammar": [
+            {"title": "Imperativo", "text": "Turn left. Go straight on."},
+            {"title": "Preposiciones", "text": "next to, opposite, between."}
+          ],
+          "examples": ["Go straight on and turn left.", "The station is next to the bank."],
+          "dialogue": [
+            {"who": "A", "text": "Excuse me, where is the station?"},
+            {"who": "B", "text": "Go straight on and turn right."},
+            {"who": "A", "text": "Is it far?"},
+            {"who": "B", "text": "No, it is next to the bank."}
+          ],
+          "quiz": [
+            {"q": "«Turn left» significa:", "options": ["gira a la izquierda", "gira a la derecha", "sigue recto"], "answer": 0, "why": "Left = izquierda."},
+            {"q": "«Straight on» significa:", "options": ["recto", "atrás", "cerca"], "answer": 0, "why": "Straight on = recto."}
+          ],
+          "fill": [{"q": "Escribe «derecha» en inglés.", "answer": "right"}]
+        },
+        {
+          "n": 16, "id": "leccion-16", "title": "Time and dates",
+          "objective": "Decir la hora y las fechas.",
+          "vocab": [
+            {"en": "o'clock", "pt": "em ponto", "es": "en punto"},
+            {"en": "half past", "pt": "meia", "es": "y media"},
+            {"en": "quarter", "pt": "quarto", "es": "cuarto"},
+            {"en": "date", "pt": "data", "es": "fecha"}
+          ],
+          "grammar": [
+            {"title": "Hora", "text": "It is half past nine. It is a quarter to ten."},
+            {"title": "Fecha", "text": "It is the 6th of December."}
+          ],
+          "examples": ["It is half past eight.", "My birthday is on the 3rd of May."],
+          "dialogue": [
+            {"who": "A", "text": "What time is it?"},
+            {"who": "B", "text": "It is half past nine."},
+            {"who": "A", "text": "What is the date today?"},
+            {"who": "B", "text": "It is the 6th of December."}
+          ],
+          "quiz": [
+            {"q": "«Half past nine» son las:", "options": ["9:30", "9:00", "10:30"], "answer": 0, "why": "Half past = y media."},
+            {"q": "«Quarter to ten» son las:", "options": ["9:45", "10:15", "9:15"], "answer": 0, "why": "Quarter to = menos cuarto."}
+          ],
+          "fill": [{"q": "Escribe «fecha» en inglés.", "answer": "date"}]
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "label": "B1 · Intermedio",
+      "lessons": [
+        {
+          "n": 17, "id": "leccion-17", "title": "Present perfect",
+          "objective": "Conectar pasado y presente con experiencias.",
+          "vocab": [
+            {"en": "ever", "pt": "alguma vez", "es": "alguna vez"},
+            {"en": "never", "pt": "nunca", "es": "nunca"},
+            {"en": "already", "pt": "já", "es": "ya"},
+            {"en": "yet", "pt": "ainda", "es": "todavía"}
+          ],
+          "grammar": [
+            {"title": "Estructura", "text": "have/has + participio: I have visited."},
+            {"title": "Uso", "text": "Experiencia sin fecha concreta; acción reciente."}
+          ],
+          "examples": ["I have never been to London.", "She has already finished."],
+          "dialogue": [
+            {"who": "A", "text": "Have you ever eaten sushi?"},
+            {"who": "B", "text": "Yes, I have."},
+            {"who": "A", "text": "Have you finished the book yet?"},
+            {"who": "B", "text": "Not yet."}
+          ],
+          "quiz": [
+            {"q": "She ___ finished.", "options": ["has", "have", "is"], "answer": 0, "why": "She → has."},
+            {"q": "«Yet» se usa en:", "options": ["negativas y preguntas", "afirmativas", "solo pasado"], "answer": 0, "why": "Yet en negativas/preguntas."}
+          ],
+          "fill": [{"q": "Completa: I have ___ (nunca) been to Paris.", "answer": "never"}]
+        },
+        {
+          "n": 18, "id": "leccion-18", "title": "First conditional",
+          "objective": "Hablar de situaciones reales y sus consecuencias.",
+          "vocab": [
+            {"en": "if", "pt": "se", "es": "si"},
+            {"en": "will", "pt": "futuro", "es": "futuro"},
+            {"en": "rain", "pt": "chover", "es": "llover"},
+            {"en": "stay", "pt": "ficar", "es": "quedarse"}
+          ],
+          "grammar": [
+            {"title": "Estructura", "text": "If + presente, will + verbo."},
+            {"title": "Orden", "text": "Puedes invertir las cláusulas con coma."}
+          ],
+          "examples": ["If it rains, we will stay at home.", "I will call you if I have time."],
+          "dialogue": [
+            {"who": "A", "text": "What will you do if it rains?"},
+            {"who": "B", "text": "I will stay at home."},
+            {"who": "A", "text": "And if it is sunny?"},
+            {"who": "B", "text": "We will go to the park."}
+          ],
+          "quiz": [
+            {"q": "If it ___ , we will stay.", "options": ["rains", "will rain", "rained"], "answer": 0, "why": "If + presente."},
+            {"q": "Orden correcto:", "options": ["If you study, you will pass", "If you will study, you pass", "You will pass if you study will"], "answer": 0, "why": "If + presente, will + verbo."}
+          ],
+          "fill": [{"q": "Completa: If I ___ (tener) time, I will help.", "answer": "have"}]
+        },
+        {
+          "n": 19, "id": "leccion-19", "title": "Second conditional",
+          "objective": "Imaginar situaciones hipotéticas.",
+          "vocab": [
+            {"en": "would", "pt": "condicional", "es": "condicional"},
+            {"en": "dream", "pt": "sonho", "es": "sueño"},
+            {"en": "win", "pt": "ganar", "es": "ganar"},
+            {"en": "lottery", "pt": "loteria", "es": "lotería"}
+          ],
+          "grammar": [
+            {"title": "Estructura", "text": "If + pasado, would + verbo."},
+            {"title": "Uso", "text": "Situación imaginaria o poco probable."}
+          ],
+          "examples": ["If I won the lottery, I would travel.", "If I were you, I would study."],
+          "dialogue": [
+            {"who": "A", "text": "What would you do if you won?"},
+            {"who": "B", "text": "I would buy a house."},
+            {"who": "A", "text": "And if you were me?"},
+            {"who": "B", "text": "I would study more."}
+          ],
+          "quiz": [
+            {"q": "If I ___ rich, I would travel.", "options": ["were", "am", "will be"], "answer": 0, "why": "If + pasado; were para todas."},
+            {"q": "«Would» es:", "options": ["condicional", "pasado", "futuro simple"], "answer": 0, "why": "Would = condicional."}
+          ],
+          "fill": [{"q": "Completa: If I were you, I ___ (estudiar) more.", "answer": "would study"}]
+        },
+        {
+          "n": 20, "id": "leccion-20", "title": "Passive voice",
+          "objective": "Describir acciones sin enfatizar quién las hace.",
+          "vocab": [
+            {"en": "build", "pt": "construir", "es": "construir"},
+            {"en": "make", "pt": "fazer", "es": "hacer"},
+            {"en": "by", "pt": "por", "es": "por"},
+            {"en": "process", "pt": "processo", "es": "proceso"}
+          ],
+          "grammar": [
+            {"title": "Estructura", "text": "to be + participio: The book was written."},
+            {"title": "Agente", "text": "by + agente, si importa."}
+          ],
+          "examples": ["The bridge was built in 1990.", "English is spoken here."],
+          "dialogue": [
+            {"who": "A", "text": "When was this castle built?"},
+            {"who": "B", "text": "It was built in the 12th century."},
+            {"who": "A", "text": "Is it made of stone?"},
+            {"who": "B", "text": "Yes, it is."}
+          ],
+          "quiz": [
+            {"q": "Pasiva de «They build houses»:", "options": ["Houses are built", "Houses build", "Houses are building"], "answer": 0, "why": "to be + participio."},
+            {"q": "«By» introduce:", "options": ["el agente", "el objeto", "el tiempo"], "answer": 0, "why": "by + agente."}
+          ],
+          "fill": [{"q": "Completa: The book was ___ (escribir) by Ana.", "answer": "written"}]
+        },
+        {
+          "n": 21, "id": "leccion-21", "title": "Reported speech",
+          "objective": "Contar lo que alguien dijo.",
+          "vocab": [
+            {"en": "say", "pt": "dizer", "es": "decir"},
+            {"en": "tell", "pt": "contar", "es": "contar"},
+            {"en": "ask", "pt": "perguntar", "es": "preguntar"},
+            {"en": "claim", "pt": "afirmar", "es": "afirmar"}
+          ],
+          "grammar": [
+            {"title": "Say / tell", "text": "say + that; tell + persona."},
+            {"title": "Retroceso", "text": "present → past; will → would."}
+          ],
+          "examples": ["She said that she was tired.", "He told me he would come."],
+          "dialogue": [
+            {"who": "A", "text": "What did she say?"},
+            {"who": "B", "text": "She said that she was busy."},
+            {"who": "A", "text": "And what did he tell you?"},
+            {"who": "B", "text": "He told me he would call."}
+          ],
+          "quiz": [
+            {"q": "«Tell» va seguido de:", "options": ["persona", "that", "nada"], "answer": 0, "why": "tell + persona."},
+            {"q": "«I am tired» → reported:", "options": ["He said he was tired", "He said he is tired", "He says he was tired"], "answer": 0, "why": "Retroceso a past."}
+          ],
+          "fill": [{"q": "Completa: She said that she ___ (estar) tired.", "answer": "was"}]
+        },
+        {
+          "n": 22, "id": "leccion-22", "title": "Relative clauses",
+          "objective": "Unir ideas con who, which, that.",
+          "vocab": [
+            {"en": "who", "pt": "quem", "es": "quien"},
+            {"en": "which", "pt": "que", "es": "que"},
+            {"en": "that", "pt": "que", "es": "que"},
+            {"en": "place", "pt": "lugar", "es": "lugar"}
+          ],
+          "grammar": [
+            {"title": "who", "text": "Personas: the man who lives here."},
+            {"title": "which / that", "text": "Cosas: the book which/that I read."}
+          ],
+          "examples": ["The girl who called is my sister.", "The car which I bought is red."],
+          "dialogue": [
+            {"who": "A", "text": "Who is the man who called?"},
+            {"who": "B", "text": "He is my uncle."},
+            {"who": "A", "text": "Is that the book which you wanted?"},
+            {"who": "B", "text": "Yes, that is it."}
+          ],
+          "quiz": [
+            {"q": "Personas:", "options": ["who", "which", "where"], "answer": 0, "why": "who para personas."},
+            {"q": "Cosas:", "options": ["which", "who", "whose"], "answer": 0, "why": "which para cosas."}
+          ],
+          "fill": [{"q": "Completa: The man ___ lives here is my father.", "answer": "who"}]
+        },
+        {
+          "n": 23, "id": "leccion-23", "title": "Modals of deduction",
+          "objective": "Deducir con must, might, can't.",
+          "vocab": [
+            {"en": "must", "pt": "deve", "es": "debe"},
+            {"en": "might", "pt": "poderia", "es": "podría"},
+            {"en": "can't", "pt": "não pode", "es": "no puede"},
+            {"en": "evidence", "pt": "evidência", "es": "evidencia"}
+          ],
+          "grammar": [
+            {"title": "Must", "text": "Certeza lógica: He must be at home."},
+            {"title": "Might / can't", "text": "Posibilidad: might; imposibilidad: can't."}
+          ],
+          "examples": ["She must be tired.", "That can't be true."],
+          "dialogue": [
+            {"who": "A", "text": "Why is the light on?"},
+            {"who": "B", "text": "Someone must be at home."},
+            {"who": "A", "text": "Can it be Ana?"},
+            {"who": "B", "text": "No, it can't be Ana. She is away."}
+          ],
+          "quiz": [
+            {"q": "Certeza lógica:", "options": ["must", "might", "can't"], "answer": 0, "why": "must = certeza."},
+            {"q": "Imposibilidad:", "options": ["can't", "must", "might"], "answer": 0, "why": "can't = imposible."}
+          ],
+          "fill": [{"q": "Completa: He ___ be at home; the light is on.", "answer": "must"}]
+        },
+        {
+          "n": 24, "id": "leccion-24", "title": "Writing an email",
+          "objective": "Escribir un correo formal y claro.",
+          "vocab": [
+            {"en": "dear", "pt": "caro", "es": "estimado"},
+            {"en": "regards", "pt": "atenciosamente", "es": "saludos"},
+            {"en": "attach", "pt": "anexar", "es": "adjuntar"},
+            {"en": "reply", "pt": "responder", "es": "responder"}
+          ],
+          "grammar": [
+            {"title": "Estructura", "text": "Saludo, motivo, cuerpo, despedida, firma."},
+            {"title": "Cortesía", "text": "I would like to, please, thank you."}
+          ],
+          "examples": ["Dear Sir, I am writing to ask about the course.", "Best regards, Ana."],
+          "dialogue": [
+            {"who": "A", "text": "How do I start a formal email?"},
+            {"who": "B", "text": "Use Dear Sir or Dear Ms."},
+            {"who": "A", "text": "And how do I end it?"},
+            {"who": "B", "text": "Best regards, then your name."}
+          ],
+          "quiz": [
+            {"q": "Despedida formal:", "options": ["Best regards", "Bye", "See ya"], "answer": 0, "why": "Best regards es formal."},
+            {"q": "«Attach» significa:", "options": ["adjuntar", "borrar", "leer"], "answer": 0, "why": "Attach = adjuntar."}
+          ],
+          "fill": [{"q": "Escribe «estimado» en inglés.", "answer": "dear"}]
+        }
+      ]
+    }
+  ]
+}
