@@ -11,7 +11,7 @@ __pycache__/
 htmlcov/
 playwright-report/
 
-# === AÃ±adido por mejora automÃ¡tica NOIACORE ===
+# === AÃƒÂ±adido por mejora automÃƒÂ¡tica NOIACORE ===
 # === OS ===
 .DS_Store
 ._*
@@ -109,4 +109,10 @@ secrets.json
 *.log
 npm-debug.log*
 yarn-integrity
-
+# === Higiene NOIACORE (2026-12-13) ===
+*.bak-*
+*.backup-*
+.env
+.env.*
+!.env.example
+!.env.sample
