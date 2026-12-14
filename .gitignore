@@ -116,3 +116,7 @@ yarn-integrity
 .env.*
 !.env.example
 !.env.sample
+
+# Local editor and recovery artifacts
+*.bak
+*.tmp
