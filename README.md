@@ -19,7 +19,7 @@ Português > Español > English > Català
 
 ## Uso
 
-Copiar los archivos de configuración de [belentani-forge](../belentani-forge/README.md) a la raíz de cualquier repositorio del ecosistema BELENTANI:
+Copiar los archivos de configuración de [belentani-forge](https://github.com/belentani7/belentani-forge#readme) a la raíz de cualquier repositorio del ecosistema BELENTANI:
 
 ```
 hygiene.yml
@@ -35,3 +35,9 @@ Este repositorio no contiene secretos. Todas las reglas de gitleaks están dise�
 ## Licencia
 
 MIT (código de configuración © Pedro Marcos Santos Belentani).
+
+
+## 🌌 Módulo Integrado BELENTANI MAX+ (Tutor IA, Voz Humana y Terminal Win)
+- **Tutor IA Adaptativo**: Asistencia pedagógica y técnica integrada.
+- **Voz Humana de Artista**: Síntesis de voz con perfil Belentani (andrógino sutil, close-mic, -14 LUFS).
+- **Terminal Windows 11 Simulada**: Interfaz de comandos interactiva integrada.
