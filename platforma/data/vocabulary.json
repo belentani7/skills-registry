@@ -1,0 +1,3512 @@
+[
+  {
+    "id": "v0001",
+    "en": "hello",
+    "pt": "olá",
+    "es": "hola",
+    "cefr": "A1",
+    "frequency": 1,
+    "audio": "/audio/hello.mp3",
+    "collocations": [],
+    "examples": [
+      "Hello, I am Pedro."
+    ]
+  },
+  {
+    "id": "v0002",
+    "en": "goodbye",
+    "pt": "adeus",
+    "es": "adiós",
+    "cefr": "A1",
+    "frequency": 2,
+    "audio": "/audio/goodbye.mp3",
+    "collocations": [],
+    "examples": [
+      "Hello, I am Pedro."
+    ]
+  },
+  {
+    "id": "v0003",
+    "en": "name",
+    "pt": "nome",
+    "es": "nombre",
+    "cefr": "A1",
+    "frequency": 3,
+    "audio": "/audio/name.mp3",
+    "collocations": [],
+    "examples": [
+      "Hello, I am Pedro."
+    ]
+  },
+  {
+    "id": "v0004",
+    "en": "please",
+    "pt": "por favor",
+    "es": "por favor",
+    "cefr": "A1",
+    "frequency": 4,
+    "audio": "/audio/please.mp3",
+    "collocations": [],
+    "examples": [
+      "Hello, I am Pedro."
+    ]
+  },
+  {
+    "id": "v0005",
+    "en": "thanks",
+    "pt": "obrigado",
+    "es": "gracias",
+    "cefr": "A1",
+    "frequency": 5,
+    "audio": "/audio/thanks.mp3",
+    "collocations": [],
+    "examples": [
+      "Hello, I am Pedro."
+    ]
+  },
+  {
+    "id": "v0006",
+    "en": "letter",
+    "pt": "letra",
+    "es": "letra",
+    "cefr": "A1",
+    "frequency": 6,
+    "audio": "/audio/letter.mp3",
+    "collocations": [],
+    "examples": [
+      "It is a book."
+    ]
+  },
+  {
+    "id": "v0007",
+    "en": "vowel",
+    "pt": "vogal",
+    "es": "vocal",
+    "cefr": "A1",
+    "frequency": 7,
+    "audio": "/audio/vowel.mp3",
+    "collocations": [],
+    "examples": [
+      "It is a book."
+    ]
+  },
+  {
+    "id": "v0008",
+    "en": "spell",
+    "pt": "soletrar",
+    "es": "deletrear",
+    "cefr": "A1",
+    "frequency": 8,
+    "audio": "/audio/spell.mp3",
+    "collocations": [],
+    "examples": [
+      "It is a book."
+    ]
+  },
+  {
+    "id": "v0009",
+    "en": "word",
+    "pt": "palavra",
+    "es": "palabra",
+    "cefr": "A1",
+    "frequency": 9,
+    "audio": "/audio/word.mp3",
+    "collocations": [],
+    "examples": [
+      "It is a book."
+    ]
+  },
+  {
+    "id": "v0010",
+    "en": "alphabet",
+    "pt": "alfabeto",
+    "es": "alfabeto",
+    "cefr": "A1",
+    "frequency": 10,
+    "audio": "/audio/alphabet.mp3",
+    "collocations": [],
+    "examples": [
+      "It is a book."
+    ]
+  },
+  {
+    "id": "v0011",
+    "en": "one",
+    "pt": "um",
+    "es": "uno",
+    "cefr": "A1",
+    "frequency": 11,
+    "audio": "/audio/one.mp3",
+    "collocations": [],
+    "examples": [
+      "I have two brothers."
+    ]
+  },
+  {
+    "id": "v0012",
+    "en": "ten",
+    "pt": "dez",
+    "es": "diez",
+    "cefr": "A1",
+    "frequency": 12,
+    "audio": "/audio/ten.mp3",
+    "collocations": [],
+    "examples": [
+      "I have two brothers."
+    ]
+  },
+  {
+    "id": "v0013",
+    "en": "twenty",
+    "pt": "vinte",
+    "es": "veinte",
+    "cefr": "A1",
+    "frequency": 13,
+    "audio": "/audio/twenty.mp3",
+    "collocations": [],
+    "examples": [
+      "I have two brothers."
+    ]
+  },
+  {
+    "id": "v0014",
+    "en": "how many",
+    "pt": "quantos",
+    "es": "cuántos",
+    "cefr": "A1",
+    "frequency": 14,
+    "audio": "/audio/how_many.mp3",
+    "collocations": [],
+    "examples": [
+      "I have two brothers."
+    ]
+  },
+  {
+    "id": "v0015",
+    "en": "number",
+    "pt": "número",
+    "es": "número",
+    "cefr": "A1",
+    "frequency": 15,
+    "audio": "/audio/number.mp3",
+    "collocations": [],
+    "examples": [
+      "I have two brothers."
+    ]
+  },
+  {
+    "id": "v0016",
+    "en": "teacher",
+    "pt": "professor",
+    "es": "profesor",
+    "cefr": "A1",
+    "frequency": 16,
+    "audio": "/audio/teacher.mp3",
+    "collocations": [],
+    "examples": [
+      "She is a teacher."
+    ]
+  },
+  {
+    "id": "v0017",
+    "en": "student",
+    "pt": "estudante",
+    "es": "estudiante",
+    "cefr": "A1",
+    "frequency": 17,
+    "audio": "/audio/student.mp3",
+    "collocations": [],
+    "examples": [
+      "She is a teacher."
+    ]
+  },
+  {
+    "id": "v0018",
+    "en": "happy",
+    "pt": "feliz",
+    "es": "feliz",
+    "cefr": "A1",
+    "frequency": 18,
+    "audio": "/audio/happy.mp3",
+    "collocations": [],
+    "examples": [
+      "She is a teacher."
+    ]
+  },
+  {
+    "id": "v0019",
+    "en": "tired",
+    "pt": "cansado",
+    "es": "cansado",
+    "cefr": "A1",
+    "frequency": 19,
+    "audio": "/audio/tired.mp3",
+    "collocations": [],
+    "examples": [
+      "She is a teacher."
+    ]
+  },
+  {
+    "id": "v0020",
+    "en": "doctor",
+    "pt": "médico",
+    "es": "médico",
+    "cefr": "A1",
+    "frequency": 20,
+    "audio": "/audio/doctor.mp3",
+    "collocations": [],
+    "examples": [
+      "She is a teacher."
+    ]
+  },
+  {
+    "id": "v0021",
+    "en": "I",
+    "pt": "eu",
+    "es": "yo",
+    "cefr": "A1",
+    "frequency": 21,
+    "audio": "/audio/I.mp3",
+    "collocations": [],
+    "examples": [
+      "He is my friend. I know him."
+    ]
+  },
+  {
+    "id": "v0022",
+    "en": "you",
+    "pt": "tu",
+    "es": "tú",
+    "cefr": "A1",
+    "frequency": 22,
+    "audio": "/audio/you.mp3",
+    "collocations": [],
+    "examples": [
+      "He is my friend. I know him."
+    ]
+  },
+  {
+    "id": "v0023",
+    "en": "they",
+    "pt": "eles",
+    "es": "ellos",
+    "cefr": "A1",
+    "frequency": 23,
+    "audio": "/audio/they.mp3",
+    "collocations": [],
+    "examples": [
+      "He is my friend. I know him."
+    ]
+  },
+  {
+    "id": "v0024",
+    "en": "we",
+    "pt": "nós",
+    "es": "nosotros",
+    "cefr": "A1",
+    "frequency": 24,
+    "audio": "/audio/we.mp3",
+    "collocations": [],
+    "examples": [
+      "He is my friend. I know him."
+    ]
+  },
+  {
+    "id": "v0025",
+    "en": "he",
+    "pt": "ele",
+    "es": "él",
+    "cefr": "A1",
+    "frequency": 25,
+    "audio": "/audio/he.mp3",
+    "collocations": [],
+    "examples": [
+      "He is my friend. I know him."
+    ]
+  },
+  {
+    "id": "v0026",
+    "en": "what",
+    "pt": "o que",
+    "es": "qué",
+    "cefr": "A1",
+    "frequency": 26,
+    "audio": "/audio/what.mp3",
+    "collocations": [],
+    "examples": [
+      "What is your name?"
+    ]
+  },
+  {
+    "id": "v0027",
+    "en": "where",
+    "pt": "onde",
+    "es": "dónde",
+    "cefr": "A1",
+    "frequency": 27,
+    "audio": "/audio/where.mp3",
+    "collocations": [],
+    "examples": [
+      "What is your name?"
+    ]
+  },
+  {
+    "id": "v0028",
+    "en": "city",
+    "pt": "cidade",
+    "es": "ciudad",
+    "cefr": "A1",
+    "frequency": 28,
+    "audio": "/audio/city.mp3",
+    "collocations": [],
+    "examples": [
+      "What is your name?"
+    ]
+  },
+  {
+    "id": "v0029",
+    "en": "home",
+    "pt": "casa",
+    "es": "hogar",
+    "cefr": "A1",
+    "frequency": 29,
+    "audio": "/audio/home.mp3",
+    "collocations": [],
+    "examples": [
+      "What is your name?"
+    ]
+  },
+  {
+    "id": "v0030",
+    "en": "country",
+    "pt": "país",
+    "es": "país",
+    "cefr": "A1",
+    "frequency": 30,
+    "audio": "/audio/country.mp3",
+    "collocations": [],
+    "examples": [
+      "What is your name?"
+    ]
+  },
+  {
+    "id": "v0031",
+    "en": "work",
+    "pt": "trabalhar",
+    "es": "trabajar",
+    "cefr": "A1",
+    "frequency": 31,
+    "audio": "/audio/work.mp3",
+    "collocations": [],
+    "examples": [
+      "I study every day."
+    ]
+  },
+  {
+    "id": "v0032",
+    "en": "study",
+    "pt": "estudar",
+    "es": "estudar",
+    "cefr": "A1",
+    "frequency": 32,
+    "audio": "/audio/study.mp3",
+    "collocations": [],
+    "examples": [
+      "I study every day."
+    ]
+  },
+  {
+    "id": "v0033",
+    "en": "every day",
+    "pt": "todos os dias",
+    "es": "cada día",
+    "cefr": "A1",
+    "frequency": 33,
+    "audio": "/audio/every_day.mp3",
+    "collocations": [],
+    "examples": [
+      "I study every day."
+    ]
+  },
+  {
+    "id": "v0034",
+    "en": "usually",
+    "pt": "geralmente",
+    "es": "normalmente",
+    "cefr": "A1",
+    "frequency": 34,
+    "audio": "/audio/usually.mp3",
+    "collocations": [],
+    "examples": [
+      "I study every day."
+    ]
+  },
+  {
+    "id": "v0035",
+    "en": "play",
+    "pt": "jogar",
+    "es": "jugar",
+    "cefr": "A1",
+    "frequency": 35,
+    "audio": "/audio/play.mp3",
+    "collocations": [],
+    "examples": [
+      "I study every day."
+    ]
+  },
+  {
+    "id": "v0036",
+    "en": "wake up",
+    "pt": "acordar",
+    "es": "despertarse",
+    "cefr": "A1",
+    "frequency": 36,
+    "audio": "/audio/wake_up.mp3",
+    "collocations": [],
+    "examples": [
+      "I always have breakfast at home."
+    ]
+  },
+  {
+    "id": "v0037",
+    "en": "breakfast",
+    "pt": "café da manhã",
+    "es": "desayuno",
+    "cefr": "A1",
+    "frequency": 37,
+    "audio": "/audio/breakfast.mp3",
+    "collocations": [],
+    "examples": [
+      "I always have breakfast at home."
+    ]
+  },
+  {
+    "id": "v0038",
+    "en": "go to bed",
+    "pt": "ir dormir",
+    "es": "acostarse",
+    "cefr": "A1",
+    "frequency": 38,
+    "audio": "/audio/go_to_bed.mp3",
+    "collocations": [],
+    "examples": [
+      "I always have breakfast at home."
+    ]
+  },
+  {
+    "id": "v0039",
+    "en": "always",
+    "pt": "sempre",
+    "es": "siempre",
+    "cefr": "A1",
+    "frequency": 39,
+    "audio": "/audio/always.mp3",
+    "collocations": [],
+    "examples": [
+      "I always have breakfast at home."
+    ]
+  },
+  {
+    "id": "v0040",
+    "en": "usually",
+    "pt": "geralmente",
+    "es": "normalmente",
+    "cefr": "A1",
+    "frequency": 40,
+    "audio": "/audio/usually.mp3",
+    "collocations": [],
+    "examples": [
+      "I always have breakfast at home."
+    ]
+  },
+  {
+    "id": "v0041",
+    "en": "mother",
+    "pt": "mãe",
+    "es": "madre",
+    "cefr": "A1",
+    "frequency": 41,
+    "audio": "/audio/mother.mp3",
+    "collocations": [],
+    "examples": [
+      "This is my mother."
+    ]
+  },
+  {
+    "id": "v0042",
+    "en": "father",
+    "pt": "pai",
+    "es": "padre",
+    "cefr": "A1",
+    "frequency": 42,
+    "audio": "/audio/father.mp3",
+    "collocations": [],
+    "examples": [
+      "This is my mother."
+    ]
+  },
+  {
+    "id": "v0043",
+    "en": "brother",
+    "pt": "irmão",
+    "es": "hermano",
+    "cefr": "A1",
+    "frequency": 43,
+    "audio": "/audio/brother.mp3",
+    "collocations": [],
+    "examples": [
+      "This is my mother."
+    ]
+  },
+  {
+    "id": "v0044",
+    "en": "sister",
+    "pt": "irmã",
+    "es": "hermana",
+    "cefr": "A1",
+    "frequency": 44,
+    "audio": "/audio/sister.mp3",
+    "collocations": [],
+    "examples": [
+      "This is my mother."
+    ]
+  },
+  {
+    "id": "v0045",
+    "en": "family",
+    "pt": "família",
+    "es": "familia",
+    "cefr": "A1",
+    "frequency": 45,
+    "audio": "/audio/family.mp3",
+    "collocations": [],
+    "examples": [
+      "This is my mother."
+    ]
+  },
+  {
+    "id": "v0046",
+    "en": "house",
+    "pt": "casa",
+    "es": "casa",
+    "cefr": "A1",
+    "frequency": 46,
+    "audio": "/audio/house.mp3",
+    "collocations": [],
+    "examples": [
+      "There is a garden."
+    ]
+  },
+  {
+    "id": "v0047",
+    "en": "kitchen",
+    "pt": "cozinha",
+    "es": "cocina",
+    "cefr": "A1",
+    "frequency": 47,
+    "audio": "/audio/kitchen.mp3",
+    "collocations": [],
+    "examples": [
+      "There is a garden."
+    ]
+  },
+  {
+    "id": "v0048",
+    "en": "bedroom",
+    "pt": "quarto",
+    "es": "dormitorio",
+    "cefr": "A1",
+    "frequency": 48,
+    "audio": "/audio/bedroom.mp3",
+    "collocations": [],
+    "examples": [
+      "There is a garden."
+    ]
+  },
+  {
+    "id": "v0049",
+    "en": "garden",
+    "pt": "jardim",
+    "es": "jardín",
+    "cefr": "A1",
+    "frequency": 49,
+    "audio": "/audio/garden.mp3",
+    "collocations": [],
+    "examples": [
+      "There is a garden."
+    ]
+  },
+  {
+    "id": "v0050",
+    "en": "bathroom",
+    "pt": "banheiro",
+    "es": "baño",
+    "cefr": "A1",
+    "frequency": 50,
+    "audio": "/audio/bathroom.mp3",
+    "collocations": [],
+    "examples": [
+      "There is a garden."
+    ]
+  },
+  {
+    "id": "v0051",
+    "en": "water",
+    "pt": "água",
+    "es": "agua",
+    "cefr": "A1",
+    "frequency": 51,
+    "audio": "/audio/water.mp3",
+    "collocations": [],
+    "examples": [
+      "I would like some water."
+    ]
+  },
+  {
+    "id": "v0052",
+    "en": "bread",
+    "pt": "pão",
+    "es": "pan",
+    "cefr": "A1",
+    "frequency": 52,
+    "audio": "/audio/bread.mp3",
+    "collocations": [],
+    "examples": [
+      "I would like some water."
+    ]
+  },
+  {
+    "id": "v0053",
+    "en": "coffee",
+    "pt": "café",
+    "es": "café",
+    "cefr": "A1",
+    "frequency": 53,
+    "audio": "/audio/coffee.mp3",
+    "collocations": [],
+    "examples": [
+      "I would like some water."
+    ]
+  },
+  {
+    "id": "v0054",
+    "en": "bill",
+    "pt": "conta",
+    "es": "cuenta",
+    "cefr": "A1",
+    "frequency": 54,
+    "audio": "/audio/bill.mp3",
+    "collocations": [],
+    "examples": [
+      "I would like some water."
+    ]
+  },
+  {
+    "id": "v0055",
+    "en": "menu",
+    "pt": "cardápio",
+    "es": "menú",
+    "cefr": "A1",
+    "frequency": 55,
+    "audio": "/audio/menu.mp3",
+    "collocations": [],
+    "examples": [
+      "I would like some water."
+    ]
+  },
+  {
+    "id": "v0056",
+    "en": "shirt",
+    "pt": "camisa",
+    "es": "camisa",
+    "cefr": "A1",
+    "frequency": 56,
+    "audio": "/audio/shirt.mp3",
+    "collocations": [],
+    "examples": [
+      "How much is this shirt?"
+    ]
+  },
+  {
+    "id": "v0057",
+    "en": "shoes",
+    "pt": "zapatos",
+    "es": "zapatos",
+    "cefr": "A1",
+    "frequency": 57,
+    "audio": "/audio/shoes.mp3",
+    "collocations": [],
+    "examples": [
+      "How much is this shirt?"
+    ]
+  },
+  {
+    "id": "v0058",
+    "en": "dress",
+    "pt": "vestido",
+    "es": "vestido",
+    "cefr": "A1",
+    "frequency": 58,
+    "audio": "/audio/dress.mp3",
+    "collocations": [],
+    "examples": [
+      "How much is this shirt?"
+    ]
+  },
+  {
+    "id": "v0059",
+    "en": "size",
+    "pt": "talla",
+    "es": "talla",
+    "cefr": "A1",
+    "frequency": 59,
+    "audio": "/audio/size.mp3",
+    "collocations": [],
+    "examples": [
+      "How much is this shirt?"
+    ]
+  },
+  {
+    "id": "v0060",
+    "en": "color",
+    "pt": "color",
+    "es": "color",
+    "cefr": "A1",
+    "frequency": 60,
+    "audio": "/audio/color.mp3",
+    "collocations": [],
+    "examples": [
+      "How much is this shirt?"
+    ]
+  },
+  {
+    "id": "v0061",
+    "en": "o'clock",
+    "pt": "em ponto",
+    "es": "en punto",
+    "cefr": "A1",
+    "frequency": 61,
+    "audio": "/audio/o'clock.mp3",
+    "collocations": [],
+    "examples": [
+      "It is half past eight."
+    ]
+  },
+  {
+    "id": "v0062",
+    "en": "half past",
+    "pt": "meia",
+    "es": "y media",
+    "cefr": "A1",
+    "frequency": 62,
+    "audio": "/audio/half_past.mp3",
+    "collocations": [],
+    "examples": [
+      "It is half past eight."
+    ]
+  },
+  {
+    "id": "v0063",
+    "en": "quarter",
+    "pt": "quarto",
+    "es": "cuarto",
+    "cefr": "A1",
+    "frequency": 63,
+    "audio": "/audio/quarter.mp3",
+    "collocations": [],
+    "examples": [
+      "It is half past eight."
+    ]
+  },
+  {
+    "id": "v0064",
+    "en": "date",
+    "pt": "data",
+    "es": "fecha",
+    "cefr": "A1",
+    "frequency": 64,
+    "audio": "/audio/date.mp3",
+    "collocations": [],
+    "examples": [
+      "It is half past eight."
+    ]
+  },
+  {
+    "id": "v0065",
+    "en": "morning",
+    "pt": "manhã",
+    "es": "mañana",
+    "cefr": "A1",
+    "frequency": 65,
+    "audio": "/audio/morning.mp3",
+    "collocations": [],
+    "examples": [
+      "It is half past eight."
+    ]
+  },
+  {
+    "id": "v0066",
+    "en": "sun",
+    "pt": "sol",
+    "es": "sol",
+    "cefr": "A1",
+    "frequency": 66,
+    "audio": "/audio/sun.mp3",
+    "collocations": [],
+    "examples": [
+      "It is sunny today."
+    ]
+  },
+  {
+    "id": "v0067",
+    "en": "rain",
+    "pt": "chuva",
+    "es": "lluvia",
+    "cefr": "A1",
+    "frequency": 67,
+    "audio": "/audio/rain.mp3",
+    "collocations": [],
+    "examples": [
+      "It is sunny today."
+    ]
+  },
+  {
+    "id": "v0068",
+    "en": "cold",
+    "pt": "frio",
+    "es": "frío",
+    "cefr": "A1",
+    "frequency": 68,
+    "audio": "/audio/cold.mp3",
+    "collocations": [],
+    "examples": [
+      "It is sunny today."
+    ]
+  },
+  {
+    "id": "v0069",
+    "en": "hot",
+    "pt": "calor",
+    "es": "calor",
+    "cefr": "A1",
+    "frequency": 69,
+    "audio": "/audio/hot.mp3",
+    "collocations": [],
+    "examples": [
+      "It is sunny today."
+    ]
+  },
+  {
+    "id": "v0070",
+    "en": "snow",
+    "pt": "neve",
+    "es": "nieve",
+    "cefr": "A1",
+    "frequency": 70,
+    "audio": "/audio/snow.mp3",
+    "collocations": [],
+    "examples": [
+      "It is sunny today."
+    ]
+  },
+  {
+    "id": "v0071",
+    "en": "red",
+    "pt": "vermelho",
+    "es": "rojo",
+    "cefr": "A1",
+    "frequency": 71,
+    "audio": "/audio/red.mp3",
+    "collocations": [],
+    "examples": [
+      "What color is it?"
+    ]
+  },
+  {
+    "id": "v0072",
+    "en": "blue",
+    "pt": "azul",
+    "es": "azul",
+    "cefr": "A1",
+    "frequency": 72,
+    "audio": "/audio/blue.mp3",
+    "collocations": [],
+    "examples": [
+      "What color is it?"
+    ]
+  },
+  {
+    "id": "v0073",
+    "en": "green",
+    "pt": "verde",
+    "es": "verde",
+    "cefr": "A1",
+    "frequency": 73,
+    "audio": "/audio/green.mp3",
+    "collocations": [],
+    "examples": [
+      "What color is it?"
+    ]
+  },
+  {
+    "id": "v0074",
+    "en": "yellow",
+    "pt": "amarelo",
+    "es": "amarillo",
+    "cefr": "A1",
+    "frequency": 74,
+    "audio": "/audio/yellow.mp3",
+    "collocations": [],
+    "examples": [
+      "What color is it?"
+    ]
+  },
+  {
+    "id": "v0075",
+    "en": "black",
+    "pt": "preto",
+    "es": "negro",
+    "cefr": "A1",
+    "frequency": 75,
+    "audio": "/audio/black.mp3",
+    "collocations": [],
+    "examples": [
+      "What color is it?"
+    ]
+  },
+  {
+    "id": "v0076",
+    "en": "dog",
+    "pt": "cachorro",
+    "es": "perro",
+    "cefr": "A1",
+    "frequency": 76,
+    "audio": "/audio/dog.mp3",
+    "collocations": [],
+    "examples": [
+      "There is a dog in the garden."
+    ]
+  },
+  {
+    "id": "v0077",
+    "en": "cat",
+    "pt": "gato",
+    "es": "gato",
+    "cefr": "A1",
+    "frequency": 77,
+    "audio": "/audio/cat.mp3",
+    "collocations": [],
+    "examples": [
+      "There is a dog in the garden."
+    ]
+  },
+  {
+    "id": "v0078",
+    "en": "bird",
+    "pt": "pájaro",
+    "es": "pájaro",
+    "cefr": "A1",
+    "frequency": 78,
+    "audio": "/audio/bird.mp3",
+    "collocations": [],
+    "examples": [
+      "There is a dog in the garden."
+    ]
+  },
+  {
+    "id": "v0079",
+    "en": "fish",
+    "pt": "peixe",
+    "es": "pez",
+    "cefr": "A1",
+    "frequency": 79,
+    "audio": "/audio/fish.mp3",
+    "collocations": [],
+    "examples": [
+      "There is a dog in the garden."
+    ]
+  },
+  {
+    "id": "v0080",
+    "en": "horse",
+    "pt": "cavalo",
+    "es": "caballo",
+    "cefr": "A1",
+    "frequency": 80,
+    "audio": "/audio/horse.mp3",
+    "collocations": [],
+    "examples": [
+      "There is a dog in the garden."
+    ]
+  },
+  {
+    "id": "v0081",
+    "en": "football",
+    "pt": "futebol",
+    "es": "fútbol",
+    "cefr": "A1",
+    "frequency": 81,
+    "audio": "/audio/football.mp3",
+    "collocations": [],
+    "examples": [
+      "I can swim very well."
+    ]
+  },
+  {
+    "id": "v0082",
+    "en": "swim",
+    "pt": "nadar",
+    "es": "nadar",
+    "cefr": "A1",
+    "frequency": 82,
+    "audio": "/audio/swim.mp3",
+    "collocations": [],
+    "examples": [
+      "I can swim very well."
+    ]
+  },
+  {
+    "id": "v0083",
+    "en": "run",
+    "pt": "correr",
+    "es": "correr",
+    "cefr": "A1",
+    "frequency": 83,
+    "audio": "/audio/run.mp3",
+    "collocations": [],
+    "examples": [
+      "I can swim very well."
+    ]
+  },
+  {
+    "id": "v0084",
+    "en": "team",
+    "pt": "equipe",
+    "es": "equipo",
+    "cefr": "A1",
+    "frequency": 84,
+    "audio": "/audio/team.mp3",
+    "collocations": [],
+    "examples": [
+      "I can swim very well."
+    ]
+  },
+  {
+    "id": "v0085",
+    "en": "win",
+    "pt": "ganhar",
+    "es": "ganar",
+    "cefr": "A1",
+    "frequency": 85,
+    "audio": "/audio/win.mp3",
+    "collocations": [],
+    "examples": [
+      "I can swim very well."
+    ]
+  },
+  {
+    "id": "v0086",
+    "en": "bus",
+    "pt": "ônibus",
+    "es": "autobús",
+    "cefr": "A1",
+    "frequency": 86,
+    "audio": "/audio/bus.mp3",
+    "collocations": [],
+    "examples": [
+      "How do I get to the station?"
+    ]
+  },
+  {
+    "id": "v0087",
+    "en": "train",
+    "pt": "trem",
+    "es": "tren",
+    "cefr": "A1",
+    "frequency": 87,
+    "audio": "/audio/train.mp3",
+    "collocations": [],
+    "examples": [
+      "How do I get to the station?"
+    ]
+  },
+  {
+    "id": "v0088",
+    "en": "ticket",
+    "pt": "bilhete",
+    "es": "billete",
+    "cefr": "A1",
+    "frequency": 88,
+    "audio": "/audio/ticket.mp3",
+    "collocations": [],
+    "examples": [
+      "How do I get to the station?"
+    ]
+  },
+  {
+    "id": "v0089",
+    "en": "station",
+    "pt": "estação",
+    "es": "estación",
+    "cefr": "A1",
+    "frequency": 89,
+    "audio": "/audio/station.mp3",
+    "collocations": [],
+    "examples": [
+      "How do I get to the station?"
+    ]
+  },
+  {
+    "id": "v0090",
+    "en": "airport",
+    "pt": "aeroporto",
+    "es": "aeropuerto",
+    "cefr": "A1",
+    "frequency": 90,
+    "audio": "/audio/airport.mp3",
+    "collocations": [],
+    "examples": [
+      "How do I get to the station?"
+    ]
+  },
+  {
+    "id": "v0091",
+    "en": "review",
+    "pt": "revisão",
+    "es": "repaso",
+    "cefr": "A1",
+    "frequency": 91,
+    "audio": "/audio/review.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0092",
+    "en": "practice",
+    "pt": "prática",
+    "es": "práctica",
+    "cefr": "A1",
+    "frequency": 92,
+    "audio": "/audio/practice.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0093",
+    "en": "improve",
+    "pt": "melhorar",
+    "es": "mejorar",
+    "cefr": "A1",
+    "frequency": 93,
+    "audio": "/audio/improve.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0094",
+    "en": "remember",
+    "pt": "lembrar",
+    "es": "recordar",
+    "cefr": "A1",
+    "frequency": 94,
+    "audio": "/audio/remember.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0095",
+    "en": "forget",
+    "pt": "esquecer",
+    "es": "olvidar",
+    "cefr": "A1",
+    "frequency": 95,
+    "audio": "/audio/forget.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0096",
+    "en": "yesterday",
+    "pt": "ontem",
+    "es": "ayer",
+    "cefr": "A2",
+    "frequency": 96,
+    "audio": "/audio/yesterday.mp3",
+    "collocations": [],
+    "examples": [
+      "I was born in 2012."
+    ]
+  },
+  {
+    "id": "v0097",
+    "en": "last year",
+    "pt": "ano passado",
+    "es": "el año pasado",
+    "cefr": "A2",
+    "frequency": 97,
+    "audio": "/audio/last_year.mp3",
+    "collocations": [],
+    "examples": [
+      "I was born in 2012."
+    ]
+  },
+  {
+    "id": "v0098",
+    "en": "born",
+    "pt": "nascido",
+    "es": "nacido",
+    "cefr": "A2",
+    "frequency": 98,
+    "audio": "/audio/born.mp3",
+    "collocations": [],
+    "examples": [
+      "I was born in 2012."
+    ]
+  },
+  {
+    "id": "v0099",
+    "en": "child",
+    "pt": "criança",
+    "es": "niño",
+    "cefr": "A2",
+    "frequency": 99,
+    "audio": "/audio/child.mp3",
+    "collocations": [],
+    "examples": [
+      "I was born in 2012."
+    ]
+  },
+  {
+    "id": "v0100",
+    "en": "young",
+    "pt": "jovem",
+    "es": "joven",
+    "cefr": "A2",
+    "frequency": 100,
+    "audio": "/audio/young.mp3",
+    "collocations": [],
+    "examples": [
+      "I was born in 2012."
+    ]
+  },
+  {
+    "id": "v0101",
+    "en": "play",
+    "pt": "jogar",
+    "es": "jugar",
+    "cefr": "A2",
+    "frequency": 101,
+    "audio": "/audio/play.mp3",
+    "collocations": [],
+    "examples": [
+      "I watched a film last night."
+    ]
+  },
+  {
+    "id": "v0102",
+    "en": "watch",
+    "pt": "assistir",
+    "es": "ver",
+    "cefr": "A2",
+    "frequency": 102,
+    "audio": "/audio/watch.mp3",
+    "collocations": [],
+    "examples": [
+      "I watched a film last night."
+    ]
+  },
+  {
+    "id": "v0103",
+    "en": "visit",
+    "pt": "visitar",
+    "es": "visitar",
+    "cefr": "A2",
+    "frequency": 103,
+    "audio": "/audio/visit.mp3",
+    "collocations": [],
+    "examples": [
+      "I watched a film last night."
+    ]
+  },
+  {
+    "id": "v0104",
+    "en": "finished",
+    "pt": "terminado",
+    "es": "terminado",
+    "cefr": "A2",
+    "frequency": 104,
+    "audio": "/audio/finished.mp3",
+    "collocations": [],
+    "examples": [
+      "I watched a film last night."
+    ]
+  },
+  {
+    "id": "v0105",
+    "en": "walked",
+    "pt": "caminhado",
+    "es": "caminado",
+    "cefr": "A2",
+    "frequency": 105,
+    "audio": "/audio/walked.mp3",
+    "collocations": [],
+    "examples": [
+      "I watched a film last night."
+    ]
+  },
+  {
+    "id": "v0106",
+    "en": "go",
+    "pt": "ir",
+    "es": "ir",
+    "cefr": "A2",
+    "frequency": 106,
+    "audio": "/audio/go.mp3",
+    "collocations": [],
+    "examples": [
+      "I went to the park."
+    ]
+  },
+  {
+    "id": "v0107",
+    "en": "eat",
+    "pt": "comer",
+    "es": "comer",
+    "cefr": "A2",
+    "frequency": 107,
+    "audio": "/audio/eat.mp3",
+    "collocations": [],
+    "examples": [
+      "I went to the park."
+    ]
+  },
+  {
+    "id": "v0108",
+    "en": "see",
+    "pt": "ver",
+    "es": "ver",
+    "cefr": "A2",
+    "frequency": 108,
+    "audio": "/audio/see.mp3",
+    "collocations": [],
+    "examples": [
+      "I went to the park."
+    ]
+  },
+  {
+    "id": "v0109",
+    "en": "buy",
+    "pt": "comprar",
+    "es": "comprar",
+    "cefr": "A2",
+    "frequency": 109,
+    "audio": "/audio/buy.mp3",
+    "collocations": [],
+    "examples": [
+      "I went to the park."
+    ]
+  },
+  {
+    "id": "v0110",
+    "en": "drink",
+    "pt": "beber",
+    "es": "beber",
+    "cefr": "A2",
+    "frequency": 110,
+    "audio": "/audio/drink.mp3",
+    "collocations": [],
+    "examples": [
+      "I went to the park."
+    ]
+  },
+  {
+    "id": "v0111",
+    "en": "now",
+    "pt": "agora",
+    "es": "ahora",
+    "cefr": "A2",
+    "frequency": 111,
+    "audio": "/audio/now.mp3",
+    "collocations": [],
+    "examples": [
+      "She is sleeping now."
+    ]
+  },
+  {
+    "id": "v0112",
+    "en": "right now",
+    "pt": "agora mesmo",
+    "es": "ahora mismo",
+    "cefr": "A2",
+    "frequency": 112,
+    "audio": "/audio/right_now.mp3",
+    "collocations": [],
+    "examples": [
+      "She is sleeping now."
+    ]
+  },
+  {
+    "id": "v0113",
+    "en": "eat",
+    "pt": "comer",
+    "es": "comer",
+    "cefr": "A2",
+    "frequency": 113,
+    "audio": "/audio/eat.mp3",
+    "collocations": [],
+    "examples": [
+      "She is sleeping now."
+    ]
+  },
+  {
+    "id": "v0114",
+    "en": "sleep",
+    "pt": "dormir",
+    "es": "dormir",
+    "cefr": "A2",
+    "frequency": 114,
+    "audio": "/audio/sleep.mp3",
+    "collocations": [],
+    "examples": [
+      "She is sleeping now."
+    ]
+  },
+  {
+    "id": "v0115",
+    "en": "reading",
+    "pt": "leyendo",
+    "es": "leyendo",
+    "cefr": "A2",
+    "frequency": 115,
+    "audio": "/audio/reading.mp3",
+    "collocations": [],
+    "examples": [
+      "She is sleeping now."
+    ]
+  },
+  {
+    "id": "v0116",
+    "en": "plan",
+    "pt": "plano",
+    "es": "plan",
+    "cefr": "A2",
+    "frequency": 116,
+    "audio": "/audio/plan.mp3",
+    "collocations": [],
+    "examples": [
+      "I am going to travel next week."
+    ]
+  },
+  {
+    "id": "v0117",
+    "en": "next week",
+    "pt": "próxima semana",
+    "es": "la próxima semana",
+    "cefr": "A2",
+    "frequency": 117,
+    "audio": "/audio/next_week.mp3",
+    "collocations": [],
+    "examples": [
+      "I am going to travel next week."
+    ]
+  },
+  {
+    "id": "v0118",
+    "en": "travel",
+    "pt": "viajar",
+    "es": "viajar",
+    "cefr": "A2",
+    "frequency": 118,
+    "audio": "/audio/travel.mp3",
+    "collocations": [],
+    "examples": [
+      "I am going to travel next week."
+    ]
+  },
+  {
+    "id": "v0119",
+    "en": "study",
+    "pt": "estudar",
+    "es": "estudar",
+    "cefr": "A2",
+    "frequency": 119,
+    "audio": "/audio/study.mp3",
+    "collocations": [],
+    "examples": [
+      "I am going to travel next week."
+    ]
+  },
+  {
+    "id": "v0120",
+    "en": "visit",
+    "pt": "visitar",
+    "es": "visitar",
+    "cefr": "A2",
+    "frequency": 120,
+    "audio": "/audio/visit.mp3",
+    "collocations": [],
+    "examples": [
+      "I am going to travel next week."
+    ]
+  },
+  {
+    "id": "v0121",
+    "en": "big",
+    "pt": "grande",
+    "es": "grande",
+    "cefr": "A2",
+    "frequency": 121,
+    "audio": "/audio/big.mp3",
+    "collocations": [],
+    "examples": [
+      "My city is bigger than my village."
+    ]
+  },
+  {
+    "id": "v0122",
+    "en": "small",
+    "pt": "pequeno",
+    "es": "pequeño",
+    "cefr": "A2",
+    "frequency": 122,
+    "audio": "/audio/small.mp3",
+    "collocations": [],
+    "examples": [
+      "My city is bigger than my village."
+    ]
+  },
+  {
+    "id": "v0123",
+    "en": "expensive",
+    "pt": "caro",
+    "es": "caro",
+    "cefr": "A2",
+    "frequency": 123,
+    "audio": "/audio/expensive.mp3",
+    "collocations": [],
+    "examples": [
+      "My city is bigger than my village."
+    ]
+  },
+  {
+    "id": "v0124",
+    "en": "than",
+    "pt": "que",
+    "es": "que",
+    "cefr": "A2",
+    "frequency": 124,
+    "audio": "/audio/than.mp3",
+    "collocations": [],
+    "examples": [
+      "My city is bigger than my village."
+    ]
+  },
+  {
+    "id": "v0125",
+    "en": "cheap",
+    "pt": "barato",
+    "es": "barato",
+    "cefr": "A2",
+    "frequency": 125,
+    "audio": "/audio/cheap.mp3",
+    "collocations": [],
+    "examples": [
+      "My city is bigger than my village."
+    ]
+  },
+  {
+    "id": "v0126",
+    "en": "water",
+    "pt": "água",
+    "es": "agua",
+    "cefr": "A2",
+    "frequency": 126,
+    "audio": "/audio/water.mp3",
+    "collocations": [],
+    "examples": [
+      "I would like some water."
+    ]
+  },
+  {
+    "id": "v0127",
+    "en": "bread",
+    "pt": "pão",
+    "es": "pan",
+    "cefr": "A2",
+    "frequency": 127,
+    "audio": "/audio/bread.mp3",
+    "collocations": [],
+    "examples": [
+      "I would like some water."
+    ]
+  },
+  {
+    "id": "v0128",
+    "en": "coffee",
+    "pt": "café",
+    "es": "café",
+    "cefr": "A2",
+    "frequency": 128,
+    "audio": "/audio/coffee.mp3",
+    "collocations": [],
+    "examples": [
+      "I would like some water."
+    ]
+  },
+  {
+    "id": "v0129",
+    "en": "bill",
+    "pt": "conta",
+    "es": "cuenta",
+    "cefr": "A2",
+    "frequency": 129,
+    "audio": "/audio/bill.mp3",
+    "collocations": [],
+    "examples": [
+      "I would like some water."
+    ]
+  },
+  {
+    "id": "v0130",
+    "en": "menu",
+    "pt": "cardápio",
+    "es": "menú",
+    "cefr": "A2",
+    "frequency": 130,
+    "audio": "/audio/menu.mp3",
+    "collocations": [],
+    "examples": [
+      "I would like some water."
+    ]
+  },
+  {
+    "id": "v0131",
+    "en": "left",
+    "pt": "esquerda",
+    "es": "izquierda",
+    "cefr": "A2",
+    "frequency": 131,
+    "audio": "/audio/left.mp3",
+    "collocations": [],
+    "examples": [
+      "Go straight on and turn left."
+    ]
+  },
+  {
+    "id": "v0132",
+    "en": "right",
+    "pt": "direita",
+    "es": "derecha",
+    "cefr": "A2",
+    "frequency": 132,
+    "audio": "/audio/right.mp3",
+    "collocations": [],
+    "examples": [
+      "Go straight on and turn left."
+    ]
+  },
+  {
+    "id": "v0133",
+    "en": "straight",
+    "pt": "reto",
+    "es": "recto",
+    "cefr": "A2",
+    "frequency": 133,
+    "audio": "/audio/straight.mp3",
+    "collocations": [],
+    "examples": [
+      "Go straight on and turn left."
+    ]
+  },
+  {
+    "id": "v0134",
+    "en": "station",
+    "pt": "estação",
+    "es": "estación",
+    "cefr": "A2",
+    "frequency": 134,
+    "audio": "/audio/station.mp3",
+    "collocations": [],
+    "examples": [
+      "Go straight on and turn left."
+    ]
+  },
+  {
+    "id": "v0135",
+    "en": "bank",
+    "pt": "banco",
+    "es": "banco",
+    "cefr": "A2",
+    "frequency": 135,
+    "audio": "/audio/bank.mp3",
+    "collocations": [],
+    "examples": [
+      "Go straight on and turn left."
+    ]
+  },
+  {
+    "id": "v0136",
+    "en": "o'clock",
+    "pt": "em ponto",
+    "es": "en punto",
+    "cefr": "A2",
+    "frequency": 136,
+    "audio": "/audio/o'clock.mp3",
+    "collocations": [],
+    "examples": [
+      "It is half past eight."
+    ]
+  },
+  {
+    "id": "v0137",
+    "en": "half past",
+    "pt": "meia",
+    "es": "y media",
+    "cefr": "A2",
+    "frequency": 137,
+    "audio": "/audio/half_past.mp3",
+    "collocations": [],
+    "examples": [
+      "It is half past eight."
+    ]
+  },
+  {
+    "id": "v0138",
+    "en": "quarter",
+    "pt": "quarto",
+    "es": "cuarto",
+    "cefr": "A2",
+    "frequency": 138,
+    "audio": "/audio/quarter.mp3",
+    "collocations": [],
+    "examples": [
+      "It is half past eight."
+    ]
+  },
+  {
+    "id": "v0139",
+    "en": "date",
+    "pt": "data",
+    "es": "fecha",
+    "cefr": "A2",
+    "frequency": 139,
+    "audio": "/audio/date.mp3",
+    "collocations": [],
+    "examples": [
+      "It is half past eight."
+    ]
+  },
+  {
+    "id": "v0140",
+    "en": "month",
+    "pt": "mês",
+    "es": "mes",
+    "cefr": "A2",
+    "frequency": 140,
+    "audio": "/audio/month.mp3",
+    "collocations": [],
+    "examples": [
+      "It is half past eight."
+    ]
+  },
+  {
+    "id": "v0141",
+    "en": "ever",
+    "pt": "alguma vez",
+    "es": "alguna vez",
+    "cefr": "A2",
+    "frequency": 141,
+    "audio": "/audio/ever.mp3",
+    "collocations": [],
+    "examples": [
+      "I have never been to London."
+    ]
+  },
+  {
+    "id": "v0142",
+    "en": "never",
+    "pt": "nunca",
+    "es": "nunca",
+    "cefr": "A2",
+    "frequency": 142,
+    "audio": "/audio/never.mp3",
+    "collocations": [],
+    "examples": [
+      "I have never been to London."
+    ]
+  },
+  {
+    "id": "v0143",
+    "en": "already",
+    "pt": "já",
+    "es": "ya",
+    "cefr": "A2",
+    "frequency": 143,
+    "audio": "/audio/already.mp3",
+    "collocations": [],
+    "examples": [
+      "I have never been to London."
+    ]
+  },
+  {
+    "id": "v0144",
+    "en": "yet",
+    "pt": "ainda",
+    "es": "todavía",
+    "cefr": "A2",
+    "frequency": 144,
+    "audio": "/audio/yet.mp3",
+    "collocations": [],
+    "examples": [
+      "I have never been to London."
+    ]
+  },
+  {
+    "id": "v0145",
+    "en": "just",
+    "pt": "acabar de",
+    "es": "acabar de",
+    "cefr": "A2",
+    "frequency": 145,
+    "audio": "/audio/just.mp3",
+    "collocations": [],
+    "examples": [
+      "I have never been to London."
+    ]
+  },
+  {
+    "id": "v0146",
+    "en": "if",
+    "pt": "se",
+    "es": "si",
+    "cefr": "A2",
+    "frequency": 146,
+    "audio": "/audio/if.mp3",
+    "collocations": [],
+    "examples": [
+      "If it rains, we will stay at home."
+    ]
+  },
+  {
+    "id": "v0147",
+    "en": "will",
+    "pt": "futuro",
+    "es": "futuro",
+    "cefr": "A2",
+    "frequency": 147,
+    "audio": "/audio/will.mp3",
+    "collocations": [],
+    "examples": [
+      "If it rains, we will stay at home."
+    ]
+  },
+  {
+    "id": "v0148",
+    "en": "rain",
+    "pt": "chover",
+    "es": "llover",
+    "cefr": "A2",
+    "frequency": 148,
+    "audio": "/audio/rain.mp3",
+    "collocations": [],
+    "examples": [
+      "If it rains, we will stay at home."
+    ]
+  },
+  {
+    "id": "v0149",
+    "en": "stay",
+    "pt": "ficar",
+    "es": "quedarse",
+    "cefr": "A2",
+    "frequency": 149,
+    "audio": "/audio/stay.mp3",
+    "collocations": [],
+    "examples": [
+      "If it rains, we will stay at home."
+    ]
+  },
+  {
+    "id": "v0150",
+    "en": "go",
+    "pt": "ir",
+    "es": "ir",
+    "cefr": "A2",
+    "frequency": 150,
+    "audio": "/audio/go.mp3",
+    "collocations": [],
+    "examples": [
+      "If it rains, we will stay at home."
+    ]
+  },
+  {
+    "id": "v0151",
+    "en": "would",
+    "pt": "condicional",
+    "es": "condicional",
+    "cefr": "A2",
+    "frequency": 151,
+    "audio": "/audio/would.mp3",
+    "collocations": [],
+    "examples": [
+      "If I won the lottery, I would travel."
+    ]
+  },
+  {
+    "id": "v0152",
+    "en": "dream",
+    "pt": "sonho",
+    "es": "sueño",
+    "cefr": "A2",
+    "frequency": 152,
+    "audio": "/audio/dream.mp3",
+    "collocations": [],
+    "examples": [
+      "If I won the lottery, I would travel."
+    ]
+  },
+  {
+    "id": "v0153",
+    "en": "win",
+    "pt": "ganar",
+    "es": "ganar",
+    "cefr": "A2",
+    "frequency": 153,
+    "audio": "/audio/win.mp3",
+    "collocations": [],
+    "examples": [
+      "If I won the lottery, I would travel."
+    ]
+  },
+  {
+    "id": "v0154",
+    "en": "lottery",
+    "pt": "loteria",
+    "es": "lotería",
+    "cefr": "A2",
+    "frequency": 154,
+    "audio": "/audio/lottery.mp3",
+    "collocations": [],
+    "examples": [
+      "If I won the lottery, I would travel."
+    ]
+  },
+  {
+    "id": "v0155",
+    "en": "travel",
+    "pt": "viajar",
+    "es": "viajar",
+    "cefr": "A2",
+    "frequency": 155,
+    "audio": "/audio/travel.mp3",
+    "collocations": [],
+    "examples": [
+      "If I won the lottery, I would travel."
+    ]
+  },
+  {
+    "id": "v0156",
+    "en": "build",
+    "pt": "construir",
+    "es": "construir",
+    "cefr": "A2",
+    "frequency": 156,
+    "audio": "/audio/build.mp3",
+    "collocations": [],
+    "examples": [
+      "The bridge was built in 1990."
+    ]
+  },
+  {
+    "id": "v0157",
+    "en": "make",
+    "pt": "fazer",
+    "es": "hacer",
+    "cefr": "A2",
+    "frequency": 157,
+    "audio": "/audio/make.mp3",
+    "collocations": [],
+    "examples": [
+      "The bridge was built in 1990."
+    ]
+  },
+  {
+    "id": "v0158",
+    "en": "by",
+    "pt": "por",
+    "es": "por",
+    "cefr": "A2",
+    "frequency": 158,
+    "audio": "/audio/by.mp3",
+    "collocations": [],
+    "examples": [
+      "The bridge was built in 1990."
+    ]
+  },
+  {
+    "id": "v0159",
+    "en": "process",
+    "pt": "processo",
+    "es": "proceso",
+    "cefr": "A2",
+    "frequency": 159,
+    "audio": "/audio/process.mp3",
+    "collocations": [],
+    "examples": [
+      "The bridge was built in 1990."
+    ]
+  },
+  {
+    "id": "v0160",
+    "en": "write",
+    "pt": "escribir",
+    "es": "escribir",
+    "cefr": "A2",
+    "frequency": 160,
+    "audio": "/audio/write.mp3",
+    "collocations": [],
+    "examples": [
+      "The bridge was built in 1990."
+    ]
+  },
+  {
+    "id": "v0161",
+    "en": "say",
+    "pt": "dizer",
+    "es": "decir",
+    "cefr": "A2",
+    "frequency": 161,
+    "audio": "/audio/say.mp3",
+    "collocations": [],
+    "examples": [
+      "She said that she was tired."
+    ]
+  },
+  {
+    "id": "v0162",
+    "en": "tell",
+    "pt": "contar",
+    "es": "contar",
+    "cefr": "A2",
+    "frequency": 162,
+    "audio": "/audio/tell.mp3",
+    "collocations": [],
+    "examples": [
+      "She said that she was tired."
+    ]
+  },
+  {
+    "id": "v0163",
+    "en": "ask",
+    "pt": "perguntar",
+    "es": "preguntar",
+    "cefr": "A2",
+    "frequency": 163,
+    "audio": "/audio/ask.mp3",
+    "collocations": [],
+    "examples": [
+      "She said that she was tired."
+    ]
+  },
+  {
+    "id": "v0164",
+    "en": "claim",
+    "pt": "afirmar",
+    "es": "afirmar",
+    "cefr": "A2",
+    "frequency": 164,
+    "audio": "/audio/claim.mp3",
+    "collocations": [],
+    "examples": [
+      "She said that she was tired."
+    ]
+  },
+  {
+    "id": "v0165",
+    "en": "explain",
+    "pt": "explicar",
+    "es": "explicar",
+    "cefr": "A2",
+    "frequency": 165,
+    "audio": "/audio/explain.mp3",
+    "collocations": [],
+    "examples": [
+      "She said that she was tired."
+    ]
+  },
+  {
+    "id": "v0166",
+    "en": "who",
+    "pt": "quem",
+    "es": "quien",
+    "cefr": "A2",
+    "frequency": 166,
+    "audio": "/audio/who.mp3",
+    "collocations": [],
+    "examples": [
+      "The girl who called is my sister."
+    ]
+  },
+  {
+    "id": "v0167",
+    "en": "which",
+    "pt": "que",
+    "es": "que",
+    "cefr": "A2",
+    "frequency": 167,
+    "audio": "/audio/which.mp3",
+    "collocations": [],
+    "examples": [
+      "The girl who called is my sister."
+    ]
+  },
+  {
+    "id": "v0168",
+    "en": "that",
+    "pt": "que",
+    "es": "que",
+    "cefr": "A2",
+    "frequency": 168,
+    "audio": "/audio/that.mp3",
+    "collocations": [],
+    "examples": [
+      "The girl who called is my sister."
+    ]
+  },
+  {
+    "id": "v0169",
+    "en": "place",
+    "pt": "lugar",
+    "es": "lugar",
+    "cefr": "A2",
+    "frequency": 169,
+    "audio": "/audio/place.mp3",
+    "collocations": [],
+    "examples": [
+      "The girl who called is my sister."
+    ]
+  },
+  {
+    "id": "v0170",
+    "en": "person",
+    "pt": "persona",
+    "es": "persona",
+    "cefr": "A2",
+    "frequency": 170,
+    "audio": "/audio/person.mp3",
+    "collocations": [],
+    "examples": [
+      "The girl who called is my sister."
+    ]
+  },
+  {
+    "id": "v0171",
+    "en": "must",
+    "pt": "deve",
+    "es": "debe",
+    "cefr": "A2",
+    "frequency": 171,
+    "audio": "/audio/must.mp3",
+    "collocations": [],
+    "examples": [
+      "She must be tired."
+    ]
+  },
+  {
+    "id": "v0172",
+    "en": "might",
+    "pt": "poderia",
+    "es": "podría",
+    "cefr": "A2",
+    "frequency": 172,
+    "audio": "/audio/might.mp3",
+    "collocations": [],
+    "examples": [
+      "She must be tired."
+    ]
+  },
+  {
+    "id": "v0173",
+    "en": "can't",
+    "pt": "não pode",
+    "es": "no puede",
+    "cefr": "A2",
+    "frequency": 173,
+    "audio": "/audio/can't.mp3",
+    "collocations": [],
+    "examples": [
+      "She must be tired."
+    ]
+  },
+  {
+    "id": "v0174",
+    "en": "evidence",
+    "pt": "evidência",
+    "es": "evidencia",
+    "cefr": "A2",
+    "frequency": 174,
+    "audio": "/audio/evidence.mp3",
+    "collocations": [],
+    "examples": [
+      "She must be tired."
+    ]
+  },
+  {
+    "id": "v0175",
+    "en": "possible",
+    "pt": "possível",
+    "es": "posible",
+    "cefr": "A2",
+    "frequency": 175,
+    "audio": "/audio/possible.mp3",
+    "collocations": [],
+    "examples": [
+      "She must be tired."
+    ]
+  },
+  {
+    "id": "v0176",
+    "en": "dear",
+    "pt": "caro",
+    "es": "estimado",
+    "cefr": "A2",
+    "frequency": 176,
+    "audio": "/audio/dear.mp3",
+    "collocations": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course."
+    ]
+  },
+  {
+    "id": "v0177",
+    "en": "regards",
+    "pt": "atenciosamente",
+    "es": "saludos",
+    "cefr": "A2",
+    "frequency": 177,
+    "audio": "/audio/regards.mp3",
+    "collocations": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course."
+    ]
+  },
+  {
+    "id": "v0178",
+    "en": "attach",
+    "pt": "anexar",
+    "es": "adjuntar",
+    "cefr": "A2",
+    "frequency": 178,
+    "audio": "/audio/attach.mp3",
+    "collocations": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course."
+    ]
+  },
+  {
+    "id": "v0179",
+    "en": "reply",
+    "pt": "responder",
+    "es": "responder",
+    "cefr": "A2",
+    "frequency": 179,
+    "audio": "/audio/reply.mp3",
+    "collocations": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course."
+    ]
+  },
+  {
+    "id": "v0180",
+    "en": "sincerely",
+    "pt": "atentamente",
+    "es": "atentamente",
+    "cefr": "A2",
+    "frequency": 180,
+    "audio": "/audio/sincerely.mp3",
+    "collocations": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course."
+    ]
+  },
+  {
+    "id": "v0181",
+    "en": "review",
+    "pt": "revisão",
+    "es": "repaso",
+    "cefr": "A2",
+    "frequency": 181,
+    "audio": "/audio/review.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0182",
+    "en": "practice",
+    "pt": "prática",
+    "es": "práctica",
+    "cefr": "A2",
+    "frequency": 182,
+    "audio": "/audio/practice.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0183",
+    "en": "improve",
+    "pt": "melhorar",
+    "es": "mejorar",
+    "cefr": "A2",
+    "frequency": 183,
+    "audio": "/audio/improve.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0184",
+    "en": "remember",
+    "pt": "lembrar",
+    "es": "recordar",
+    "cefr": "A2",
+    "frequency": 184,
+    "audio": "/audio/remember.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0185",
+    "en": "forget",
+    "pt": "esquecer",
+    "es": "olvidar",
+    "cefr": "A2",
+    "frequency": 185,
+    "audio": "/audio/forget.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0186",
+    "en": "ever",
+    "pt": "alguma vez",
+    "es": "alguna vez",
+    "cefr": "B1",
+    "frequency": 186,
+    "audio": "/audio/ever.mp3",
+    "collocations": [],
+    "examples": [
+      "I have never been to London."
+    ]
+  },
+  {
+    "id": "v0187",
+    "en": "never",
+    "pt": "nunca",
+    "es": "nunca",
+    "cefr": "B1",
+    "frequency": 187,
+    "audio": "/audio/never.mp3",
+    "collocations": [],
+    "examples": [
+      "I have never been to London."
+    ]
+  },
+  {
+    "id": "v0188",
+    "en": "already",
+    "pt": "já",
+    "es": "ya",
+    "cefr": "B1",
+    "frequency": 188,
+    "audio": "/audio/already.mp3",
+    "collocations": [],
+    "examples": [
+      "I have never been to London."
+    ]
+  },
+  {
+    "id": "v0189",
+    "en": "yet",
+    "pt": "ainda",
+    "es": "todavía",
+    "cefr": "B1",
+    "frequency": 189,
+    "audio": "/audio/yet.mp3",
+    "collocations": [],
+    "examples": [
+      "I have never been to London."
+    ]
+  },
+  {
+    "id": "v0190",
+    "en": "just",
+    "pt": "acabar de",
+    "es": "acabar de",
+    "cefr": "B1",
+    "frequency": 190,
+    "audio": "/audio/just.mp3",
+    "collocations": [],
+    "examples": [
+      "I have never been to London."
+    ]
+  },
+  {
+    "id": "v0191",
+    "en": "if",
+    "pt": "se",
+    "es": "si",
+    "cefr": "B1",
+    "frequency": 191,
+    "audio": "/audio/if.mp3",
+    "collocations": [],
+    "examples": [
+      "If it rains, we will stay at home."
+    ]
+  },
+  {
+    "id": "v0192",
+    "en": "will",
+    "pt": "futuro",
+    "es": "futuro",
+    "cefr": "B1",
+    "frequency": 192,
+    "audio": "/audio/will.mp3",
+    "collocations": [],
+    "examples": [
+      "If it rains, we will stay at home."
+    ]
+  },
+  {
+    "id": "v0193",
+    "en": "rain",
+    "pt": "chover",
+    "es": "llover",
+    "cefr": "B1",
+    "frequency": 193,
+    "audio": "/audio/rain.mp3",
+    "collocations": [],
+    "examples": [
+      "If it rains, we will stay at home."
+    ]
+  },
+  {
+    "id": "v0194",
+    "en": "stay",
+    "pt": "ficar",
+    "es": "quedarse",
+    "cefr": "B1",
+    "frequency": 194,
+    "audio": "/audio/stay.mp3",
+    "collocations": [],
+    "examples": [
+      "If it rains, we will stay at home."
+    ]
+  },
+  {
+    "id": "v0195",
+    "en": "go",
+    "pt": "ir",
+    "es": "ir",
+    "cefr": "B1",
+    "frequency": 195,
+    "audio": "/audio/go.mp3",
+    "collocations": [],
+    "examples": [
+      "If it rains, we will stay at home."
+    ]
+  },
+  {
+    "id": "v0196",
+    "en": "would",
+    "pt": "condicional",
+    "es": "condicional",
+    "cefr": "B1",
+    "frequency": 196,
+    "audio": "/audio/would.mp3",
+    "collocations": [],
+    "examples": [
+      "If I won the lottery, I would travel."
+    ]
+  },
+  {
+    "id": "v0197",
+    "en": "dream",
+    "pt": "sonho",
+    "es": "sueño",
+    "cefr": "B1",
+    "frequency": 197,
+    "audio": "/audio/dream.mp3",
+    "collocations": [],
+    "examples": [
+      "If I won the lottery, I would travel."
+    ]
+  },
+  {
+    "id": "v0198",
+    "en": "win",
+    "pt": "ganar",
+    "es": "ganar",
+    "cefr": "B1",
+    "frequency": 198,
+    "audio": "/audio/win.mp3",
+    "collocations": [],
+    "examples": [
+      "If I won the lottery, I would travel."
+    ]
+  },
+  {
+    "id": "v0199",
+    "en": "lottery",
+    "pt": "loteria",
+    "es": "lotería",
+    "cefr": "B1",
+    "frequency": 199,
+    "audio": "/audio/lottery.mp3",
+    "collocations": [],
+    "examples": [
+      "If I won the lottery, I would travel."
+    ]
+  },
+  {
+    "id": "v0200",
+    "en": "travel",
+    "pt": "viajar",
+    "es": "viajar",
+    "cefr": "B1",
+    "frequency": 200,
+    "audio": "/audio/travel.mp3",
+    "collocations": [],
+    "examples": [
+      "If I won the lottery, I would travel."
+    ]
+  },
+  {
+    "id": "v0201",
+    "en": "build",
+    "pt": "construir",
+    "es": "construir",
+    "cefr": "B1",
+    "frequency": 201,
+    "audio": "/audio/build.mp3",
+    "collocations": [],
+    "examples": [
+      "The bridge was built in 1990."
+    ]
+  },
+  {
+    "id": "v0202",
+    "en": "make",
+    "pt": "fazer",
+    "es": "hacer",
+    "cefr": "B1",
+    "frequency": 202,
+    "audio": "/audio/make.mp3",
+    "collocations": [],
+    "examples": [
+      "The bridge was built in 1990."
+    ]
+  },
+  {
+    "id": "v0203",
+    "en": "by",
+    "pt": "por",
+    "es": "por",
+    "cefr": "B1",
+    "frequency": 203,
+    "audio": "/audio/by.mp3",
+    "collocations": [],
+    "examples": [
+      "The bridge was built in 1990."
+    ]
+  },
+  {
+    "id": "v0204",
+    "en": "process",
+    "pt": "processo",
+    "es": "proceso",
+    "cefr": "B1",
+    "frequency": 204,
+    "audio": "/audio/process.mp3",
+    "collocations": [],
+    "examples": [
+      "The bridge was built in 1990."
+    ]
+  },
+  {
+    "id": "v0205",
+    "en": "write",
+    "pt": "escribir",
+    "es": "escribir",
+    "cefr": "B1",
+    "frequency": 205,
+    "audio": "/audio/write.mp3",
+    "collocations": [],
+    "examples": [
+      "The bridge was built in 1990."
+    ]
+  },
+  {
+    "id": "v0206",
+    "en": "say",
+    "pt": "dizer",
+    "es": "decir",
+    "cefr": "B1",
+    "frequency": 206,
+    "audio": "/audio/say.mp3",
+    "collocations": [],
+    "examples": [
+      "She said that she was tired."
+    ]
+  },
+  {
+    "id": "v0207",
+    "en": "tell",
+    "pt": "contar",
+    "es": "contar",
+    "cefr": "B1",
+    "frequency": 207,
+    "audio": "/audio/tell.mp3",
+    "collocations": [],
+    "examples": [
+      "She said that she was tired."
+    ]
+  },
+  {
+    "id": "v0208",
+    "en": "ask",
+    "pt": "perguntar",
+    "es": "preguntar",
+    "cefr": "B1",
+    "frequency": 208,
+    "audio": "/audio/ask.mp3",
+    "collocations": [],
+    "examples": [
+      "She said that she was tired."
+    ]
+  },
+  {
+    "id": "v0209",
+    "en": "claim",
+    "pt": "afirmar",
+    "es": "afirmar",
+    "cefr": "B1",
+    "frequency": 209,
+    "audio": "/audio/claim.mp3",
+    "collocations": [],
+    "examples": [
+      "She said that she was tired."
+    ]
+  },
+  {
+    "id": "v0210",
+    "en": "explain",
+    "pt": "explicar",
+    "es": "explicar",
+    "cefr": "B1",
+    "frequency": 210,
+    "audio": "/audio/explain.mp3",
+    "collocations": [],
+    "examples": [
+      "She said that she was tired."
+    ]
+  },
+  {
+    "id": "v0211",
+    "en": "who",
+    "pt": "quem",
+    "es": "quien",
+    "cefr": "B1",
+    "frequency": 211,
+    "audio": "/audio/who.mp3",
+    "collocations": [],
+    "examples": [
+      "The girl who called is my sister."
+    ]
+  },
+  {
+    "id": "v0212",
+    "en": "which",
+    "pt": "que",
+    "es": "que",
+    "cefr": "B1",
+    "frequency": 212,
+    "audio": "/audio/which.mp3",
+    "collocations": [],
+    "examples": [
+      "The girl who called is my sister."
+    ]
+  },
+  {
+    "id": "v0213",
+    "en": "that",
+    "pt": "que",
+    "es": "que",
+    "cefr": "B1",
+    "frequency": 213,
+    "audio": "/audio/that.mp3",
+    "collocations": [],
+    "examples": [
+      "The girl who called is my sister."
+    ]
+  },
+  {
+    "id": "v0214",
+    "en": "place",
+    "pt": "lugar",
+    "es": "lugar",
+    "cefr": "B1",
+    "frequency": 214,
+    "audio": "/audio/place.mp3",
+    "collocations": [],
+    "examples": [
+      "The girl who called is my sister."
+    ]
+  },
+  {
+    "id": "v0215",
+    "en": "person",
+    "pt": "persona",
+    "es": "persona",
+    "cefr": "B1",
+    "frequency": 215,
+    "audio": "/audio/person.mp3",
+    "collocations": [],
+    "examples": [
+      "The girl who called is my sister."
+    ]
+  },
+  {
+    "id": "v0216",
+    "en": "must",
+    "pt": "deve",
+    "es": "debe",
+    "cefr": "B1",
+    "frequency": 216,
+    "audio": "/audio/must.mp3",
+    "collocations": [],
+    "examples": [
+      "She must be tired."
+    ]
+  },
+  {
+    "id": "v0217",
+    "en": "might",
+    "pt": "poderia",
+    "es": "podría",
+    "cefr": "B1",
+    "frequency": 217,
+    "audio": "/audio/might.mp3",
+    "collocations": [],
+    "examples": [
+      "She must be tired."
+    ]
+  },
+  {
+    "id": "v0218",
+    "en": "can't",
+    "pt": "não pode",
+    "es": "no puede",
+    "cefr": "B1",
+    "frequency": 218,
+    "audio": "/audio/can't.mp3",
+    "collocations": [],
+    "examples": [
+      "She must be tired."
+    ]
+  },
+  {
+    "id": "v0219",
+    "en": "evidence",
+    "pt": "evidência",
+    "es": "evidencia",
+    "cefr": "B1",
+    "frequency": 219,
+    "audio": "/audio/evidence.mp3",
+    "collocations": [],
+    "examples": [
+      "She must be tired."
+    ]
+  },
+  {
+    "id": "v0220",
+    "en": "possible",
+    "pt": "possível",
+    "es": "posible",
+    "cefr": "B1",
+    "frequency": 220,
+    "audio": "/audio/possible.mp3",
+    "collocations": [],
+    "examples": [
+      "She must be tired."
+    ]
+  },
+  {
+    "id": "v0221",
+    "en": "dear",
+    "pt": "caro",
+    "es": "estimado",
+    "cefr": "B1",
+    "frequency": 221,
+    "audio": "/audio/dear.mp3",
+    "collocations": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course."
+    ]
+  },
+  {
+    "id": "v0222",
+    "en": "regards",
+    "pt": "atenciosamente",
+    "es": "saludos",
+    "cefr": "B1",
+    "frequency": 222,
+    "audio": "/audio/regards.mp3",
+    "collocations": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course."
+    ]
+  },
+  {
+    "id": "v0223",
+    "en": "attach",
+    "pt": "anexar",
+    "es": "adjuntar",
+    "cefr": "B1",
+    "frequency": 223,
+    "audio": "/audio/attach.mp3",
+    "collocations": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course."
+    ]
+  },
+  {
+    "id": "v0224",
+    "en": "reply",
+    "pt": "responder",
+    "es": "responder",
+    "cefr": "B1",
+    "frequency": 224,
+    "audio": "/audio/reply.mp3",
+    "collocations": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course."
+    ]
+  },
+  {
+    "id": "v0225",
+    "en": "sincerely",
+    "pt": "atentamente",
+    "es": "atentamente",
+    "cefr": "B1",
+    "frequency": 225,
+    "audio": "/audio/sincerely.mp3",
+    "collocations": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course."
+    ]
+  },
+  {
+    "id": "v0226",
+    "en": "wake up",
+    "pt": "acordar",
+    "es": "despertarse",
+    "cefr": "B1",
+    "frequency": 226,
+    "audio": "/audio/wake_up.mp3",
+    "collocations": [],
+    "examples": [
+      "I wake up at 7."
+    ]
+  },
+  {
+    "id": "v0227",
+    "en": "give up",
+    "pt": "desistir",
+    "es": "rendirse",
+    "cefr": "B1",
+    "frequency": 227,
+    "audio": "/audio/give_up.mp3",
+    "collocations": [],
+    "examples": [
+      "I wake up at 7."
+    ]
+  },
+  {
+    "id": "v0228",
+    "en": "look for",
+    "pt": "procurar",
+    "es": "buscar",
+    "cefr": "B1",
+    "frequency": 228,
+    "audio": "/audio/look_for.mp3",
+    "collocations": [],
+    "examples": [
+      "I wake up at 7."
+    ]
+  },
+  {
+    "id": "v0229",
+    "en": "turn on",
+    "pt": "ligar",
+    "es": "encender",
+    "cefr": "B1",
+    "frequency": 229,
+    "audio": "/audio/turn_on.mp3",
+    "collocations": [],
+    "examples": [
+      "I wake up at 7."
+    ]
+  },
+  {
+    "id": "v0230",
+    "en": "find out",
+    "pt": "descobrir",
+    "es": "descubrir",
+    "cefr": "B1",
+    "frequency": 230,
+    "audio": "/audio/find_out.mp3",
+    "collocations": [],
+    "examples": [
+      "I wake up at 7."
+    ]
+  },
+  {
+    "id": "v0231",
+    "en": "wish",
+    "pt": "desejar",
+    "es": "desear",
+    "cefr": "B1",
+    "frequency": 231,
+    "audio": "/audio/wish.mp3",
+    "collocations": [],
+    "examples": [
+      "I wish I had more time."
+    ]
+  },
+  {
+    "id": "v0232",
+    "en": "hope",
+    "pt": "esperar",
+    "es": "esperar",
+    "cefr": "B1",
+    "frequency": 232,
+    "audio": "/audio/hope.mp3",
+    "collocations": [],
+    "examples": [
+      "I wish I had more time."
+    ]
+  },
+  {
+    "id": "v0233",
+    "en": "regret",
+    "pt": "arrepentirse",
+    "es": "arrepentirse",
+    "cefr": "B1",
+    "frequency": 233,
+    "audio": "/audio/regret.mp3",
+    "collocations": [],
+    "examples": [
+      "I wish I had more time."
+    ]
+  },
+  {
+    "id": "v0234",
+    "en": "if only",
+    "pt": "si tan solo",
+    "es": "si tan solo",
+    "cefr": "B1",
+    "frequency": 234,
+    "audio": "/audio/if_only.mp3",
+    "collocations": [],
+    "examples": [
+      "I wish I had more time."
+    ]
+  },
+  {
+    "id": "v0235",
+    "en": "rather",
+    "pt": "preferir",
+    "es": "preferir",
+    "cefr": "B1",
+    "frequency": 235,
+    "audio": "/audio/rather.mp3",
+    "collocations": [],
+    "examples": [
+      "I wish I had more time."
+    ]
+  },
+  {
+    "id": "v0236",
+    "en": "used to",
+    "pt": "acostumava",
+    "es": "solía",
+    "cefr": "B1",
+    "frequency": 236,
+    "audio": "/audio/used_to.mp3",
+    "collocations": [],
+    "examples": [
+      "I used to play tennis."
+    ]
+  },
+  {
+    "id": "v0237",
+    "en": "past",
+    "pt": "pasado",
+    "es": "pasado",
+    "cefr": "B1",
+    "frequency": 237,
+    "audio": "/audio/past.mp3",
+    "collocations": [],
+    "examples": [
+      "I used to play tennis."
+    ]
+  },
+  {
+    "id": "v0238",
+    "en": "habit",
+    "pt": "hábito",
+    "es": "hábito",
+    "cefr": "B1",
+    "frequency": 238,
+    "audio": "/audio/habit.mp3",
+    "collocations": [],
+    "examples": [
+      "I used to play tennis."
+    ]
+  },
+  {
+    "id": "v0239",
+    "en": "change",
+    "pt": "cambiar",
+    "es": "cambiar",
+    "cefr": "B1",
+    "frequency": 239,
+    "audio": "/audio/change.mp3",
+    "collocations": [],
+    "examples": [
+      "I used to play tennis."
+    ]
+  },
+  {
+    "id": "v0240",
+    "en": "nowadays",
+    "pt": "hoje",
+    "es": "hoy en día",
+    "cefr": "B1",
+    "frequency": 240,
+    "audio": "/audio/nowadays.mp3",
+    "collocations": [],
+    "examples": [
+      "I used to play tennis."
+    ]
+  },
+  {
+    "id": "v0241",
+    "en": "get used to",
+    "pt": "acostumar-se",
+    "es": "acostumbrarse",
+    "cefr": "B1",
+    "frequency": 241,
+    "audio": "/audio/get_used_to.mp3",
+    "collocations": [],
+    "examples": [
+      "I am getting used to living here."
+    ]
+  },
+  {
+    "id": "v0242",
+    "en": "be used to",
+    "pt": "estar acostumbrado",
+    "es": "estar acostumbrado",
+    "cefr": "B1",
+    "frequency": 242,
+    "audio": "/audio/be_used_to.mp3",
+    "collocations": [],
+    "examples": [
+      "I am getting used to living here."
+    ]
+  },
+  {
+    "id": "v0243",
+    "en": "difficulty",
+    "pt": "dificuldade",
+    "es": "dificultad",
+    "cefr": "B1",
+    "frequency": 243,
+    "audio": "/audio/difficulty.mp3",
+    "collocations": [],
+    "examples": [
+      "I am getting used to living here."
+    ]
+  },
+  {
+    "id": "v0244",
+    "en": "easy",
+    "pt": "fácil",
+    "es": "fácil",
+    "cefr": "B1",
+    "frequency": 244,
+    "audio": "/audio/easy.mp3",
+    "collocations": [],
+    "examples": [
+      "I am getting used to living here."
+    ]
+  },
+  {
+    "id": "v0245",
+    "en": "hard",
+    "pt": "difícil",
+    "es": "difícil",
+    "cefr": "B1",
+    "frequency": 245,
+    "audio": "/audio/hard.mp3",
+    "collocations": [],
+    "examples": [
+      "I am getting used to living here."
+    ]
+  },
+  {
+    "id": "v0246",
+    "en": "have",
+    "pt": "tener",
+    "es": "tener",
+    "cefr": "B1",
+    "frequency": 246,
+    "audio": "/audio/have.mp3",
+    "collocations": [],
+    "examples": [
+      "I had my car repaired."
+    ]
+  },
+  {
+    "id": "v0247",
+    "en": "make",
+    "pt": "hacer",
+    "es": "hacer",
+    "cefr": "B1",
+    "frequency": 247,
+    "audio": "/audio/make.mp3",
+    "collocations": [],
+    "examples": [
+      "I had my car repaired."
+    ]
+  },
+  {
+    "id": "v0248",
+    "en": "let",
+    "pt": "dejar",
+    "es": "dejar",
+    "cefr": "B1",
+    "frequency": 248,
+    "audio": "/audio/let.mp3",
+    "collocations": [],
+    "examples": [
+      "I had my car repaired."
+    ]
+  },
+  {
+    "id": "v0249",
+    "en": "get",
+    "pt": "conseguir",
+    "es": "conseguir",
+    "cefr": "B1",
+    "frequency": 249,
+    "audio": "/audio/get.mp3",
+    "collocations": [],
+    "examples": [
+      "I had my car repaired."
+    ]
+  },
+  {
+    "id": "v0250",
+    "en": "service",
+    "pt": "servicio",
+    "es": "servicio",
+    "cefr": "B1",
+    "frequency": 250,
+    "audio": "/audio/service.mp3",
+    "collocations": [],
+    "examples": [
+      "I had my car repaired."
+    ]
+  },
+  {
+    "id": "v0251",
+    "en": "however",
+    "pt": "no entanto",
+    "es": "sin embargo",
+    "cefr": "B1",
+    "frequency": 251,
+    "audio": "/audio/however.mp3",
+    "collocations": [],
+    "examples": [
+      "However, I disagree."
+    ]
+  },
+  {
+    "id": "v0252",
+    "en": "therefore",
+    "pt": "portanto",
+    "es": "por lo tanto",
+    "cefr": "B1",
+    "frequency": 252,
+    "audio": "/audio/therefore.mp3",
+    "collocations": [],
+    "examples": [
+      "However, I disagree."
+    ]
+  },
+  {
+    "id": "v0253",
+    "en": "moreover",
+    "pt": "além disso",
+    "es": "además",
+    "cefr": "B1",
+    "frequency": 253,
+    "audio": "/audio/moreover.mp3",
+    "collocations": [],
+    "examples": [
+      "However, I disagree."
+    ]
+  },
+  {
+    "id": "v0254",
+    "en": "although",
+    "pt": "embora",
+    "es": "aunque",
+    "cefr": "B1",
+    "frequency": 254,
+    "audio": "/audio/although.mp3",
+    "collocations": [],
+    "examples": [
+      "However, I disagree."
+    ]
+  },
+  {
+    "id": "v0255",
+    "en": "despite",
+    "pt": "apesar de",
+    "es": "a pesar de",
+    "cefr": "B1",
+    "frequency": 255,
+    "audio": "/audio/despite.mp3",
+    "collocations": [],
+    "examples": [
+      "However, I disagree."
+    ]
+  },
+  {
+    "id": "v0256",
+    "en": "analyze",
+    "pt": "analizar",
+    "es": "analizar",
+    "cefr": "B1",
+    "frequency": 256,
+    "audio": "/audio/analyze.mp3",
+    "collocations": [],
+    "examples": [
+      "We need to analyze the data."
+    ]
+  },
+  {
+    "id": "v0257",
+    "en": "hypothesis",
+    "pt": "hipótesis",
+    "es": "hipótesis",
+    "cefr": "B1",
+    "frequency": 257,
+    "audio": "/audio/hypothesis.mp3",
+    "collocations": [],
+    "examples": [
+      "We need to analyze the data."
+    ]
+  },
+  {
+    "id": "v0258",
+    "en": "evidence",
+    "pt": "evidencia",
+    "es": "evidencia",
+    "cefr": "B1",
+    "frequency": 258,
+    "audio": "/audio/evidence.mp3",
+    "collocations": [],
+    "examples": [
+      "We need to analyze the data."
+    ]
+  },
+  {
+    "id": "v0259",
+    "en": "conclude",
+    "pt": "concluir",
+    "es": "concluir",
+    "cefr": "B1",
+    "frequency": 259,
+    "audio": "/audio/conclude.mp3",
+    "collocations": [],
+    "examples": [
+      "We need to analyze the data."
+    ]
+  },
+  {
+    "id": "v0260",
+    "en": "significant",
+    "pt": "significativo",
+    "es": "significativo",
+    "cefr": "B1",
+    "frequency": 260,
+    "audio": "/audio/significant.mp3",
+    "collocations": [],
+    "examples": [
+      "We need to analyze the data."
+    ]
+  },
+  {
+    "id": "v0261",
+    "en": "strategy",
+    "pt": "estrategia",
+    "es": "estrategia",
+    "cefr": "B1",
+    "frequency": 261,
+    "audio": "/audio/strategy.mp3",
+    "collocations": [],
+    "examples": [
+      "Skim the text first."
+    ]
+  },
+  {
+    "id": "v0262",
+    "en": "time management",
+    "pt": "gestión del tiempo",
+    "es": "gestión del tiempo",
+    "cefr": "B1",
+    "frequency": 262,
+    "audio": "/audio/time_management.mp3",
+    "collocations": [],
+    "examples": [
+      "Skim the text first."
+    ]
+  },
+  {
+    "id": "v0263",
+    "en": "skim",
+    "pt": "leer por encima",
+    "es": "leer por encima",
+    "cefr": "B1",
+    "frequency": 263,
+    "audio": "/audio/skim.mp3",
+    "collocations": [],
+    "examples": [
+      "Skim the text first."
+    ]
+  },
+  {
+    "id": "v0264",
+    "en": "scan",
+    "pt": "buscar específico",
+    "es": "buscar específico",
+    "cefr": "B1",
+    "frequency": 264,
+    "audio": "/audio/scan.mp3",
+    "collocations": [],
+    "examples": [
+      "Skim the text first."
+    ]
+  },
+  {
+    "id": "v0265",
+    "en": "review",
+    "pt": "revisar",
+    "es": "revisar",
+    "cefr": "B1",
+    "frequency": 265,
+    "audio": "/audio/review.mp3",
+    "collocations": [],
+    "examples": [
+      "Skim the text first."
+    ]
+  },
+  {
+    "id": "v0266",
+    "en": "review",
+    "pt": "revisão",
+    "es": "repaso",
+    "cefr": "B1",
+    "frequency": 266,
+    "audio": "/audio/review.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0267",
+    "en": "practice",
+    "pt": "prática",
+    "es": "práctica",
+    "cefr": "B1",
+    "frequency": 267,
+    "audio": "/audio/practice.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0268",
+    "en": "improve",
+    "pt": "melhorar",
+    "es": "mejorar",
+    "cefr": "B1",
+    "frequency": 268,
+    "audio": "/audio/improve.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0269",
+    "en": "remember",
+    "pt": "lembrar",
+    "es": "recordar",
+    "cefr": "B1",
+    "frequency": 269,
+    "audio": "/audio/remember.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  },
+  {
+    "id": "v0270",
+    "en": "forget",
+    "pt": "esquecer",
+    "es": "olvidar",
+    "cefr": "B1",
+    "frequency": 270,
+    "audio": "/audio/forget.mp3",
+    "collocations": [],
+    "examples": [
+      "I review every day."
+    ]
+  }
+]

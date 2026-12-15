@@ -1,0 +1,51 @@
+/* Skills Registry — tokens de diseño */
+:root {
+  /* Marca */
+  --la-open: #00a676;
+  --la-open-dark: #007a56;
+  --la-night: #0b1f3a;
+  --la-night-soft: #13305c;
+  --la-warm: #ffb703;
+  --la-warm-dark: #b37700;
+
+  /* Neutros */
+  --la-paper: #f7f9fc;
+  --la-surface: #ffffff;
+  --la-line: #dbe3ee;
+  --la-text: #0f172a;
+  --la-muted: #5b6b82;
+
+  /* Estado */
+  --la-ok: #0f9d58;
+  --la-bad: #d64545;
+
+  /* Escala */
+  --la-radius: 14px;
+  --la-radius-sm: 8px;
+  --la-shadow: 0 10px 30px rgba(11, 31, 58, 0.08);
+  --la-shadow-lg: 0 24px 60px rgba(11, 31, 58, 0.16);
+
+  /* Espaciado */
+  --la-space-1: 4px;
+  --la-space-2: 8px;
+  --la-space-3: 16px;
+  --la-space-4: 24px;
+  --la-space-5: 40px;
+  --la-space-6: 64px;
+
+  /* Tipografía */
+  --la-font: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --la-step--1: 0.875rem;
+  --la-step-0: 1rem;
+  --la-step-1: 1.125rem;
+  --la-step-2: 1.375rem;
+  --la-step-3: 1.75rem;
+  --la-step-4: 2.25rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

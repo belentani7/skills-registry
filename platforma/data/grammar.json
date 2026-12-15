@@ -1,0 +1,7022 @@
+[
+  {
+    "id": "g0001",
+    "title": "Verbo to be",
+    "level": "A1",
+    "rule": "I am, you are, he/she is. Contracciones: I'm, you're, he's.",
+    "exceptions": [],
+    "examples": [
+      "Hello, I am Pedro.",
+      "Goodbye, see you tomorrow.",
+      "Thank you very much."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "¿Cómo preguntas el nombre?",
+        "options": [
+          "What is your name?",
+          "Where are you?",
+          "How are you?"
+        ],
+        "answer": 0,
+        "why": "What is your name? pregunta el nombre."
+      },
+      {
+        "q": "Completa: I ___ Pedro.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "Con I se usa am."
+      },
+      {
+        "q": "«Thanks» significa:",
+        "options": [
+          "gracias",
+          "hola",
+          "adiós"
+        ],
+        "answer": 0,
+        "why": "Thanks = gracias."
+      },
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "Goodbye",
+          "Goodbyes",
+          "Goodby"
+        ],
+        "answer": 0,
+        "why": "Goodbye es la forma correcta."
+      },
+      {
+        "q": "Completa: ___ you!",
+        "options": [
+          "Thank",
+          "Thanks",
+          "Thankes"
+        ],
+        "answer": 1,
+        "why": "Thanks you! es la forma correcta."
+      }
+    ]
+  },
+  {
+    "id": "g0002",
+    "title": "Preguntar el nombre",
+    "level": "A1",
+    "rule": "What is your name? — My name is Ana.",
+    "exceptions": [],
+    "examples": [
+      "Hello, I am Pedro.",
+      "Goodbye, see you tomorrow.",
+      "Thank you very much."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "¿Cómo preguntas el nombre?",
+        "options": [
+          "What is your name?",
+          "Where are you?",
+          "How are you?"
+        ],
+        "answer": 0,
+        "why": "What is your name? pregunta el nombre."
+      },
+      {
+        "q": "Completa: I ___ Pedro.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "Con I se usa am."
+      },
+      {
+        "q": "«Thanks» significa:",
+        "options": [
+          "gracias",
+          "hola",
+          "adiós"
+        ],
+        "answer": 0,
+        "why": "Thanks = gracias."
+      },
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "Goodbye",
+          "Goodbyes",
+          "Goodby"
+        ],
+        "answer": 0,
+        "why": "Goodbye es la forma correcta."
+      },
+      {
+        "q": "Completa: ___ you!",
+        "options": [
+          "Thank",
+          "Thanks",
+          "Thankes"
+        ],
+        "answer": 1,
+        "why": "Thanks you! es la forma correcta."
+      }
+    ]
+  },
+  {
+    "id": "g0003",
+    "title": "A / an",
+    "level": "A1",
+    "rule": "A antes de sonido consonante; an antes de sonido vocal: a book, an apple.",
+    "exceptions": [],
+    "examples": [
+      "It is a book.",
+      "It is an apple.",
+      "How do you spell your name?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "an apple",
+          "a apple",
+          "an book"
+        ],
+        "answer": 0,
+        "why": "an antes de sonido vocal."
+      },
+      {
+        "q": "¿Qué significa «spell»?",
+        "options": [
+          "deletrear",
+          "comprar",
+          "correr"
+        ],
+        "answer": 0,
+        "why": "Spell = deletrear."
+      },
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "a book",
+          "an book",
+          "a an"
+        ],
+        "answer": 0,
+        "why": "a antes de consonante."
+      },
+      {
+        "q": "«Vowel» significa:",
+        "options": [
+          "vocal",
+          "letra",
+          "palabra"
+        ],
+        "answer": 0,
+        "why": "Vowel = vocal."
+      },
+      {
+        "q": "Completa: It is ___ book.",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": 0,
+        "why": "a book."
+      }
+    ]
+  },
+  {
+    "id": "g0004",
+    "title": "Deletrear",
+    "level": "A1",
+    "rule": "How do you spell it? — B-O-O-K.",
+    "exceptions": [],
+    "examples": [
+      "It is a book.",
+      "It is an apple.",
+      "How do you spell your name?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "an apple",
+          "a apple",
+          "an book"
+        ],
+        "answer": 0,
+        "why": "an antes de sonido vocal."
+      },
+      {
+        "q": "¿Qué significa «spell»?",
+        "options": [
+          "deletrear",
+          "comprar",
+          "correr"
+        ],
+        "answer": 0,
+        "why": "Spell = deletrear."
+      },
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "a book",
+          "an book",
+          "a an"
+        ],
+        "answer": 0,
+        "why": "a antes de consonante."
+      },
+      {
+        "q": "«Vowel» significa:",
+        "options": [
+          "vocal",
+          "letra",
+          "palabra"
+        ],
+        "answer": 0,
+        "why": "Vowel = vocal."
+      },
+      {
+        "q": "Completa: It is ___ book.",
+        "options": [
+          "a",
+          "an",
+          "the"
+        ],
+        "answer": 0,
+        "why": "a book."
+      }
+    ]
+  },
+  {
+    "id": "g0005",
+    "title": "How many",
+    "level": "A1",
+    "rule": "How many books? — Three books.",
+    "exceptions": [],
+    "examples": [
+      "I have two brothers.",
+      "She is ten years old.",
+      "How many apples?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "¿Cómo dices 15?",
+        "options": [
+          "fifteen",
+          "fiveteen",
+          "fifty"
+        ],
+        "answer": 0,
+        "why": "15 = fifteen."
+      },
+      {
+        "q": "How ___ are you?",
+        "options": [
+          "old",
+          "many",
+          "name"
+        ],
+        "answer": 0,
+        "why": "How old = ¿cuántos años?"
+      },
+      {
+        "q": "¿Cómo dices 12?",
+        "options": [
+          "twelve",
+          "twelv",
+          "twenty"
+        ],
+        "answer": 0,
+        "why": "12 = twelve."
+      },
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "How many books?",
+          "How much books?",
+          "How many book?"
+        ],
+        "answer": 0,
+        "why": "How many + plural."
+      },
+      {
+        "q": "Completa: I ___ 14 years old.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "I am."
+      }
+    ]
+  },
+  {
+    "id": "g0006",
+    "title": "Edad",
+    "level": "A1",
+    "rule": "I am 14 years old.",
+    "exceptions": [],
+    "examples": [
+      "I have two brothers.",
+      "She is ten years old.",
+      "How many apples?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "¿Cómo dices 15?",
+        "options": [
+          "fifteen",
+          "fiveteen",
+          "fifty"
+        ],
+        "answer": 0,
+        "why": "15 = fifteen."
+      },
+      {
+        "q": "How ___ are you?",
+        "options": [
+          "old",
+          "many",
+          "name"
+        ],
+        "answer": 0,
+        "why": "How old = ¿cuántos años?"
+      },
+      {
+        "q": "¿Cómo dices 12?",
+        "options": [
+          "twelve",
+          "twelv",
+          "twenty"
+        ],
+        "answer": 0,
+        "why": "12 = twelve."
+      },
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "How many books?",
+          "How much books?",
+          "How many book?"
+        ],
+        "answer": 0,
+        "why": "How many + plural."
+      },
+      {
+        "q": "Completa: I ___ 14 years old.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "I am."
+      }
+    ]
+  },
+  {
+    "id": "g0007",
+    "title": "Formas",
+    "level": "A1",
+    "rule": "I am, you/we/they are, he/she/it is.",
+    "exceptions": [],
+    "examples": [
+      "She is a teacher.",
+      "We are students.",
+      "He is not tired."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "They ___ happy.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "They → are."
+      },
+      {
+        "q": "Negativo de she is:",
+        "options": [
+          "she isn't",
+          "she aren't",
+          "she am not"
+        ],
+        "answer": 0,
+        "why": "she is → isn't."
+      },
+      {
+        "q": "I ___ a doctor.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "I → am."
+      },
+      {
+        "q": "We ___ students.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "We → are."
+      },
+      {
+        "q": "Negativo de they are:",
+        "options": [
+          "they aren't",
+          "they isn't",
+          "they am not"
+        ],
+        "answer": 0,
+        "why": "they are → aren't."
+      }
+    ]
+  },
+  {
+    "id": "g0008",
+    "title": "Negativo",
+    "level": "A1",
+    "rule": "I am not, she is not (isn't), they are not (aren't).",
+    "exceptions": [],
+    "examples": [
+      "She is a teacher.",
+      "We are students.",
+      "He is not tired."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "They ___ happy.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "They → are."
+      },
+      {
+        "q": "Negativo de she is:",
+        "options": [
+          "she isn't",
+          "she aren't",
+          "she am not"
+        ],
+        "answer": 0,
+        "why": "she is → isn't."
+      },
+      {
+        "q": "I ___ a doctor.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "I → am."
+      },
+      {
+        "q": "We ___ students.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "We → are."
+      },
+      {
+        "q": "Negativo de they are:",
+        "options": [
+          "they aren't",
+          "they isn't",
+          "they am not"
+        ],
+        "answer": 0,
+        "why": "they are → aren't."
+      }
+    ]
+  },
+  {
+    "id": "g0009",
+    "title": "Sujeto",
+    "level": "A1",
+    "rule": "I, you, he, she, it, we, they.",
+    "exceptions": [],
+    "examples": [
+      "He is my friend. I know him.",
+      "They are here. Look at them.",
+      "She is nice."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Objeto de they:",
+        "options": [
+          "them",
+          "their",
+          "they"
+        ],
+        "answer": 0,
+        "why": "Objeto = them."
+      },
+      {
+        "q": "Sujeto de «os»:",
+        "options": [
+          "we",
+          "us",
+          "our"
+        ],
+        "answer": 0,
+        "why": "Sujeto = we."
+      },
+      {
+        "q": "Objeto de she:",
+        "options": [
+          "her",
+          "she",
+          "hers"
+        ],
+        "answer": 0,
+        "why": "Objeto = her."
+      },
+      {
+        "q": "Sujeto de «ele»:",
+        "options": [
+          "he",
+          "him",
+          "his"
+        ],
+        "answer": 0,
+        "why": "Sujeto = he."
+      },
+      {
+        "q": "Objeto de we:",
+        "options": [
+          "us",
+          "we",
+          "our"
+        ],
+        "answer": 0,
+        "why": "Objeto = us."
+      }
+    ]
+  },
+  {
+    "id": "g0010",
+    "title": "Objeto",
+    "level": "A1",
+    "rule": "me, you, him, her, it, us, them.",
+    "exceptions": [],
+    "examples": [
+      "He is my friend. I know him.",
+      "They are here. Look at them.",
+      "She is nice."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Objeto de they:",
+        "options": [
+          "them",
+          "their",
+          "they"
+        ],
+        "answer": 0,
+        "why": "Objeto = them."
+      },
+      {
+        "q": "Sujeto de «os»:",
+        "options": [
+          "we",
+          "us",
+          "our"
+        ],
+        "answer": 0,
+        "why": "Sujeto = we."
+      },
+      {
+        "q": "Objeto de she:",
+        "options": [
+          "her",
+          "she",
+          "hers"
+        ],
+        "answer": 0,
+        "why": "Objeto = her."
+      },
+      {
+        "q": "Sujeto de «ele»:",
+        "options": [
+          "he",
+          "him",
+          "his"
+        ],
+        "answer": 0,
+        "why": "Sujeto = he."
+      },
+      {
+        "q": "Objeto de we:",
+        "options": [
+          "us",
+          "we",
+          "our"
+        ],
+        "answer": 0,
+        "why": "Objeto = us."
+      }
+    ]
+  },
+  {
+    "id": "g0011",
+    "title": "What",
+    "level": "A1",
+    "rule": "What is this? — It is a pen.",
+    "exceptions": [],
+    "examples": [
+      "What is your name?",
+      "Where is the school?",
+      "Where are you from?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Pregunta por un lugar:",
+        "options": [
+          "Where?",
+          "What?",
+          "Who?"
+        ],
+        "answer": 0,
+        "why": "Where = dónde."
+      },
+      {
+        "q": "What ___ this?",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "this → is."
+      },
+      {
+        "q": "«Where» significa:",
+        "options": [
+          "dónde",
+          "qué",
+          "quién"
+        ],
+        "answer": 0,
+        "why": "Where = dónde."
+      },
+      {
+        "q": "Completa: ___ is your name?",
+        "options": [
+          "What",
+          "Where",
+          "Who"
+        ],
+        "answer": 0,
+        "why": "What is your name?"
+      },
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "Where is the school?",
+          "Where are the school?",
+          "Where am the school?"
+        ],
+        "answer": 0,
+        "why": "school → is."
+      }
+    ]
+  },
+  {
+    "id": "g0012",
+    "title": "Where",
+    "level": "A1",
+    "rule": "Where are you from? — I am from Brazil.",
+    "exceptions": [],
+    "examples": [
+      "What is your name?",
+      "Where is the school?",
+      "Where are you from?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Pregunta por un lugar:",
+        "options": [
+          "Where?",
+          "What?",
+          "Who?"
+        ],
+        "answer": 0,
+        "why": "Where = dónde."
+      },
+      {
+        "q": "What ___ this?",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "this → is."
+      },
+      {
+        "q": "«Where» significa:",
+        "options": [
+          "dónde",
+          "qué",
+          "quién"
+        ],
+        "answer": 0,
+        "why": "Where = dónde."
+      },
+      {
+        "q": "Completa: ___ is your name?",
+        "options": [
+          "What",
+          "Where",
+          "Who"
+        ],
+        "answer": 0,
+        "why": "What is your name?"
+      },
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "Where is the school?",
+          "Where are the school?",
+          "Where am the school?"
+        ],
+        "answer": 0,
+        "why": "school → is."
+      }
+    ]
+  },
+  {
+    "id": "g0013",
+    "title": "He/She + s",
+    "level": "A1",
+    "rule": "I work, he works. She studies (y → ies).",
+    "exceptions": [],
+    "examples": [
+      "I study every day.",
+      "She works in a hospital.",
+      "He doesn't play tennis."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "He ___ coffee.",
+        "options": [
+          "drinks",
+          "drink",
+          "drinking"
+        ],
+        "answer": 0,
+        "why": "He → drinks."
+      },
+      {
+        "q": "Negativo de I work:",
+        "options": [
+          "I don't work",
+          "I doesn't work",
+          "I am not work"
+        ],
+        "answer": 0,
+        "why": "I don't + verbo."
+      },
+      {
+        "q": "She ___ every day.",
+        "options": [
+          "studies",
+          "study",
+          "studying"
+        ],
+        "answer": 0,
+        "why": "She → studies."
+      },
+      {
+        "q": "Do you ___ English?",
+        "options": [
+          "speak",
+          "speaks",
+          "speaking"
+        ],
+        "answer": 0,
+        "why": "you → speak."
+      },
+      {
+        "q": "He ___ like fish.",
+        "options": [
+          "doesn't",
+          "don't",
+          "isn't"
+        ],
+        "answer": 0,
+        "why": "He doesn't."
+      }
+    ]
+  },
+  {
+    "id": "g0014",
+    "title": "Negativo",
+    "level": "A1",
+    "rule": "I don't work, he doesn't work.",
+    "exceptions": [],
+    "examples": [
+      "I study every day.",
+      "She works in a hospital.",
+      "He doesn't play tennis."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "He ___ coffee.",
+        "options": [
+          "drinks",
+          "drink",
+          "drinking"
+        ],
+        "answer": 0,
+        "why": "He → drinks."
+      },
+      {
+        "q": "Negativo de I work:",
+        "options": [
+          "I don't work",
+          "I doesn't work",
+          "I am not work"
+        ],
+        "answer": 0,
+        "why": "I don't + verbo."
+      },
+      {
+        "q": "She ___ every day.",
+        "options": [
+          "studies",
+          "study",
+          "studying"
+        ],
+        "answer": 0,
+        "why": "She → studies."
+      },
+      {
+        "q": "Do you ___ English?",
+        "options": [
+          "speak",
+          "speaks",
+          "speaking"
+        ],
+        "answer": 0,
+        "why": "you → speak."
+      },
+      {
+        "q": "He ___ like fish.",
+        "options": [
+          "doesn't",
+          "don't",
+          "isn't"
+        ],
+        "answer": 0,
+        "why": "He doesn't."
+      }
+    ]
+  },
+  {
+    "id": "g0015",
+    "title": "Frecuencia",
+    "level": "A1",
+    "rule": "always, usually, sometimes, never. Antes del verbo principal.",
+    "exceptions": [],
+    "examples": [
+      "I always have breakfast at home.",
+      "She never goes to bed late.",
+      "I usually wake up at 7."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Orden correcto:",
+        "options": [
+          "I always wake up early",
+          "I wake always up early",
+          "Always I wake up early"
+        ],
+        "answer": 0,
+        "why": "Frecuencia antes del verbo."
+      },
+      {
+        "q": "«Never» significa:",
+        "options": [
+          "nunca",
+          "siempre",
+          "a veces"
+        ],
+        "answer": 0,
+        "why": "Never = nunca."
+      },
+      {
+        "q": "«Usually» significa:",
+        "options": [
+          "normalmente",
+          "nunca",
+          "siempre"
+        ],
+        "answer": 0,
+        "why": "Usually = normalmente."
+      },
+      {
+        "q": "Completa: I ___ have breakfast.",
+        "options": [
+          "always",
+          "am",
+          "is"
+        ],
+        "answer": 0,
+        "why": "always + verbo."
+      },
+      {
+        "q": "«Sometimes» significa:",
+        "options": [
+          "a veces",
+          "nunca",
+          "siempre"
+        ],
+        "answer": 0,
+        "why": "Sometimes = a veces."
+      }
+    ]
+  },
+  {
+    "id": "g0016",
+    "title": "Hora",
+    "level": "A1",
+    "rule": "I get up at seven o'clock.",
+    "exceptions": [],
+    "examples": [
+      "I always have breakfast at home.",
+      "She never goes to bed late.",
+      "I usually wake up at 7."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Orden correcto:",
+        "options": [
+          "I always wake up early",
+          "I wake always up early",
+          "Always I wake up early"
+        ],
+        "answer": 0,
+        "why": "Frecuencia antes del verbo."
+      },
+      {
+        "q": "«Never» significa:",
+        "options": [
+          "nunca",
+          "siempre",
+          "a veces"
+        ],
+        "answer": 0,
+        "why": "Never = nunca."
+      },
+      {
+        "q": "«Usually» significa:",
+        "options": [
+          "normalmente",
+          "nunca",
+          "siempre"
+        ],
+        "answer": 0,
+        "why": "Usually = normalmente."
+      },
+      {
+        "q": "Completa: I ___ have breakfast.",
+        "options": [
+          "always",
+          "am",
+          "is"
+        ],
+        "answer": 0,
+        "why": "always + verbo."
+      },
+      {
+        "q": "«Sometimes» significa:",
+        "options": [
+          "a veces",
+          "nunca",
+          "siempre"
+        ],
+        "answer": 0,
+        "why": "Sometimes = a veces."
+      }
+    ]
+  },
+  {
+    "id": "g0017",
+    "title": "Possessivos",
+    "level": "A1",
+    "rule": "my, your, his, her, our, their.",
+    "exceptions": [],
+    "examples": [
+      "This is my mother.",
+      "I have got two brothers.",
+      "Her father is a doctor."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Possessivo de I:",
+        "options": [
+          "my",
+          "me",
+          "mine"
+        ],
+        "answer": 0,
+        "why": "my mother."
+      },
+      {
+        "q": "«Brother» significa:",
+        "options": [
+          "hermano",
+          "hermana",
+          "padre"
+        ],
+        "answer": 0,
+        "why": "Brother = hermano."
+      },
+      {
+        "q": "Have got con she:",
+        "options": [
+          "has got",
+          "have got",
+          "is got"
+        ],
+        "answer": 0,
+        "why": "She has got."
+      },
+      {
+        "q": "Possessivo de they:",
+        "options": [
+          "their",
+          "they",
+          "them"
+        ],
+        "answer": 0,
+        "why": "their family."
+      },
+      {
+        "q": "«Sister» significa:",
+        "options": [
+          "hermana",
+          "hermano",
+          "madre"
+        ],
+        "answer": 0,
+        "why": "Sister = hermana."
+      }
+    ]
+  },
+  {
+    "id": "g0018",
+    "title": "Have got",
+    "level": "A1",
+    "rule": "I have got two brothers. She has got a sister.",
+    "exceptions": [],
+    "examples": [
+      "This is my mother.",
+      "I have got two brothers.",
+      "Her father is a doctor."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Possessivo de I:",
+        "options": [
+          "my",
+          "me",
+          "mine"
+        ],
+        "answer": 0,
+        "why": "my mother."
+      },
+      {
+        "q": "«Brother» significa:",
+        "options": [
+          "hermano",
+          "hermana",
+          "padre"
+        ],
+        "answer": 0,
+        "why": "Brother = hermano."
+      },
+      {
+        "q": "Have got con she:",
+        "options": [
+          "has got",
+          "have got",
+          "is got"
+        ],
+        "answer": 0,
+        "why": "She has got."
+      },
+      {
+        "q": "Possessivo de they:",
+        "options": [
+          "their",
+          "they",
+          "them"
+        ],
+        "answer": 0,
+        "why": "their family."
+      },
+      {
+        "q": "«Sister» significa:",
+        "options": [
+          "hermana",
+          "hermano",
+          "madre"
+        ],
+        "answer": 0,
+        "why": "Sister = hermana."
+      }
+    ]
+  },
+  {
+    "id": "g0019",
+    "title": "There is / are",
+    "level": "A1",
+    "rule": "There is a garden. There are two bedrooms.",
+    "exceptions": [],
+    "examples": [
+      "There is a garden.",
+      "There are two bedrooms.",
+      "The cat is under the table."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "There ___ a garden.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "singular → is."
+      },
+      {
+        "q": "There ___ two bedrooms.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "plural → are."
+      },
+      {
+        "q": "«Kitchen» significa:",
+        "options": [
+          "cocina",
+          "baño",
+          "dormitorio"
+        ],
+        "answer": 0,
+        "why": "Kitchen = cocina."
+      },
+      {
+        "q": "Preposición «bajo»:",
+        "options": [
+          "under",
+          "on",
+          "in"
+        ],
+        "answer": 0,
+        "why": "under = bajo."
+      },
+      {
+        "q": "«Garden» significa:",
+        "options": [
+          "jardín",
+          "casa",
+          "cocina"
+        ],
+        "answer": 0,
+        "why": "Garden = jardín."
+      }
+    ]
+  },
+  {
+    "id": "g0020",
+    "title": "Preposiciones",
+    "level": "A1",
+    "rule": "in, on, under, next to.",
+    "exceptions": [],
+    "examples": [
+      "There is a garden.",
+      "There are two bedrooms.",
+      "The cat is under the table."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "There ___ a garden.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "singular → is."
+      },
+      {
+        "q": "There ___ two bedrooms.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "plural → are."
+      },
+      {
+        "q": "«Kitchen» significa:",
+        "options": [
+          "cocina",
+          "baño",
+          "dormitorio"
+        ],
+        "answer": 0,
+        "why": "Kitchen = cocina."
+      },
+      {
+        "q": "Preposición «bajo»:",
+        "options": [
+          "under",
+          "on",
+          "in"
+        ],
+        "answer": 0,
+        "why": "under = bajo."
+      },
+      {
+        "q": "«Garden» significa:",
+        "options": [
+          "jardín",
+          "casa",
+          "cocina"
+        ],
+        "answer": 0,
+        "why": "Garden = jardín."
+      }
+    ]
+  },
+  {
+    "id": "g0021",
+    "title": "Count / uncount",
+    "level": "A1",
+    "rule": "an apple, two apples; some water, some bread.",
+    "exceptions": [],
+    "examples": [
+      "I would like some water.",
+      "Can I have the bill, please?",
+      "I would like a coffee."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Bill» significa:",
+        "options": [
+          "cuenta",
+          "café",
+          "pan"
+        ],
+        "answer": 0,
+        "why": "Bill = cuenta."
+      },
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "some water",
+          "a water",
+          "an water"
+        ],
+        "answer": 0,
+        "why": "Incontable → some."
+      },
+      {
+        "q": "«Bread» significa:",
+        "options": [
+          "pan",
+          "agua",
+          "café"
+        ],
+        "answer": 0,
+        "why": "Bread = pan."
+      },
+      {
+        "q": "I ___ like a coffee.",
+        "options": [
+          "would",
+          "am",
+          "is"
+        ],
+        "answer": 0,
+        "why": "would like."
+      },
+      {
+        "q": "«Menu» significa:",
+        "options": [
+          "menú",
+          "cuenta",
+          "pan"
+        ],
+        "answer": 0,
+        "why": "Menu = menú."
+      }
+    ]
+  },
+  {
+    "id": "g0022",
+    "title": "Pedir",
+    "level": "A1",
+    "rule": "I would like a coffee, please.",
+    "exceptions": [],
+    "examples": [
+      "I would like some water.",
+      "Can I have the bill, please?",
+      "I would like a coffee."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Bill» significa:",
+        "options": [
+          "cuenta",
+          "café",
+          "pan"
+        ],
+        "answer": 0,
+        "why": "Bill = cuenta."
+      },
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "some water",
+          "a water",
+          "an water"
+        ],
+        "answer": 0,
+        "why": "Incontable → some."
+      },
+      {
+        "q": "«Bread» significa:",
+        "options": [
+          "pan",
+          "agua",
+          "café"
+        ],
+        "answer": 0,
+        "why": "Bread = pan."
+      },
+      {
+        "q": "I ___ like a coffee.",
+        "options": [
+          "would",
+          "am",
+          "is"
+        ],
+        "answer": 0,
+        "why": "would like."
+      },
+      {
+        "q": "«Menu» significa:",
+        "options": [
+          "menú",
+          "cuenta",
+          "pan"
+        ],
+        "answer": 0,
+        "why": "Menu = menú."
+      }
+    ]
+  },
+  {
+    "id": "g0023",
+    "title": "This / that / these / those",
+    "level": "A1",
+    "rule": "This shirt. That dress. These shoes. Those socks.",
+    "exceptions": [],
+    "examples": [
+      "How much is this shirt?",
+      "These shoes are nice.",
+      "I would like that dress."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Shirt» significa:",
+        "options": [
+          "camisa",
+          "zapatos",
+          "vestido"
+        ],
+        "answer": 0,
+        "why": "Shirt = camisa."
+      },
+      {
+        "q": "How much ___ it?",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "it → is."
+      },
+      {
+        "q": "«Shoes» significa:",
+        "options": [
+          "zapatos",
+          "camisa",
+          "vestido"
+        ],
+        "answer": 0,
+        "why": "Shoes = zapatos."
+      },
+      {
+        "q": "These ___ nice.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "These → are."
+      },
+      {
+        "q": "«Size» significa:",
+        "options": [
+          "talla",
+          "color",
+          "precio"
+        ],
+        "answer": 0,
+        "why": "Size = talla."
+      }
+    ]
+  },
+  {
+    "id": "g0024",
+    "title": "How much",
+    "level": "A1",
+    "rule": "How much is it? — It is 20 euros.",
+    "exceptions": [],
+    "examples": [
+      "How much is this shirt?",
+      "These shoes are nice.",
+      "I would like that dress."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Shirt» significa:",
+        "options": [
+          "camisa",
+          "zapatos",
+          "vestido"
+        ],
+        "answer": 0,
+        "why": "Shirt = camisa."
+      },
+      {
+        "q": "How much ___ it?",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "it → is."
+      },
+      {
+        "q": "«Shoes» significa:",
+        "options": [
+          "zapatos",
+          "camisa",
+          "vestido"
+        ],
+        "answer": 0,
+        "why": "Shoes = zapatos."
+      },
+      {
+        "q": "These ___ nice.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "These → are."
+      },
+      {
+        "q": "«Size» significa:",
+        "options": [
+          "talla",
+          "color",
+          "precio"
+        ],
+        "answer": 0,
+        "why": "Size = talla."
+      }
+    ]
+  },
+  {
+    "id": "g0025",
+    "title": "Hora",
+    "level": "A1",
+    "rule": "It is half past nine. It is a quarter to ten.",
+    "exceptions": [],
+    "examples": [
+      "It is half past eight.",
+      "My birthday is on the 3rd of May.",
+      "It is a quarter to ten."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Half past nine» son las:",
+        "options": [
+          "9:30",
+          "9:00",
+          "10:30"
+        ],
+        "answer": 0,
+        "why": "Half past = y media."
+      },
+      {
+        "q": "«Quarter to ten» son las:",
+        "options": [
+          "9:45",
+          "10:15",
+          "9:15"
+        ],
+        "answer": 0,
+        "why": "Quarter to = menos cuarto."
+      },
+      {
+        "q": "«O'clock» significa:",
+        "options": [
+          "en punto",
+          "y media",
+          "menos cuarto"
+        ],
+        "answer": 0,
+        "why": "O'clock = en punto."
+      },
+      {
+        "q": "Completa: It is half ___ eight.",
+        "options": [
+          "past",
+          "to",
+          "at"
+        ],
+        "answer": 0,
+        "why": "half past."
+      },
+      {
+        "q": "«Date» significa:",
+        "options": [
+          "fecha",
+          "hora",
+          "día"
+        ],
+        "answer": 0,
+        "why": "Date = fecha."
+      }
+    ]
+  },
+  {
+    "id": "g0026",
+    "title": "Fecha",
+    "level": "A1",
+    "rule": "It is the 6th of December.",
+    "exceptions": [],
+    "examples": [
+      "It is half past eight.",
+      "My birthday is on the 3rd of May.",
+      "It is a quarter to ten."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Half past nine» son las:",
+        "options": [
+          "9:30",
+          "9:00",
+          "10:30"
+        ],
+        "answer": 0,
+        "why": "Half past = y media."
+      },
+      {
+        "q": "«Quarter to ten» son las:",
+        "options": [
+          "9:45",
+          "10:15",
+          "9:15"
+        ],
+        "answer": 0,
+        "why": "Quarter to = menos cuarto."
+      },
+      {
+        "q": "«O'clock» significa:",
+        "options": [
+          "en punto",
+          "y media",
+          "menos cuarto"
+        ],
+        "answer": 0,
+        "why": "O'clock = en punto."
+      },
+      {
+        "q": "Completa: It is half ___ eight.",
+        "options": [
+          "past",
+          "to",
+          "at"
+        ],
+        "answer": 0,
+        "why": "half past."
+      },
+      {
+        "q": "«Date» significa:",
+        "options": [
+          "fecha",
+          "hora",
+          "día"
+        ],
+        "answer": 0,
+        "why": "Date = fecha."
+      }
+    ]
+  },
+  {
+    "id": "g0027",
+    "title": "It is + adjetivo",
+    "level": "A1",
+    "rule": "It is sunny. It is cold.",
+    "exceptions": [],
+    "examples": [
+      "It is sunny today.",
+      "It is very cold.",
+      "What is the weather like?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Sun» significa:",
+        "options": [
+          "sol",
+          "lluvia",
+          "nieve"
+        ],
+        "answer": 0,
+        "why": "Sun = sol."
+      },
+      {
+        "q": "«Cold» significa:",
+        "options": [
+          "frío",
+          "calor",
+          "sol"
+        ],
+        "answer": 0,
+        "why": "Cold = frío."
+      },
+      {
+        "q": "It ___ sunny.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "It → is."
+      },
+      {
+        "q": "«Rain» significa:",
+        "options": [
+          "lluvia",
+          "sol",
+          "nieve"
+        ],
+        "answer": 0,
+        "why": "Rain = lluvia."
+      },
+      {
+        "q": "«Hot» significa:",
+        "options": [
+          "calor",
+          "frío",
+          "lluvia"
+        ],
+        "answer": 0,
+        "why": "Hot = calor."
+      }
+    ]
+  },
+  {
+    "id": "g0028",
+    "title": "What is the weather like?",
+    "level": "A1",
+    "rule": "What is the weather like? — It is rainy.",
+    "exceptions": [],
+    "examples": [
+      "It is sunny today.",
+      "It is very cold.",
+      "What is the weather like?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Sun» significa:",
+        "options": [
+          "sol",
+          "lluvia",
+          "nieve"
+        ],
+        "answer": 0,
+        "why": "Sun = sol."
+      },
+      {
+        "q": "«Cold» significa:",
+        "options": [
+          "frío",
+          "calor",
+          "sol"
+        ],
+        "answer": 0,
+        "why": "Cold = frío."
+      },
+      {
+        "q": "It ___ sunny.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "It → is."
+      },
+      {
+        "q": "«Rain» significa:",
+        "options": [
+          "lluvia",
+          "sol",
+          "nieve"
+        ],
+        "answer": 0,
+        "why": "Rain = lluvia."
+      },
+      {
+        "q": "«Hot» significa:",
+        "options": [
+          "calor",
+          "frío",
+          "lluvia"
+        ],
+        "answer": 0,
+        "why": "Hot = calor."
+      }
+    ]
+  },
+  {
+    "id": "g0029",
+    "title": "What color is it?",
+    "level": "A1",
+    "rule": "What color is it? — It is blue.",
+    "exceptions": [],
+    "examples": [
+      "What color is it?",
+      "The car is red.",
+      "I have a blue book."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Red» significa:",
+        "options": [
+          "rojo",
+          "azul",
+          "verde"
+        ],
+        "answer": 0,
+        "why": "Red = rojo."
+      },
+      {
+        "q": "«Blue» significa:",
+        "options": [
+          "azul",
+          "rojo",
+          "verde"
+        ],
+        "answer": 0,
+        "why": "Blue = azul."
+      },
+      {
+        "q": "What color ___ it?",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "it → is."
+      },
+      {
+        "q": "«Green» significa:",
+        "options": [
+          "verde",
+          "rojo",
+          "azul"
+        ],
+        "answer": 0,
+        "why": "Green = verde."
+      },
+      {
+        "q": "«Yellow» significa:",
+        "options": [
+          "amarillo",
+          "rojo",
+          "azul"
+        ],
+        "answer": 0,
+        "why": "Yellow = amarillo."
+      }
+    ]
+  },
+  {
+    "id": "g0030",
+    "title": "Colores + objetos",
+    "level": "A1",
+    "rule": "a red car, a blue book.",
+    "exceptions": [],
+    "examples": [
+      "What color is it?",
+      "The car is red.",
+      "I have a blue book."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Red» significa:",
+        "options": [
+          "rojo",
+          "azul",
+          "verde"
+        ],
+        "answer": 0,
+        "why": "Red = rojo."
+      },
+      {
+        "q": "«Blue» significa:",
+        "options": [
+          "azul",
+          "rojo",
+          "verde"
+        ],
+        "answer": 0,
+        "why": "Blue = azul."
+      },
+      {
+        "q": "What color ___ it?",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "it → is."
+      },
+      {
+        "q": "«Green» significa:",
+        "options": [
+          "verde",
+          "rojo",
+          "azul"
+        ],
+        "answer": 0,
+        "why": "Green = verde."
+      },
+      {
+        "q": "«Yellow» significa:",
+        "options": [
+          "amarillo",
+          "rojo",
+          "azul"
+        ],
+        "answer": 0,
+        "why": "Yellow = amarillo."
+      }
+    ]
+  },
+  {
+    "id": "g0031",
+    "title": "There is / are",
+    "level": "A1",
+    "rule": "There is a dog. There are two cats.",
+    "exceptions": [],
+    "examples": [
+      "There is a dog in the garden.",
+      "I have a cat.",
+      "Can you ride a horse?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Dog» significa:",
+        "options": [
+          "perro",
+          "gato",
+          "pez"
+        ],
+        "answer": 0,
+        "why": "Dog = perro."
+      },
+      {
+        "q": "«Cat» significa:",
+        "options": [
+          "gato",
+          "perro",
+          "pájaro"
+        ],
+        "answer": 0,
+        "why": "Cat = gato."
+      },
+      {
+        "q": "There ___ two cats.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "plural → are."
+      },
+      {
+        "q": "«Bird» significa:",
+        "options": [
+          "pájaro",
+          "pez",
+          "perro"
+        ],
+        "answer": 0,
+        "why": "Bird = pájaro."
+      },
+      {
+        "q": "Can ___ swim?",
+        "options": [
+          "you",
+          "your",
+          "yours"
+        ],
+        "answer": 0,
+        "why": "Can you swim?"
+      }
+    ]
+  },
+  {
+    "id": "g0032",
+    "title": "Can + verbo",
+    "level": "A1",
+    "rule": "Can you swim? Yes, I can.",
+    "exceptions": [],
+    "examples": [
+      "There is a dog in the garden.",
+      "I have a cat.",
+      "Can you ride a horse?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Dog» significa:",
+        "options": [
+          "perro",
+          "gato",
+          "pez"
+        ],
+        "answer": 0,
+        "why": "Dog = perro."
+      },
+      {
+        "q": "«Cat» significa:",
+        "options": [
+          "gato",
+          "perro",
+          "pájaro"
+        ],
+        "answer": 0,
+        "why": "Cat = gato."
+      },
+      {
+        "q": "There ___ two cats.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "plural → are."
+      },
+      {
+        "q": "«Bird» significa:",
+        "options": [
+          "pájaro",
+          "pez",
+          "perro"
+        ],
+        "answer": 0,
+        "why": "Bird = pájaro."
+      },
+      {
+        "q": "Can ___ swim?",
+        "options": [
+          "you",
+          "your",
+          "yours"
+        ],
+        "answer": 0,
+        "why": "Can you swim?"
+      }
+    ]
+  },
+  {
+    "id": "g0033",
+    "title": "Can / can't",
+    "level": "A1",
+    "rule": "I can swim. I can't play tennis.",
+    "exceptions": [],
+    "examples": [
+      "I can swim very well.",
+      "She likes playing football.",
+      "We can't run fast."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Football» significa:",
+        "options": [
+          "fútbol",
+          "nadar",
+          "correr"
+        ],
+        "answer": 0,
+        "why": "Football = fútbol."
+      },
+      {
+        "q": "Can ___ swim?",
+        "options": [
+          "I",
+          "me",
+          "my"
+        ],
+        "answer": 0,
+        "why": "Can I swim?"
+      },
+      {
+        "q": "«Swim» significa:",
+        "options": [
+          "nadar",
+          "correr",
+          "ganar"
+        ],
+        "answer": 0,
+        "why": "Swim = nadar."
+      },
+      {
+        "q": "She likes ___ football.",
+        "options": [
+          "playing",
+          "play",
+          "plays"
+        ],
+        "answer": 0,
+        "why": "like + -ing."
+      },
+      {
+        "q": "«Win» significa:",
+        "options": [
+          "ganar",
+          "perder",
+          "correr"
+        ],
+        "answer": 0,
+        "why": "Win = ganar."
+      }
+    ]
+  },
+  {
+    "id": "g0034",
+    "title": "Like + -ing",
+    "level": "A1",
+    "rule": "I like swimming. She likes running.",
+    "exceptions": [],
+    "examples": [
+      "I can swim very well.",
+      "She likes playing football.",
+      "We can't run fast."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Football» significa:",
+        "options": [
+          "fútbol",
+          "nadar",
+          "correr"
+        ],
+        "answer": 0,
+        "why": "Football = fútbol."
+      },
+      {
+        "q": "Can ___ swim?",
+        "options": [
+          "I",
+          "me",
+          "my"
+        ],
+        "answer": 0,
+        "why": "Can I swim?"
+      },
+      {
+        "q": "«Swim» significa:",
+        "options": [
+          "nadar",
+          "correr",
+          "ganar"
+        ],
+        "answer": 0,
+        "why": "Swim = nadar."
+      },
+      {
+        "q": "She likes ___ football.",
+        "options": [
+          "playing",
+          "play",
+          "plays"
+        ],
+        "answer": 0,
+        "why": "like + -ing."
+      },
+      {
+        "q": "«Win» significa:",
+        "options": [
+          "ganar",
+          "perder",
+          "correr"
+        ],
+        "answer": 0,
+        "why": "Win = ganar."
+      }
+    ]
+  },
+  {
+    "id": "g0035",
+    "title": "How do I get to...?",
+    "level": "A1",
+    "rule": "How do I get to the station?",
+    "exceptions": [],
+    "examples": [
+      "How do I get to the station?",
+      "I go by bus.",
+      "The airport is far."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Bus» significa:",
+        "options": [
+          "autobús",
+          "tren",
+          "avión"
+        ],
+        "answer": 0,
+        "why": "Bus = autobús."
+      },
+      {
+        "q": "How ___ I get to...?",
+        "options": [
+          "do",
+          "am",
+          "is"
+        ],
+        "answer": 0,
+        "why": "How do I..."
+      },
+      {
+        "q": "«Train» significa:",
+        "options": [
+          "tren",
+          "autobús",
+          "coche"
+        ],
+        "answer": 0,
+        "why": "Train = tren."
+      },
+      {
+        "q": "by ___",
+        "options": [
+          "bus",
+          "a bus",
+          "the bus"
+        ],
+        "answer": 0,
+        "why": "by bus."
+      },
+      {
+        "q": "«Ticket» significa:",
+        "options": [
+          "billete",
+          "estación",
+          "aeropuerto"
+        ],
+        "answer": 0,
+        "why": "Ticket = billete."
+      }
+    ]
+  },
+  {
+    "id": "g0036",
+    "title": "by + transporte",
+    "level": "A1",
+    "rule": "by bus, by train, by car.",
+    "exceptions": [],
+    "examples": [
+      "How do I get to the station?",
+      "I go by bus.",
+      "The airport is far."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Bus» significa:",
+        "options": [
+          "autobús",
+          "tren",
+          "avión"
+        ],
+        "answer": 0,
+        "why": "Bus = autobús."
+      },
+      {
+        "q": "How ___ I get to...?",
+        "options": [
+          "do",
+          "am",
+          "is"
+        ],
+        "answer": 0,
+        "why": "How do I..."
+      },
+      {
+        "q": "«Train» significa:",
+        "options": [
+          "tren",
+          "autobús",
+          "coche"
+        ],
+        "answer": 0,
+        "why": "Train = tren."
+      },
+      {
+        "q": "by ___",
+        "options": [
+          "bus",
+          "a bus",
+          "the bus"
+        ],
+        "answer": 0,
+        "why": "by bus."
+      },
+      {
+        "q": "«Ticket» significa:",
+        "options": [
+          "billete",
+          "estación",
+          "aeropuerto"
+        ],
+        "answer": 0,
+        "why": "Ticket = billete."
+      }
+    ]
+  },
+  {
+    "id": "g0037",
+    "title": "Repaso",
+    "level": "A1",
+    "rule": "Repaso de todos los puntos A1.",
+    "exceptions": [],
+    "examples": [
+      "I review every day.",
+      "Practice makes perfect.",
+      "I remember the rules."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Repaso: I ___ a student.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "am."
+      },
+      {
+        "q": "Repaso: She ___ every day.",
+        "options": [
+          "studies",
+          "study",
+          "studying"
+        ],
+        "answer": 0,
+        "why": "studies."
+      },
+      {
+        "q": "Repaso: There ___ two cats.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "are."
+      },
+      {
+        "q": "Repaso: He ___ coffee.",
+        "options": [
+          "drinks",
+          "drink",
+          "drinking"
+        ],
+        "answer": 0,
+        "why": "drinks."
+      },
+      {
+        "q": "Repaso: ___ you from Brazil?",
+        "options": [
+          "Are",
+          "Is",
+          "Am"
+        ],
+        "answer": 0,
+        "why": "Are you..."
+      }
+    ]
+  },
+  {
+    "id": "g0038",
+    "title": "Práctica",
+    "level": "A1",
+    "rule": "Ejercicios combinados.",
+    "exceptions": [],
+    "examples": [
+      "I review every day.",
+      "Practice makes perfect.",
+      "I remember the rules."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Repaso: I ___ a student.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "am."
+      },
+      {
+        "q": "Repaso: She ___ every day.",
+        "options": [
+          "studies",
+          "study",
+          "studying"
+        ],
+        "answer": 0,
+        "why": "studies."
+      },
+      {
+        "q": "Repaso: There ___ two cats.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "are."
+      },
+      {
+        "q": "Repaso: He ___ coffee.",
+        "options": [
+          "drinks",
+          "drink",
+          "drinking"
+        ],
+        "answer": 0,
+        "why": "drinks."
+      },
+      {
+        "q": "Repaso: ___ you from Brazil?",
+        "options": [
+          "Are",
+          "Is",
+          "Am"
+        ],
+        "answer": 0,
+        "why": "Are you..."
+      }
+    ]
+  },
+  {
+    "id": "g0039",
+    "title": "Was / were",
+    "level": "A2",
+    "rule": "I/he/she was; you/we/they were.",
+    "exceptions": [],
+    "examples": [
+      "I was born in 2012.",
+      "They were at home yesterday.",
+      "She wasn't happy."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "They ___ at home.",
+        "options": [
+          "were",
+          "was",
+          "are"
+        ],
+        "answer": 0,
+        "why": "They → were."
+      },
+      {
+        "q": "Negativo de I was:",
+        "options": [
+          "I wasn't",
+          "I weren't",
+          "I am not"
+        ],
+        "answer": 0,
+        "why": "I was → wasn't."
+      },
+      {
+        "q": "She ___ born in Brazil.",
+        "options": [
+          "was",
+          "were",
+          "is"
+        ],
+        "answer": 0,
+        "why": "She → was."
+      },
+      {
+        "q": "We ___ at the park.",
+        "options": [
+          "were",
+          "was",
+          "are"
+        ],
+        "answer": 0,
+        "why": "We → were."
+      },
+      {
+        "q": "Negativo de they were:",
+        "options": [
+          "they weren't",
+          "they wasn't",
+          "they aren't"
+        ],
+        "answer": 0,
+        "why": "they were → weren't."
+      }
+    ]
+  },
+  {
+    "id": "g0040",
+    "title": "Negativo",
+    "level": "A2",
+    "rule": "wasn't, weren't.",
+    "exceptions": [],
+    "examples": [
+      "I was born in 2012.",
+      "They were at home yesterday.",
+      "She wasn't happy."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "They ___ at home.",
+        "options": [
+          "were",
+          "was",
+          "are"
+        ],
+        "answer": 0,
+        "why": "They → were."
+      },
+      {
+        "q": "Negativo de I was:",
+        "options": [
+          "I wasn't",
+          "I weren't",
+          "I am not"
+        ],
+        "answer": 0,
+        "why": "I was → wasn't."
+      },
+      {
+        "q": "She ___ born in Brazil.",
+        "options": [
+          "was",
+          "were",
+          "is"
+        ],
+        "answer": 0,
+        "why": "She → was."
+      },
+      {
+        "q": "We ___ at the park.",
+        "options": [
+          "were",
+          "was",
+          "are"
+        ],
+        "answer": 0,
+        "why": "We → were."
+      },
+      {
+        "q": "Negativo de they were:",
+        "options": [
+          "they weren't",
+          "they wasn't",
+          "they aren't"
+        ],
+        "answer": 0,
+        "why": "they were → weren't."
+      }
+    ]
+  },
+  {
+    "id": "g0041",
+    "title": "Regla -ed",
+    "level": "A2",
+    "rule": "play → played, watch → watched, visit → visited.",
+    "exceptions": [],
+    "examples": [
+      "I watched a film last night.",
+      "We visited our grandparents.",
+      "She played tennis."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Pasado de play:",
+        "options": [
+          "played",
+          "plaied",
+          "playing"
+        ],
+        "answer": 0,
+        "why": "play + ed = played."
+      },
+      {
+        "q": "We ___ a film.",
+        "options": [
+          "watched",
+          "watch",
+          "watches"
+        ],
+        "answer": 0,
+        "why": "watch + ed = watched."
+      },
+      {
+        "q": "She ___ her grandparents.",
+        "options": [
+          "visited",
+          "visit",
+          "visits"
+        ],
+        "answer": 0,
+        "why": "visit + ed = visited."
+      },
+      {
+        "q": "Pasado de walk:",
+        "options": [
+          "walked",
+          "walkt",
+          "walking"
+        ],
+        "answer": 0,
+        "why": "walk + ed = walked."
+      },
+      {
+        "q": "Did you ___ tennis?",
+        "options": [
+          "play",
+          "played",
+          "playing"
+        ],
+        "answer": 0,
+        "why": "Did + base form."
+      }
+    ]
+  },
+  {
+    "id": "g0042",
+    "title": "Pronunciación",
+    "level": "A2",
+    "rule": "/t/, /d/ o /ɪd/ según el sonido final.",
+    "exceptions": [],
+    "examples": [
+      "I watched a film last night.",
+      "We visited our grandparents.",
+      "She played tennis."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Pasado de play:",
+        "options": [
+          "played",
+          "plaied",
+          "playing"
+        ],
+        "answer": 0,
+        "why": "play + ed = played."
+      },
+      {
+        "q": "We ___ a film.",
+        "options": [
+          "watched",
+          "watch",
+          "watches"
+        ],
+        "answer": 0,
+        "why": "watch + ed = watched."
+      },
+      {
+        "q": "She ___ her grandparents.",
+        "options": [
+          "visited",
+          "visit",
+          "visits"
+        ],
+        "answer": 0,
+        "why": "visit + ed = visited."
+      },
+      {
+        "q": "Pasado de walk:",
+        "options": [
+          "walked",
+          "walkt",
+          "walking"
+        ],
+        "answer": 0,
+        "why": "walk + ed = walked."
+      },
+      {
+        "q": "Did you ___ tennis?",
+        "options": [
+          "play",
+          "played",
+          "playing"
+        ],
+        "answer": 0,
+        "why": "Did + base form."
+      }
+    ]
+  },
+  {
+    "id": "g0043",
+    "title": "Irregulares",
+    "level": "A2",
+    "rule": "go → went, eat → ate, see → saw, buy → bought.",
+    "exceptions": [],
+    "examples": [
+      "I went to the park.",
+      "She ate a sandwich.",
+      "We saw a film."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Pasado de go:",
+        "options": [
+          "went",
+          "goed",
+          "gone"
+        ],
+        "answer": 0,
+        "why": "go → went."
+      },
+      {
+        "q": "Pasado de eat:",
+        "options": [
+          "ate",
+          "eated",
+          "eaten"
+        ],
+        "answer": 0,
+        "why": "eat → ate."
+      },
+      {
+        "q": "Did you ___ ?",
+        "options": [
+          "go",
+          "went",
+          "gone"
+        ],
+        "answer": 0,
+        "why": "Did + base."
+      },
+      {
+        "q": "Pasado de see:",
+        "options": [
+          "saw",
+          "seed",
+          "seen"
+        ],
+        "answer": 0,
+        "why": "see → saw."
+      },
+      {
+        "q": "Pasado de buy:",
+        "options": [
+          "bought",
+          "buyed",
+          "boughted"
+        ],
+        "answer": 0,
+        "why": "buy → bought."
+      }
+    ]
+  },
+  {
+    "id": "g0044",
+    "title": "Did + base",
+    "level": "A2",
+    "rule": "Did you go? Yes, I did.",
+    "exceptions": [],
+    "examples": [
+      "I went to the park.",
+      "She ate a sandwich.",
+      "We saw a film."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Pasado de go:",
+        "options": [
+          "went",
+          "goed",
+          "gone"
+        ],
+        "answer": 0,
+        "why": "go → went."
+      },
+      {
+        "q": "Pasado de eat:",
+        "options": [
+          "ate",
+          "eated",
+          "eaten"
+        ],
+        "answer": 0,
+        "why": "eat → ate."
+      },
+      {
+        "q": "Did you ___ ?",
+        "options": [
+          "go",
+          "went",
+          "gone"
+        ],
+        "answer": 0,
+        "why": "Did + base."
+      },
+      {
+        "q": "Pasado de see:",
+        "options": [
+          "saw",
+          "seed",
+          "seen"
+        ],
+        "answer": 0,
+        "why": "see → saw."
+      },
+      {
+        "q": "Pasado de buy:",
+        "options": [
+          "bought",
+          "buyed",
+          "boughted"
+        ],
+        "answer": 0,
+        "why": "buy → bought."
+      }
+    ]
+  },
+  {
+    "id": "g0045",
+    "title": "Estructura",
+    "level": "A2",
+    "rule": "verbo to be + verbo-ing: I am eating.",
+    "exceptions": [],
+    "examples": [
+      "She is sleeping now.",
+      "They are playing football.",
+      "I am reading a book."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "I ___ studying.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "I → am."
+      },
+      {
+        "q": "They ___ playing.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "They → are."
+      },
+      {
+        "q": "She is ___ now.",
+        "options": [
+          "sleeping",
+          "sleep",
+          "sleeps"
+        ],
+        "answer": 0,
+        "why": "is + -ing."
+      },
+      {
+        "q": "What are you ___?",
+        "options": [
+          "doing",
+          "do",
+          "does"
+        ],
+        "answer": 0,
+        "why": "are + -ing."
+      },
+      {
+        "q": "He ___ eating.",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "answer": 0,
+        "why": "He → is."
+      }
+    ]
+  },
+  {
+    "id": "g0046",
+    "title": "Uso",
+    "level": "A2",
+    "rule": "Acción en curso, no un hábito.",
+    "exceptions": [],
+    "examples": [
+      "She is sleeping now.",
+      "They are playing football.",
+      "I am reading a book."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "I ___ studying.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "I → am."
+      },
+      {
+        "q": "They ___ playing.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "They → are."
+      },
+      {
+        "q": "She is ___ now.",
+        "options": [
+          "sleeping",
+          "sleep",
+          "sleeps"
+        ],
+        "answer": 0,
+        "why": "is + -ing."
+      },
+      {
+        "q": "What are you ___?",
+        "options": [
+          "doing",
+          "do",
+          "does"
+        ],
+        "answer": 0,
+        "why": "are + -ing."
+      },
+      {
+        "q": "He ___ eating.",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "answer": 0,
+        "why": "He → is."
+      }
+    ]
+  },
+  {
+    "id": "g0047",
+    "title": "Estructura",
+    "level": "A2",
+    "rule": "am/is/are + going to + verbo.",
+    "exceptions": [],
+    "examples": [
+      "I am going to travel next week.",
+      "She is going to study tonight.",
+      "It is going to rain."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "I ___ going to travel.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "I → am."
+      },
+      {
+        "q": "«Next week» significa:",
+        "options": [
+          "la próxima semana",
+          "ayer",
+          "hoy"
+        ],
+        "answer": 0,
+        "why": "Next week = próxima semana."
+      },
+      {
+        "q": "She ___ going to study.",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "answer": 0,
+        "why": "She → is."
+      },
+      {
+        "q": "going to + ___",
+        "options": [
+          "verbo",
+          "verbo-ing",
+          "verbo-s"
+        ],
+        "answer": 0,
+        "why": "going to + base."
+      },
+      {
+        "q": "They ___ going to visit.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "They → are."
+      }
+    ]
+  },
+  {
+    "id": "g0048",
+    "title": "Predicción",
+    "level": "A2",
+    "rule": "Look at the clouds! It is going to rain.",
+    "exceptions": [],
+    "examples": [
+      "I am going to travel next week.",
+      "She is going to study tonight.",
+      "It is going to rain."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "I ___ going to travel.",
+        "options": [
+          "am",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "I → am."
+      },
+      {
+        "q": "«Next week» significa:",
+        "options": [
+          "la próxima semana",
+          "ayer",
+          "hoy"
+        ],
+        "answer": 0,
+        "why": "Next week = próxima semana."
+      },
+      {
+        "q": "She ___ going to study.",
+        "options": [
+          "is",
+          "am",
+          "are"
+        ],
+        "answer": 0,
+        "why": "She → is."
+      },
+      {
+        "q": "going to + ___",
+        "options": [
+          "verbo",
+          "verbo-ing",
+          "verbo-s"
+        ],
+        "answer": 0,
+        "why": "going to + base."
+      },
+      {
+        "q": "They ___ going to visit.",
+        "options": [
+          "are",
+          "is",
+          "am"
+        ],
+        "answer": 0,
+        "why": "They → are."
+      }
+    ]
+  },
+  {
+    "id": "g0049",
+    "title": "Regla",
+    "level": "A2",
+    "rule": "big → bigger, small → smaller; expensive → more expensive.",
+    "exceptions": [],
+    "examples": [
+      "My city is bigger than my village.",
+      "This book is more expensive than that one.",
+      "She is taller than me."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Comparativo de big:",
+        "options": [
+          "bigger",
+          "more big",
+          "biggest"
+        ],
+        "answer": 0,
+        "why": "big → bigger."
+      },
+      {
+        "q": "Comparativo de expensive:",
+        "options": [
+          "more expensive",
+          "expensiver",
+          "most expensive"
+        ],
+        "answer": 0,
+        "why": "Larga → more."
+      },
+      {
+        "q": "Comparativo de small:",
+        "options": [
+          "smaller",
+          "more small",
+          "smallest"
+        ],
+        "answer": 0,
+        "why": "small → smaller."
+      },
+      {
+        "q": "Completa: She is taller ___ me.",
+        "options": [
+          "than",
+          "then",
+          "that"
+        ],
+        "answer": 0,
+        "why": "than."
+      },
+      {
+        "q": "Comparativo de cheap:",
+        "options": [
+          "cheaper",
+          "more cheap",
+          "cheapest"
+        ],
+        "answer": 0,
+        "why": "cheap → cheaper."
+      }
+    ]
+  },
+  {
+    "id": "g0050",
+    "title": "Estructura",
+    "level": "A2",
+    "rule": "A is bigger than B.",
+    "exceptions": [],
+    "examples": [
+      "My city is bigger than my village.",
+      "This book is more expensive than that one.",
+      "She is taller than me."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Comparativo de big:",
+        "options": [
+          "bigger",
+          "more big",
+          "biggest"
+        ],
+        "answer": 0,
+        "why": "big → bigger."
+      },
+      {
+        "q": "Comparativo de expensive:",
+        "options": [
+          "more expensive",
+          "expensiver",
+          "most expensive"
+        ],
+        "answer": 0,
+        "why": "Larga → more."
+      },
+      {
+        "q": "Comparativo de small:",
+        "options": [
+          "smaller",
+          "more small",
+          "smallest"
+        ],
+        "answer": 0,
+        "why": "small → smaller."
+      },
+      {
+        "q": "Completa: She is taller ___ me.",
+        "options": [
+          "than",
+          "then",
+          "that"
+        ],
+        "answer": 0,
+        "why": "than."
+      },
+      {
+        "q": "Comparativo de cheap:",
+        "options": [
+          "cheaper",
+          "more cheap",
+          "cheapest"
+        ],
+        "answer": 0,
+        "why": "cheap → cheaper."
+      }
+    ]
+  },
+  {
+    "id": "g0051",
+    "title": "Count / uncount",
+    "level": "A2",
+    "rule": "an apple, two apples; some water, some bread.",
+    "exceptions": [],
+    "examples": [
+      "I would like some water.",
+      "Can I have the bill, please?",
+      "I would like a coffee."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Bill» significa:",
+        "options": [
+          "cuenta",
+          "café",
+          "pan"
+        ],
+        "answer": 0,
+        "why": "Bill = cuenta."
+      },
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "some water",
+          "a water",
+          "an water"
+        ],
+        "answer": 0,
+        "why": "Incontable → some."
+      },
+      {
+        "q": "«Bread» significa:",
+        "options": [
+          "pan",
+          "agua",
+          "café"
+        ],
+        "answer": 0,
+        "why": "Bread = pan."
+      },
+      {
+        "q": "I ___ like a coffee.",
+        "options": [
+          "would",
+          "am",
+          "is"
+        ],
+        "answer": 0,
+        "why": "would like."
+      },
+      {
+        "q": "«Menu» significa:",
+        "options": [
+          "menú",
+          "cuenta",
+          "pan"
+        ],
+        "answer": 0,
+        "why": "Menu = menú."
+      }
+    ]
+  },
+  {
+    "id": "g0052",
+    "title": "Pedir",
+    "level": "A2",
+    "rule": "I would like a coffee, please.",
+    "exceptions": [],
+    "examples": [
+      "I would like some water.",
+      "Can I have the bill, please?",
+      "I would like a coffee."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Bill» significa:",
+        "options": [
+          "cuenta",
+          "café",
+          "pan"
+        ],
+        "answer": 0,
+        "why": "Bill = cuenta."
+      },
+      {
+        "q": "Elige correcto:",
+        "options": [
+          "some water",
+          "a water",
+          "an water"
+        ],
+        "answer": 0,
+        "why": "Incontable → some."
+      },
+      {
+        "q": "«Bread» significa:",
+        "options": [
+          "pan",
+          "agua",
+          "café"
+        ],
+        "answer": 0,
+        "why": "Bread = pan."
+      },
+      {
+        "q": "I ___ like a coffee.",
+        "options": [
+          "would",
+          "am",
+          "is"
+        ],
+        "answer": 0,
+        "why": "would like."
+      },
+      {
+        "q": "«Menu» significa:",
+        "options": [
+          "menú",
+          "cuenta",
+          "pan"
+        ],
+        "answer": 0,
+        "why": "Menu = menú."
+      }
+    ]
+  },
+  {
+    "id": "g0053",
+    "title": "Imperativo",
+    "level": "A2",
+    "rule": "Turn left. Go straight on.",
+    "exceptions": [],
+    "examples": [
+      "Go straight on and turn left.",
+      "The station is next to the bank.",
+      "Turn right."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Turn left» significa:",
+        "options": [
+          "gira a la izquierda",
+          "gira a la derecha",
+          "sigue recto"
+        ],
+        "answer": 0,
+        "why": "Left = izquierda."
+      },
+      {
+        "q": "«Straight on» significa:",
+        "options": [
+          "recto",
+          "atrás",
+          "cerca"
+        ],
+        "answer": 0,
+        "why": "Straight on = recto."
+      },
+      {
+        "q": "«Right» significa:",
+        "options": [
+          "derecha",
+          "izquierda",
+          "recto"
+        ],
+        "answer": 0,
+        "why": "Right = derecha."
+      },
+      {
+        "q": "next ___",
+        "options": [
+          "to",
+          "too",
+          "two"
+        ],
+        "answer": 0,
+        "why": "next to."
+      },
+      {
+        "q": "«Station» significa:",
+        "options": [
+          "estación",
+          "banco",
+          "calle"
+        ],
+        "answer": 0,
+        "why": "Station = estación."
+      }
+    ]
+  },
+  {
+    "id": "g0054",
+    "title": "Preposiciones",
+    "level": "A2",
+    "rule": "next to, opposite, between.",
+    "exceptions": [],
+    "examples": [
+      "Go straight on and turn left.",
+      "The station is next to the bank.",
+      "Turn right."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Turn left» significa:",
+        "options": [
+          "gira a la izquierda",
+          "gira a la derecha",
+          "sigue recto"
+        ],
+        "answer": 0,
+        "why": "Left = izquierda."
+      },
+      {
+        "q": "«Straight on» significa:",
+        "options": [
+          "recto",
+          "atrás",
+          "cerca"
+        ],
+        "answer": 0,
+        "why": "Straight on = recto."
+      },
+      {
+        "q": "«Right» significa:",
+        "options": [
+          "derecha",
+          "izquierda",
+          "recto"
+        ],
+        "answer": 0,
+        "why": "Right = derecha."
+      },
+      {
+        "q": "next ___",
+        "options": [
+          "to",
+          "too",
+          "two"
+        ],
+        "answer": 0,
+        "why": "next to."
+      },
+      {
+        "q": "«Station» significa:",
+        "options": [
+          "estación",
+          "banco",
+          "calle"
+        ],
+        "answer": 0,
+        "why": "Station = estación."
+      }
+    ]
+  },
+  {
+    "id": "g0055",
+    "title": "Hora",
+    "level": "A2",
+    "rule": "It is half past nine. It is a quarter to ten.",
+    "exceptions": [],
+    "examples": [
+      "It is half past eight.",
+      "My birthday is on the 3rd of May.",
+      "It is a quarter to ten."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Half past nine» son las:",
+        "options": [
+          "9:30",
+          "9:00",
+          "10:30"
+        ],
+        "answer": 0,
+        "why": "Half past = y media."
+      },
+      {
+        "q": "«Quarter to ten» son las:",
+        "options": [
+          "9:45",
+          "10:15",
+          "9:15"
+        ],
+        "answer": 0,
+        "why": "Quarter to = menos cuarto."
+      },
+      {
+        "q": "«O'clock» significa:",
+        "options": [
+          "en punto",
+          "y media",
+          "menos cuarto"
+        ],
+        "answer": 0,
+        "why": "O'clock = en punto."
+      },
+      {
+        "q": "Completa: It is half ___ eight.",
+        "options": [
+          "past",
+          "to",
+          "at"
+        ],
+        "answer": 0,
+        "why": "half past."
+      },
+      {
+        "q": "«Date» significa:",
+        "options": [
+          "fecha",
+          "hora",
+          "día"
+        ],
+        "answer": 0,
+        "why": "Date = fecha."
+      }
+    ]
+  },
+  {
+    "id": "g0056",
+    "title": "Fecha",
+    "level": "A2",
+    "rule": "It is the 6th of December.",
+    "exceptions": [],
+    "examples": [
+      "It is half past eight.",
+      "My birthday is on the 3rd of May.",
+      "It is a quarter to ten."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Half past nine» son las:",
+        "options": [
+          "9:30",
+          "9:00",
+          "10:30"
+        ],
+        "answer": 0,
+        "why": "Half past = y media."
+      },
+      {
+        "q": "«Quarter to ten» son las:",
+        "options": [
+          "9:45",
+          "10:15",
+          "9:15"
+        ],
+        "answer": 0,
+        "why": "Quarter to = menos cuarto."
+      },
+      {
+        "q": "«O'clock» significa:",
+        "options": [
+          "en punto",
+          "y media",
+          "menos cuarto"
+        ],
+        "answer": 0,
+        "why": "O'clock = en punto."
+      },
+      {
+        "q": "Completa: It is half ___ eight.",
+        "options": [
+          "past",
+          "to",
+          "at"
+        ],
+        "answer": 0,
+        "why": "half past."
+      },
+      {
+        "q": "«Date» significa:",
+        "options": [
+          "fecha",
+          "hora",
+          "día"
+        ],
+        "answer": 0,
+        "why": "Date = fecha."
+      }
+    ]
+  },
+  {
+    "id": "g0057",
+    "title": "Estructura",
+    "level": "A2",
+    "rule": "have/has + participio: I have visited.",
+    "exceptions": [],
+    "examples": [
+      "I have never been to London.",
+      "She has already finished.",
+      "Have you eaten yet?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "She ___ finished.",
+        "options": [
+          "has",
+          "have",
+          "is"
+        ],
+        "answer": 0,
+        "why": "She → has."
+      },
+      {
+        "q": "«Yet» se usa en:",
+        "options": [
+          "negativas y preguntas",
+          "afirmativas",
+          "solo pasado"
+        ],
+        "answer": 0,
+        "why": "Yet en negativas/preguntas."
+      },
+      {
+        "q": "I ___ never been.",
+        "options": [
+          "have",
+          "has",
+          "is"
+        ],
+        "answer": 0,
+        "why": "I → have."
+      },
+      {
+        "q": "«Already» significa:",
+        "options": [
+          "ya",
+          "todavía",
+          "nunca"
+        ],
+        "answer": 0,
+        "why": "Already = ya."
+      },
+      {
+        "q": "They ___ finished.",
+        "options": [
+          "have",
+          "has",
+          "is"
+        ],
+        "answer": 0,
+        "why": "They → have."
+      }
+    ]
+  },
+  {
+    "id": "g0058",
+    "title": "Uso",
+    "level": "A2",
+    "rule": "Experiencia sin fecha concreta; acción reciente.",
+    "exceptions": [],
+    "examples": [
+      "I have never been to London.",
+      "She has already finished.",
+      "Have you eaten yet?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "She ___ finished.",
+        "options": [
+          "has",
+          "have",
+          "is"
+        ],
+        "answer": 0,
+        "why": "She → has."
+      },
+      {
+        "q": "«Yet» se usa en:",
+        "options": [
+          "negativas y preguntas",
+          "afirmativas",
+          "solo pasado"
+        ],
+        "answer": 0,
+        "why": "Yet en negativas/preguntas."
+      },
+      {
+        "q": "I ___ never been.",
+        "options": [
+          "have",
+          "has",
+          "is"
+        ],
+        "answer": 0,
+        "why": "I → have."
+      },
+      {
+        "q": "«Already» significa:",
+        "options": [
+          "ya",
+          "todavía",
+          "nunca"
+        ],
+        "answer": 0,
+        "why": "Already = ya."
+      },
+      {
+        "q": "They ___ finished.",
+        "options": [
+          "have",
+          "has",
+          "is"
+        ],
+        "answer": 0,
+        "why": "They → have."
+      }
+    ]
+  },
+  {
+    "id": "g0059",
+    "title": "Estructura",
+    "level": "A2",
+    "rule": "If + presente, will + verbo.",
+    "exceptions": [],
+    "examples": [
+      "If it rains, we will stay at home.",
+      "I will call you if I have time.",
+      "If you study, you will pass."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "If it ___ , we will stay.",
+        "options": [
+          "rains",
+          "will rain",
+          "rained"
+        ],
+        "answer": 0,
+        "why": "If + presente."
+      },
+      {
+        "q": "Orden correcto:",
+        "options": [
+          "If you study, you will pass",
+          "If you will study, you pass",
+          "You will pass if you study will"
+        ],
+        "answer": 0,
+        "why": "If + presente, will + verbo."
+      },
+      {
+        "q": "If I ___ time, I will help.",
+        "options": [
+          "have",
+          "will have",
+          "had"
+        ],
+        "answer": 0,
+        "why": "If + presente."
+      },
+      {
+        "q": "If it rains, we ___ stay.",
+        "options": [
+          "will",
+          "would",
+          "are"
+        ],
+        "answer": 0,
+        "why": "will + verbo."
+      },
+      {
+        "q": "If you study, you ___ pass.",
+        "options": [
+          "will",
+          "would",
+          "are"
+        ],
+        "answer": 0,
+        "why": "will + verbo."
+      }
+    ]
+  },
+  {
+    "id": "g0060",
+    "title": "Orden",
+    "level": "A2",
+    "rule": "Puedes invertir las cláusulas con coma.",
+    "exceptions": [],
+    "examples": [
+      "If it rains, we will stay at home.",
+      "I will call you if I have time.",
+      "If you study, you will pass."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "If it ___ , we will stay.",
+        "options": [
+          "rains",
+          "will rain",
+          "rained"
+        ],
+        "answer": 0,
+        "why": "If + presente."
+      },
+      {
+        "q": "Orden correcto:",
+        "options": [
+          "If you study, you will pass",
+          "If you will study, you pass",
+          "You will pass if you study will"
+        ],
+        "answer": 0,
+        "why": "If + presente, will + verbo."
+      },
+      {
+        "q": "If I ___ time, I will help.",
+        "options": [
+          "have",
+          "will have",
+          "had"
+        ],
+        "answer": 0,
+        "why": "If + presente."
+      },
+      {
+        "q": "If it rains, we ___ stay.",
+        "options": [
+          "will",
+          "would",
+          "are"
+        ],
+        "answer": 0,
+        "why": "will + verbo."
+      },
+      {
+        "q": "If you study, you ___ pass.",
+        "options": [
+          "will",
+          "would",
+          "are"
+        ],
+        "answer": 0,
+        "why": "will + verbo."
+      }
+    ]
+  },
+  {
+    "id": "g0061",
+    "title": "Estructura",
+    "level": "A2",
+    "rule": "If + pasado, would + verbo.",
+    "exceptions": [],
+    "examples": [
+      "If I won the lottery, I would travel.",
+      "If I were you, I would study.",
+      "What would you do?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "If I ___ rich, I would travel.",
+        "options": [
+          "were",
+          "am",
+          "will be"
+        ],
+        "answer": 0,
+        "why": "If + pasado; were para todas."
+      },
+      {
+        "q": "«Would» es:",
+        "options": [
+          "condicional",
+          "pasado",
+          "futuro simple"
+        ],
+        "answer": 0,
+        "why": "Would = condicional."
+      },
+      {
+        "q": "If I won, I ___ travel.",
+        "options": [
+          "would",
+          "will",
+          "am"
+        ],
+        "answer": 0,
+        "why": "would + verbo."
+      },
+      {
+        "q": "If I ___ you, I would study.",
+        "options": [
+          "were",
+          "am",
+          "will be"
+        ],
+        "answer": 0,
+        "why": "If I were you."
+      },
+      {
+        "q": "If she studied, she ___ pass.",
+        "options": [
+          "would",
+          "will",
+          "is"
+        ],
+        "answer": 0,
+        "why": "would + verbo."
+      }
+    ]
+  },
+  {
+    "id": "g0062",
+    "title": "Uso",
+    "level": "A2",
+    "rule": "Situación imaginaria o poco probable.",
+    "exceptions": [],
+    "examples": [
+      "If I won the lottery, I would travel.",
+      "If I were you, I would study.",
+      "What would you do?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "If I ___ rich, I would travel.",
+        "options": [
+          "were",
+          "am",
+          "will be"
+        ],
+        "answer": 0,
+        "why": "If + pasado; were para todas."
+      },
+      {
+        "q": "«Would» es:",
+        "options": [
+          "condicional",
+          "pasado",
+          "futuro simple"
+        ],
+        "answer": 0,
+        "why": "Would = condicional."
+      },
+      {
+        "q": "If I won, I ___ travel.",
+        "options": [
+          "would",
+          "will",
+          "am"
+        ],
+        "answer": 0,
+        "why": "would + verbo."
+      },
+      {
+        "q": "If I ___ you, I would study.",
+        "options": [
+          "were",
+          "am",
+          "will be"
+        ],
+        "answer": 0,
+        "why": "If I were you."
+      },
+      {
+        "q": "If she studied, she ___ pass.",
+        "options": [
+          "would",
+          "will",
+          "is"
+        ],
+        "answer": 0,
+        "why": "would + verbo."
+      }
+    ]
+  },
+  {
+    "id": "g0063",
+    "title": "Estructura",
+    "level": "A2",
+    "rule": "to be + participio: The book was written.",
+    "exceptions": [],
+    "examples": [
+      "The bridge was built in 1990.",
+      "English is spoken here.",
+      "The book was written by Ana."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Pasiva de «They build houses»:",
+        "options": [
+          "Houses are built",
+          "Houses build",
+          "Houses are building"
+        ],
+        "answer": 0,
+        "why": "to be + participio."
+      },
+      {
+        "q": "«By» introduce:",
+        "options": [
+          "el agente",
+          "el objeto",
+          "el tiempo"
+        ],
+        "answer": 0,
+        "why": "by + agente."
+      },
+      {
+        "q": "The book ___ written.",
+        "options": [
+          "was",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "was written."
+      },
+      {
+        "q": "English ___ spoken here.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "is spoken."
+      },
+      {
+        "q": "The bridge was ___ in 1990.",
+        "options": [
+          "built",
+          "build",
+          "building"
+        ],
+        "answer": 0,
+        "why": "built."
+      }
+    ]
+  },
+  {
+    "id": "g0064",
+    "title": "Agente",
+    "level": "A2",
+    "rule": "by + agente, si importa.",
+    "exceptions": [],
+    "examples": [
+      "The bridge was built in 1990.",
+      "English is spoken here.",
+      "The book was written by Ana."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Pasiva de «They build houses»:",
+        "options": [
+          "Houses are built",
+          "Houses build",
+          "Houses are building"
+        ],
+        "answer": 0,
+        "why": "to be + participio."
+      },
+      {
+        "q": "«By» introduce:",
+        "options": [
+          "el agente",
+          "el objeto",
+          "el tiempo"
+        ],
+        "answer": 0,
+        "why": "by + agente."
+      },
+      {
+        "q": "The book ___ written.",
+        "options": [
+          "was",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "was written."
+      },
+      {
+        "q": "English ___ spoken here.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "is spoken."
+      },
+      {
+        "q": "The bridge was ___ in 1990.",
+        "options": [
+          "built",
+          "build",
+          "building"
+        ],
+        "answer": 0,
+        "why": "built."
+      }
+    ]
+  },
+  {
+    "id": "g0065",
+    "title": "Say / tell",
+    "level": "A2",
+    "rule": "say + that; tell + persona.",
+    "exceptions": [],
+    "examples": [
+      "She said that she was tired.",
+      "He told me he would come.",
+      "They asked if I was ready."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Tell» va seguido de:",
+        "options": [
+          "persona",
+          "that",
+          "nada"
+        ],
+        "answer": 0,
+        "why": "tell + persona."
+      },
+      {
+        "q": "«I am tired» → reported:",
+        "options": [
+          "He said he was tired",
+          "He said he is tired",
+          "He says he was tired"
+        ],
+        "answer": 0,
+        "why": "Retroceso a past."
+      },
+      {
+        "q": "«Say» va seguido de:",
+        "options": [
+          "that",
+          "persona",
+          "nada"
+        ],
+        "answer": 0,
+        "why": "say + that."
+      },
+      {
+        "q": "«Will» → reported:",
+        "options": [
+          "would",
+          "will",
+          "was"
+        ],
+        "answer": 0,
+        "why": "will → would."
+      },
+      {
+        "q": "He ___ me he would come.",
+        "options": [
+          "told",
+          "said",
+          "asked"
+        ],
+        "answer": 0,
+        "why": "told + persona."
+      }
+    ]
+  },
+  {
+    "id": "g0066",
+    "title": "Retroceso",
+    "level": "A2",
+    "rule": "present → past; will → would.",
+    "exceptions": [],
+    "examples": [
+      "She said that she was tired.",
+      "He told me he would come.",
+      "They asked if I was ready."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Tell» va seguido de:",
+        "options": [
+          "persona",
+          "that",
+          "nada"
+        ],
+        "answer": 0,
+        "why": "tell + persona."
+      },
+      {
+        "q": "«I am tired» → reported:",
+        "options": [
+          "He said he was tired",
+          "He said he is tired",
+          "He says he was tired"
+        ],
+        "answer": 0,
+        "why": "Retroceso a past."
+      },
+      {
+        "q": "«Say» va seguido de:",
+        "options": [
+          "that",
+          "persona",
+          "nada"
+        ],
+        "answer": 0,
+        "why": "say + that."
+      },
+      {
+        "q": "«Will» → reported:",
+        "options": [
+          "would",
+          "will",
+          "was"
+        ],
+        "answer": 0,
+        "why": "will → would."
+      },
+      {
+        "q": "He ___ me he would come.",
+        "options": [
+          "told",
+          "said",
+          "asked"
+        ],
+        "answer": 0,
+        "why": "told + persona."
+      }
+    ]
+  },
+  {
+    "id": "g0067",
+    "title": "who",
+    "level": "A2",
+    "rule": "Personas: the man who lives here.",
+    "exceptions": [],
+    "examples": [
+      "The girl who called is my sister.",
+      "The car which I bought is red.",
+      "The man that lives here."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Personas:",
+        "options": [
+          "who",
+          "which",
+          "where"
+        ],
+        "answer": 0,
+        "why": "who para personas."
+      },
+      {
+        "q": "Cosas:",
+        "options": [
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": 0,
+        "why": "which para cosas."
+      },
+      {
+        "q": "The man ___ lives here.",
+        "options": [
+          "who",
+          "which",
+          "where"
+        ],
+        "answer": 0,
+        "why": "who."
+      },
+      {
+        "q": "The book ___ I read.",
+        "options": [
+          "which",
+          "who",
+          "where"
+        ],
+        "answer": 0,
+        "why": "which."
+      },
+      {
+        "q": "That / ___",
+        "options": [
+          "that",
+          "who",
+          "which"
+        ],
+        "answer": 0,
+        "why": "that para cosas."
+      }
+    ]
+  },
+  {
+    "id": "g0068",
+    "title": "which / that",
+    "level": "A2",
+    "rule": "Cosas: the book which/that I read.",
+    "exceptions": [],
+    "examples": [
+      "The girl who called is my sister.",
+      "The car which I bought is red.",
+      "The man that lives here."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Personas:",
+        "options": [
+          "who",
+          "which",
+          "where"
+        ],
+        "answer": 0,
+        "why": "who para personas."
+      },
+      {
+        "q": "Cosas:",
+        "options": [
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": 0,
+        "why": "which para cosas."
+      },
+      {
+        "q": "The man ___ lives here.",
+        "options": [
+          "who",
+          "which",
+          "where"
+        ],
+        "answer": 0,
+        "why": "who."
+      },
+      {
+        "q": "The book ___ I read.",
+        "options": [
+          "which",
+          "who",
+          "where"
+        ],
+        "answer": 0,
+        "why": "which."
+      },
+      {
+        "q": "That / ___",
+        "options": [
+          "that",
+          "who",
+          "which"
+        ],
+        "answer": 0,
+        "why": "that para cosas."
+      }
+    ]
+  },
+  {
+    "id": "g0069",
+    "title": "Must",
+    "level": "A2",
+    "rule": "Certeza lógica: He must be at home.",
+    "exceptions": [],
+    "examples": [
+      "She must be tired.",
+      "That can't be true.",
+      "He might be at home."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Certeza lógica:",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "answer": 0,
+        "why": "must = certeza."
+      },
+      {
+        "q": "Imposibilidad:",
+        "options": [
+          "can't",
+          "must",
+          "might"
+        ],
+        "answer": 0,
+        "why": "can't = imposible."
+      },
+      {
+        "q": "Posibilidad:",
+        "options": [
+          "might",
+          "must",
+          "can't"
+        ],
+        "answer": 0,
+        "why": "might = posibilidad."
+      },
+      {
+        "q": "He ___ be at home; the light is on.",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "answer": 0,
+        "why": "must = certeza."
+      },
+      {
+        "q": "That ___ be true; it's impossible.",
+        "options": [
+          "can't",
+          "must",
+          "might"
+        ],
+        "answer": 0,
+        "why": "can't = imposible."
+      }
+    ]
+  },
+  {
+    "id": "g0070",
+    "title": "Might / can't",
+    "level": "A2",
+    "rule": "Posibilidad: might; imposibilidad: can't.",
+    "exceptions": [],
+    "examples": [
+      "She must be tired.",
+      "That can't be true.",
+      "He might be at home."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Certeza lógica:",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "answer": 0,
+        "why": "must = certeza."
+      },
+      {
+        "q": "Imposibilidad:",
+        "options": [
+          "can't",
+          "must",
+          "might"
+        ],
+        "answer": 0,
+        "why": "can't = imposible."
+      },
+      {
+        "q": "Posibilidad:",
+        "options": [
+          "might",
+          "must",
+          "can't"
+        ],
+        "answer": 0,
+        "why": "might = posibilidad."
+      },
+      {
+        "q": "He ___ be at home; the light is on.",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "answer": 0,
+        "why": "must = certeza."
+      },
+      {
+        "q": "That ___ be true; it's impossible.",
+        "options": [
+          "can't",
+          "must",
+          "might"
+        ],
+        "answer": 0,
+        "why": "can't = imposible."
+      }
+    ]
+  },
+  {
+    "id": "g0071",
+    "title": "Estructura",
+    "level": "A2",
+    "rule": "Saludo, motivo, cuerpo, despedida, firma.",
+    "exceptions": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course.",
+      "Best regards, Ana.",
+      "Please find attached."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Despedida formal:",
+        "options": [
+          "Best regards",
+          "Bye",
+          "See ya"
+        ],
+        "answer": 0,
+        "why": "Best regards es formal."
+      },
+      {
+        "q": "«Attach» significa:",
+        "options": [
+          "adjuntar",
+          "borrar",
+          "leer"
+        ],
+        "answer": 0,
+        "why": "Attach = adjuntar."
+      },
+      {
+        "q": "«Dear Sir» es:",
+        "options": [
+          "formal",
+          "informal",
+          "rude"
+        ],
+        "answer": 0,
+        "why": "formal."
+      },
+      {
+        "q": "«Reply» significa:",
+        "options": [
+          "responder",
+          "enviar",
+          "borrar"
+        ],
+        "answer": 0,
+        "why": "Reply = responder."
+      },
+      {
+        "q": "Despedida muy formal:",
+        "options": [
+          "Sincerely",
+          "Bye",
+          "Cheers"
+        ],
+        "answer": 0,
+        "why": "Sincerely es muy formal."
+      }
+    ]
+  },
+  {
+    "id": "g0072",
+    "title": "Cortesía",
+    "level": "A2",
+    "rule": "I would like to, please, thank you.",
+    "exceptions": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course.",
+      "Best regards, Ana.",
+      "Please find attached."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Despedida formal:",
+        "options": [
+          "Best regards",
+          "Bye",
+          "See ya"
+        ],
+        "answer": 0,
+        "why": "Best regards es formal."
+      },
+      {
+        "q": "«Attach» significa:",
+        "options": [
+          "adjuntar",
+          "borrar",
+          "leer"
+        ],
+        "answer": 0,
+        "why": "Attach = adjuntar."
+      },
+      {
+        "q": "«Dear Sir» es:",
+        "options": [
+          "formal",
+          "informal",
+          "rude"
+        ],
+        "answer": 0,
+        "why": "formal."
+      },
+      {
+        "q": "«Reply» significa:",
+        "options": [
+          "responder",
+          "enviar",
+          "borrar"
+        ],
+        "answer": 0,
+        "why": "Reply = responder."
+      },
+      {
+        "q": "Despedida muy formal:",
+        "options": [
+          "Sincerely",
+          "Bye",
+          "Cheers"
+        ],
+        "answer": 0,
+        "why": "Sincerely es muy formal."
+      }
+    ]
+  },
+  {
+    "id": "g0073",
+    "title": "Repaso",
+    "level": "A2",
+    "rule": "Repaso de todos los puntos A2.",
+    "exceptions": [],
+    "examples": [
+      "I review every day.",
+      "Practice makes perfect.",
+      "I remember the rules."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Repaso: They ___ at home.",
+        "options": [
+          "were",
+          "was",
+          "are"
+        ],
+        "answer": 0,
+        "why": "were."
+      },
+      {
+        "q": "Repaso: She ___ finished.",
+        "options": [
+          "has",
+          "have",
+          "is"
+        ],
+        "answer": 0,
+        "why": "has."
+      },
+      {
+        "q": "Repaso: If it rains, we ___ stay.",
+        "options": [
+          "will",
+          "would",
+          "are"
+        ],
+        "answer": 0,
+        "why": "will."
+      },
+      {
+        "q": "Repaso: The book was ___ by Ana.",
+        "options": [
+          "written",
+          "wrote",
+          "writing"
+        ],
+        "answer": 0,
+        "why": "written."
+      },
+      {
+        "q": "Repaso: He said he ___ tired.",
+        "options": [
+          "was",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "was."
+      }
+    ]
+  },
+  {
+    "id": "g0074",
+    "title": "Práctica",
+    "level": "A2",
+    "rule": "Ejercicios combinados.",
+    "exceptions": [],
+    "examples": [
+      "I review every day.",
+      "Practice makes perfect.",
+      "I remember the rules."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Repaso: They ___ at home.",
+        "options": [
+          "were",
+          "was",
+          "are"
+        ],
+        "answer": 0,
+        "why": "were."
+      },
+      {
+        "q": "Repaso: She ___ finished.",
+        "options": [
+          "has",
+          "have",
+          "is"
+        ],
+        "answer": 0,
+        "why": "has."
+      },
+      {
+        "q": "Repaso: If it rains, we ___ stay.",
+        "options": [
+          "will",
+          "would",
+          "are"
+        ],
+        "answer": 0,
+        "why": "will."
+      },
+      {
+        "q": "Repaso: The book was ___ by Ana.",
+        "options": [
+          "written",
+          "wrote",
+          "writing"
+        ],
+        "answer": 0,
+        "why": "written."
+      },
+      {
+        "q": "Repaso: He said he ___ tired.",
+        "options": [
+          "was",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "was."
+      }
+    ]
+  },
+  {
+    "id": "g0075",
+    "title": "Estructura",
+    "level": "B1",
+    "rule": "have/has + participio: I have visited.",
+    "exceptions": [],
+    "examples": [
+      "I have never been to London.",
+      "She has already finished.",
+      "Have you eaten yet?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "She ___ finished.",
+        "options": [
+          "has",
+          "have",
+          "is"
+        ],
+        "answer": 0,
+        "why": "She → has."
+      },
+      {
+        "q": "«Yet» se usa en:",
+        "options": [
+          "negativas y preguntas",
+          "afirmativas",
+          "solo pasado"
+        ],
+        "answer": 0,
+        "why": "Yet en negativas/preguntas."
+      },
+      {
+        "q": "I ___ never been.",
+        "options": [
+          "have",
+          "has",
+          "is"
+        ],
+        "answer": 0,
+        "why": "I → have."
+      },
+      {
+        "q": "«Already» significa:",
+        "options": [
+          "ya",
+          "todavía",
+          "nunca"
+        ],
+        "answer": 0,
+        "why": "Already = ya."
+      },
+      {
+        "q": "They ___ finished.",
+        "options": [
+          "have",
+          "has",
+          "is"
+        ],
+        "answer": 0,
+        "why": "They → have."
+      }
+    ]
+  },
+  {
+    "id": "g0076",
+    "title": "Uso",
+    "level": "B1",
+    "rule": "Experiencia sin fecha concreta; acción reciente.",
+    "exceptions": [],
+    "examples": [
+      "I have never been to London.",
+      "She has already finished.",
+      "Have you eaten yet?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "She ___ finished.",
+        "options": [
+          "has",
+          "have",
+          "is"
+        ],
+        "answer": 0,
+        "why": "She → has."
+      },
+      {
+        "q": "«Yet» se usa en:",
+        "options": [
+          "negativas y preguntas",
+          "afirmativas",
+          "solo pasado"
+        ],
+        "answer": 0,
+        "why": "Yet en negativas/preguntas."
+      },
+      {
+        "q": "I ___ never been.",
+        "options": [
+          "have",
+          "has",
+          "is"
+        ],
+        "answer": 0,
+        "why": "I → have."
+      },
+      {
+        "q": "«Already» significa:",
+        "options": [
+          "ya",
+          "todavía",
+          "nunca"
+        ],
+        "answer": 0,
+        "why": "Already = ya."
+      },
+      {
+        "q": "They ___ finished.",
+        "options": [
+          "have",
+          "has",
+          "is"
+        ],
+        "answer": 0,
+        "why": "They → have."
+      }
+    ]
+  },
+  {
+    "id": "g0077",
+    "title": "Estructura",
+    "level": "B1",
+    "rule": "If + presente, will + verbo.",
+    "exceptions": [],
+    "examples": [
+      "If it rains, we will stay at home.",
+      "I will call you if I have time.",
+      "If you study, you will pass."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "If it ___ , we will stay.",
+        "options": [
+          "rains",
+          "will rain",
+          "rained"
+        ],
+        "answer": 0,
+        "why": "If + presente."
+      },
+      {
+        "q": "Orden correcto:",
+        "options": [
+          "If you study, you will pass",
+          "If you will study, you pass",
+          "You will pass if you study will"
+        ],
+        "answer": 0,
+        "why": "If + presente, will + verbo."
+      },
+      {
+        "q": "If I ___ time, I will help.",
+        "options": [
+          "have",
+          "will have",
+          "had"
+        ],
+        "answer": 0,
+        "why": "If + presente."
+      },
+      {
+        "q": "If it rains, we ___ stay.",
+        "options": [
+          "will",
+          "would",
+          "are"
+        ],
+        "answer": 0,
+        "why": "will + verbo."
+      },
+      {
+        "q": "If you study, you ___ pass.",
+        "options": [
+          "will",
+          "would",
+          "are"
+        ],
+        "answer": 0,
+        "why": "will + verbo."
+      }
+    ]
+  },
+  {
+    "id": "g0078",
+    "title": "Orden",
+    "level": "B1",
+    "rule": "Puedes invertir las cláusulas con coma.",
+    "exceptions": [],
+    "examples": [
+      "If it rains, we will stay at home.",
+      "I will call you if I have time.",
+      "If you study, you will pass."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "If it ___ , we will stay.",
+        "options": [
+          "rains",
+          "will rain",
+          "rained"
+        ],
+        "answer": 0,
+        "why": "If + presente."
+      },
+      {
+        "q": "Orden correcto:",
+        "options": [
+          "If you study, you will pass",
+          "If you will study, you pass",
+          "You will pass if you study will"
+        ],
+        "answer": 0,
+        "why": "If + presente, will + verbo."
+      },
+      {
+        "q": "If I ___ time, I will help.",
+        "options": [
+          "have",
+          "will have",
+          "had"
+        ],
+        "answer": 0,
+        "why": "If + presente."
+      },
+      {
+        "q": "If it rains, we ___ stay.",
+        "options": [
+          "will",
+          "would",
+          "are"
+        ],
+        "answer": 0,
+        "why": "will + verbo."
+      },
+      {
+        "q": "If you study, you ___ pass.",
+        "options": [
+          "will",
+          "would",
+          "are"
+        ],
+        "answer": 0,
+        "why": "will + verbo."
+      }
+    ]
+  },
+  {
+    "id": "g0079",
+    "title": "Estructura",
+    "level": "B1",
+    "rule": "If + pasado, would + verbo.",
+    "exceptions": [],
+    "examples": [
+      "If I won the lottery, I would travel.",
+      "If I were you, I would study.",
+      "What would you do?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "If I ___ rich, I would travel.",
+        "options": [
+          "were",
+          "am",
+          "will be"
+        ],
+        "answer": 0,
+        "why": "If + pasado; were para todas."
+      },
+      {
+        "q": "«Would» es:",
+        "options": [
+          "condicional",
+          "pasado",
+          "futuro simple"
+        ],
+        "answer": 0,
+        "why": "Would = condicional."
+      },
+      {
+        "q": "If I won, I ___ travel.",
+        "options": [
+          "would",
+          "will",
+          "am"
+        ],
+        "answer": 0,
+        "why": "would + verbo."
+      },
+      {
+        "q": "If I ___ you, I would study.",
+        "options": [
+          "were",
+          "am",
+          "will be"
+        ],
+        "answer": 0,
+        "why": "If I were you."
+      },
+      {
+        "q": "If she studied, she ___ pass.",
+        "options": [
+          "would",
+          "will",
+          "is"
+        ],
+        "answer": 0,
+        "why": "would + verbo."
+      }
+    ]
+  },
+  {
+    "id": "g0080",
+    "title": "Uso",
+    "level": "B1",
+    "rule": "Situación imaginaria o poco probable.",
+    "exceptions": [],
+    "examples": [
+      "If I won the lottery, I would travel.",
+      "If I were you, I would study.",
+      "What would you do?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "If I ___ rich, I would travel.",
+        "options": [
+          "were",
+          "am",
+          "will be"
+        ],
+        "answer": 0,
+        "why": "If + pasado; were para todas."
+      },
+      {
+        "q": "«Would» es:",
+        "options": [
+          "condicional",
+          "pasado",
+          "futuro simple"
+        ],
+        "answer": 0,
+        "why": "Would = condicional."
+      },
+      {
+        "q": "If I won, I ___ travel.",
+        "options": [
+          "would",
+          "will",
+          "am"
+        ],
+        "answer": 0,
+        "why": "would + verbo."
+      },
+      {
+        "q": "If I ___ you, I would study.",
+        "options": [
+          "were",
+          "am",
+          "will be"
+        ],
+        "answer": 0,
+        "why": "If I were you."
+      },
+      {
+        "q": "If she studied, she ___ pass.",
+        "options": [
+          "would",
+          "will",
+          "is"
+        ],
+        "answer": 0,
+        "why": "would + verbo."
+      }
+    ]
+  },
+  {
+    "id": "g0081",
+    "title": "Estructura",
+    "level": "B1",
+    "rule": "to be + participio: The book was written.",
+    "exceptions": [],
+    "examples": [
+      "The bridge was built in 1990.",
+      "English is spoken here.",
+      "The book was written by Ana."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Pasiva de «They build houses»:",
+        "options": [
+          "Houses are built",
+          "Houses build",
+          "Houses are building"
+        ],
+        "answer": 0,
+        "why": "to be + participio."
+      },
+      {
+        "q": "«By» introduce:",
+        "options": [
+          "el agente",
+          "el objeto",
+          "el tiempo"
+        ],
+        "answer": 0,
+        "why": "by + agente."
+      },
+      {
+        "q": "The book ___ written.",
+        "options": [
+          "was",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "was written."
+      },
+      {
+        "q": "English ___ spoken here.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "is spoken."
+      },
+      {
+        "q": "The bridge was ___ in 1990.",
+        "options": [
+          "built",
+          "build",
+          "building"
+        ],
+        "answer": 0,
+        "why": "built."
+      }
+    ]
+  },
+  {
+    "id": "g0082",
+    "title": "Agente",
+    "level": "B1",
+    "rule": "by + agente, si importa.",
+    "exceptions": [],
+    "examples": [
+      "The bridge was built in 1990.",
+      "English is spoken here.",
+      "The book was written by Ana."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Pasiva de «They build houses»:",
+        "options": [
+          "Houses are built",
+          "Houses build",
+          "Houses are building"
+        ],
+        "answer": 0,
+        "why": "to be + participio."
+      },
+      {
+        "q": "«By» introduce:",
+        "options": [
+          "el agente",
+          "el objeto",
+          "el tiempo"
+        ],
+        "answer": 0,
+        "why": "by + agente."
+      },
+      {
+        "q": "The book ___ written.",
+        "options": [
+          "was",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "was written."
+      },
+      {
+        "q": "English ___ spoken here.",
+        "options": [
+          "is",
+          "are",
+          "am"
+        ],
+        "answer": 0,
+        "why": "is spoken."
+      },
+      {
+        "q": "The bridge was ___ in 1990.",
+        "options": [
+          "built",
+          "build",
+          "building"
+        ],
+        "answer": 0,
+        "why": "built."
+      }
+    ]
+  },
+  {
+    "id": "g0083",
+    "title": "Say / tell",
+    "level": "B1",
+    "rule": "say + that; tell + persona.",
+    "exceptions": [],
+    "examples": [
+      "She said that she was tired.",
+      "He told me he would come.",
+      "They asked if I was ready."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Tell» va seguido de:",
+        "options": [
+          "persona",
+          "that",
+          "nada"
+        ],
+        "answer": 0,
+        "why": "tell + persona."
+      },
+      {
+        "q": "«I am tired» → reported:",
+        "options": [
+          "He said he was tired",
+          "He said he is tired",
+          "He says he was tired"
+        ],
+        "answer": 0,
+        "why": "Retroceso a past."
+      },
+      {
+        "q": "«Say» va seguido de:",
+        "options": [
+          "that",
+          "persona",
+          "nada"
+        ],
+        "answer": 0,
+        "why": "say + that."
+      },
+      {
+        "q": "«Will» → reported:",
+        "options": [
+          "would",
+          "will",
+          "was"
+        ],
+        "answer": 0,
+        "why": "will → would."
+      },
+      {
+        "q": "He ___ me he would come.",
+        "options": [
+          "told",
+          "said",
+          "asked"
+        ],
+        "answer": 0,
+        "why": "told + persona."
+      }
+    ]
+  },
+  {
+    "id": "g0084",
+    "title": "Retroceso",
+    "level": "B1",
+    "rule": "present → past; will → would.",
+    "exceptions": [],
+    "examples": [
+      "She said that she was tired.",
+      "He told me he would come.",
+      "They asked if I was ready."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Tell» va seguido de:",
+        "options": [
+          "persona",
+          "that",
+          "nada"
+        ],
+        "answer": 0,
+        "why": "tell + persona."
+      },
+      {
+        "q": "«I am tired» → reported:",
+        "options": [
+          "He said he was tired",
+          "He said he is tired",
+          "He says he was tired"
+        ],
+        "answer": 0,
+        "why": "Retroceso a past."
+      },
+      {
+        "q": "«Say» va seguido de:",
+        "options": [
+          "that",
+          "persona",
+          "nada"
+        ],
+        "answer": 0,
+        "why": "say + that."
+      },
+      {
+        "q": "«Will» → reported:",
+        "options": [
+          "would",
+          "will",
+          "was"
+        ],
+        "answer": 0,
+        "why": "will → would."
+      },
+      {
+        "q": "He ___ me he would come.",
+        "options": [
+          "told",
+          "said",
+          "asked"
+        ],
+        "answer": 0,
+        "why": "told + persona."
+      }
+    ]
+  },
+  {
+    "id": "g0085",
+    "title": "who",
+    "level": "B1",
+    "rule": "Personas: the man who lives here.",
+    "exceptions": [],
+    "examples": [
+      "The girl who called is my sister.",
+      "The car which I bought is red.",
+      "The man that lives here."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Personas:",
+        "options": [
+          "who",
+          "which",
+          "where"
+        ],
+        "answer": 0,
+        "why": "who para personas."
+      },
+      {
+        "q": "Cosas:",
+        "options": [
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": 0,
+        "why": "which para cosas."
+      },
+      {
+        "q": "The man ___ lives here.",
+        "options": [
+          "who",
+          "which",
+          "where"
+        ],
+        "answer": 0,
+        "why": "who."
+      },
+      {
+        "q": "The book ___ I read.",
+        "options": [
+          "which",
+          "who",
+          "where"
+        ],
+        "answer": 0,
+        "why": "which."
+      },
+      {
+        "q": "That / ___",
+        "options": [
+          "that",
+          "who",
+          "which"
+        ],
+        "answer": 0,
+        "why": "that para cosas."
+      }
+    ]
+  },
+  {
+    "id": "g0086",
+    "title": "which / that",
+    "level": "B1",
+    "rule": "Cosas: the book which/that I read.",
+    "exceptions": [],
+    "examples": [
+      "The girl who called is my sister.",
+      "The car which I bought is red.",
+      "The man that lives here."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Personas:",
+        "options": [
+          "who",
+          "which",
+          "where"
+        ],
+        "answer": 0,
+        "why": "who para personas."
+      },
+      {
+        "q": "Cosas:",
+        "options": [
+          "which",
+          "who",
+          "whose"
+        ],
+        "answer": 0,
+        "why": "which para cosas."
+      },
+      {
+        "q": "The man ___ lives here.",
+        "options": [
+          "who",
+          "which",
+          "where"
+        ],
+        "answer": 0,
+        "why": "who."
+      },
+      {
+        "q": "The book ___ I read.",
+        "options": [
+          "which",
+          "who",
+          "where"
+        ],
+        "answer": 0,
+        "why": "which."
+      },
+      {
+        "q": "That / ___",
+        "options": [
+          "that",
+          "who",
+          "which"
+        ],
+        "answer": 0,
+        "why": "that para cosas."
+      }
+    ]
+  },
+  {
+    "id": "g0087",
+    "title": "Must",
+    "level": "B1",
+    "rule": "Certeza lógica: He must be at home.",
+    "exceptions": [],
+    "examples": [
+      "She must be tired.",
+      "That can't be true.",
+      "He might be at home."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Certeza lógica:",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "answer": 0,
+        "why": "must = certeza."
+      },
+      {
+        "q": "Imposibilidad:",
+        "options": [
+          "can't",
+          "must",
+          "might"
+        ],
+        "answer": 0,
+        "why": "can't = imposible."
+      },
+      {
+        "q": "Posibilidad:",
+        "options": [
+          "might",
+          "must",
+          "can't"
+        ],
+        "answer": 0,
+        "why": "might = posibilidad."
+      },
+      {
+        "q": "He ___ be at home; the light is on.",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "answer": 0,
+        "why": "must = certeza."
+      },
+      {
+        "q": "That ___ be true; it's impossible.",
+        "options": [
+          "can't",
+          "must",
+          "might"
+        ],
+        "answer": 0,
+        "why": "can't = imposible."
+      }
+    ]
+  },
+  {
+    "id": "g0088",
+    "title": "Might / can't",
+    "level": "B1",
+    "rule": "Posibilidad: might; imposibilidad: can't.",
+    "exceptions": [],
+    "examples": [
+      "She must be tired.",
+      "That can't be true.",
+      "He might be at home."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Certeza lógica:",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "answer": 0,
+        "why": "must = certeza."
+      },
+      {
+        "q": "Imposibilidad:",
+        "options": [
+          "can't",
+          "must",
+          "might"
+        ],
+        "answer": 0,
+        "why": "can't = imposible."
+      },
+      {
+        "q": "Posibilidad:",
+        "options": [
+          "might",
+          "must",
+          "can't"
+        ],
+        "answer": 0,
+        "why": "might = posibilidad."
+      },
+      {
+        "q": "He ___ be at home; the light is on.",
+        "options": [
+          "must",
+          "might",
+          "can't"
+        ],
+        "answer": 0,
+        "why": "must = certeza."
+      },
+      {
+        "q": "That ___ be true; it's impossible.",
+        "options": [
+          "can't",
+          "must",
+          "might"
+        ],
+        "answer": 0,
+        "why": "can't = imposible."
+      }
+    ]
+  },
+  {
+    "id": "g0089",
+    "title": "Estructura",
+    "level": "B1",
+    "rule": "Saludo, motivo, cuerpo, despedida, firma.",
+    "exceptions": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course.",
+      "Best regards, Ana.",
+      "Please find attached."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Despedida formal:",
+        "options": [
+          "Best regards",
+          "Bye",
+          "See ya"
+        ],
+        "answer": 0,
+        "why": "Best regards es formal."
+      },
+      {
+        "q": "«Attach» significa:",
+        "options": [
+          "adjuntar",
+          "borrar",
+          "leer"
+        ],
+        "answer": 0,
+        "why": "Attach = adjuntar."
+      },
+      {
+        "q": "«Dear Sir» es:",
+        "options": [
+          "formal",
+          "informal",
+          "rude"
+        ],
+        "answer": 0,
+        "why": "formal."
+      },
+      {
+        "q": "«Reply» significa:",
+        "options": [
+          "responder",
+          "enviar",
+          "borrar"
+        ],
+        "answer": 0,
+        "why": "Reply = responder."
+      },
+      {
+        "q": "Despedida muy formal:",
+        "options": [
+          "Sincerely",
+          "Bye",
+          "Cheers"
+        ],
+        "answer": 0,
+        "why": "Sincerely es muy formal."
+      }
+    ]
+  },
+  {
+    "id": "g0090",
+    "title": "Cortesía",
+    "level": "B1",
+    "rule": "I would like to, please, thank you.",
+    "exceptions": [],
+    "examples": [
+      "Dear Sir, I am writing to ask about the course.",
+      "Best regards, Ana.",
+      "Please find attached."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Despedida formal:",
+        "options": [
+          "Best regards",
+          "Bye",
+          "See ya"
+        ],
+        "answer": 0,
+        "why": "Best regards es formal."
+      },
+      {
+        "q": "«Attach» significa:",
+        "options": [
+          "adjuntar",
+          "borrar",
+          "leer"
+        ],
+        "answer": 0,
+        "why": "Attach = adjuntar."
+      },
+      {
+        "q": "«Dear Sir» es:",
+        "options": [
+          "formal",
+          "informal",
+          "rude"
+        ],
+        "answer": 0,
+        "why": "formal."
+      },
+      {
+        "q": "«Reply» significa:",
+        "options": [
+          "responder",
+          "enviar",
+          "borrar"
+        ],
+        "answer": 0,
+        "why": "Reply = responder."
+      },
+      {
+        "q": "Despedida muy formal:",
+        "options": [
+          "Sincerely",
+          "Bye",
+          "Cheers"
+        ],
+        "answer": 0,
+        "why": "Sincerely es muy formal."
+      }
+    ]
+  },
+  {
+    "id": "g0091",
+    "title": "Phrasal verbs",
+    "level": "B1",
+    "rule": "Verbo + partícula: wake up, give up, look for.",
+    "exceptions": [],
+    "examples": [
+      "I wake up at 7.",
+      "She gave up smoking.",
+      "I am looking for my keys."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Give up» significa:",
+        "options": [
+          "rendirse",
+          "despertarse",
+          "buscar"
+        ],
+        "answer": 0,
+        "why": "Give up = rendirse."
+      },
+      {
+        "q": "«Look for» significa:",
+        "options": [
+          "buscar",
+          "encontrar",
+          "ver"
+        ],
+        "answer": 0,
+        "why": "Look for = buscar."
+      },
+      {
+        "q": "«Turn on» significa:",
+        "options": [
+          "encender",
+          "apagar",
+          "abrir"
+        ],
+        "answer": 0,
+        "why": "Turn on = encender."
+      },
+      {
+        "q": "Separable:",
+        "options": [
+          "turn it on",
+          "turn on it",
+          "on turn it"
+        ],
+        "answer": 0,
+        "why": "turn it on."
+      },
+      {
+        "q": "«Find out» significa:",
+        "options": [
+          "descubrir",
+          "perder",
+          "buscar"
+        ],
+        "answer": 0,
+        "why": "Find out = descubrir."
+      }
+    ]
+  },
+  {
+    "id": "g0092",
+    "title": "Separables",
+    "level": "B1",
+    "rule": "Turn on the light = Turn the light on.",
+    "exceptions": [],
+    "examples": [
+      "I wake up at 7.",
+      "She gave up smoking.",
+      "I am looking for my keys."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Give up» significa:",
+        "options": [
+          "rendirse",
+          "despertarse",
+          "buscar"
+        ],
+        "answer": 0,
+        "why": "Give up = rendirse."
+      },
+      {
+        "q": "«Look for» significa:",
+        "options": [
+          "buscar",
+          "encontrar",
+          "ver"
+        ],
+        "answer": 0,
+        "why": "Look for = buscar."
+      },
+      {
+        "q": "«Turn on» significa:",
+        "options": [
+          "encender",
+          "apagar",
+          "abrir"
+        ],
+        "answer": 0,
+        "why": "Turn on = encender."
+      },
+      {
+        "q": "Separable:",
+        "options": [
+          "turn it on",
+          "turn on it",
+          "on turn it"
+        ],
+        "answer": 0,
+        "why": "turn it on."
+      },
+      {
+        "q": "«Find out» significa:",
+        "options": [
+          "descubrir",
+          "perder",
+          "buscar"
+        ],
+        "answer": 0,
+        "why": "Find out = descubrir."
+      }
+    ]
+  },
+  {
+    "id": "g0093",
+    "title": "Wish + past",
+    "level": "B1",
+    "rule": "I wish I had more time.",
+    "exceptions": [],
+    "examples": [
+      "I wish I had more time.",
+      "If only I knew the answer.",
+      "I wish I was taller."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "I wish I ___ more time.",
+        "options": [
+          "had",
+          "have",
+          "will have"
+        ],
+        "answer": 0,
+        "why": "wish + past."
+      },
+      {
+        "q": "«If only» expresa:",
+        "options": [
+          "deseo",
+          "pregunta",
+          "orden"
+        ],
+        "answer": 0,
+        "why": "deseo."
+      },
+      {
+        "q": "I wish I ___ taller.",
+        "options": [
+          "were",
+          "am",
+          "will be"
+        ],
+        "answer": 0,
+        "why": "were."
+      },
+      {
+        "q": "«Regret» significa:",
+        "options": [
+          "arrepentirse",
+          "esperar",
+          "desear"
+        ],
+        "answer": 0,
+        "why": "Regret = arrepentirse."
+      },
+      {
+        "q": "If only I ___ the answer.",
+        "options": [
+          "knew",
+          "know",
+          "will know"
+        ],
+        "answer": 0,
+        "why": "knew."
+      }
+    ]
+  },
+  {
+    "id": "g0094",
+    "title": "If only",
+    "level": "B1",
+    "rule": "If only I knew the answer.",
+    "exceptions": [],
+    "examples": [
+      "I wish I had more time.",
+      "If only I knew the answer.",
+      "I wish I was taller."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "I wish I ___ more time.",
+        "options": [
+          "had",
+          "have",
+          "will have"
+        ],
+        "answer": 0,
+        "why": "wish + past."
+      },
+      {
+        "q": "«If only» expresa:",
+        "options": [
+          "deseo",
+          "pregunta",
+          "orden"
+        ],
+        "answer": 0,
+        "why": "deseo."
+      },
+      {
+        "q": "I wish I ___ taller.",
+        "options": [
+          "were",
+          "am",
+          "will be"
+        ],
+        "answer": 0,
+        "why": "were."
+      },
+      {
+        "q": "«Regret» significa:",
+        "options": [
+          "arrepentirse",
+          "esperar",
+          "desear"
+        ],
+        "answer": 0,
+        "why": "Regret = arrepentirse."
+      },
+      {
+        "q": "If only I ___ the answer.",
+        "options": [
+          "knew",
+          "know",
+          "will know"
+        ],
+        "answer": 0,
+        "why": "knew."
+      }
+    ]
+  },
+  {
+    "id": "g0095",
+    "title": "Used to + base",
+    "level": "B1",
+    "rule": "I used to play tennis.",
+    "exceptions": [],
+    "examples": [
+      "I used to play tennis.",
+      "She used to live here.",
+      "Did you use to smoke?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "I ___ play tennis.",
+        "options": [
+          "used to",
+          "use to",
+          "am used to"
+        ],
+        "answer": 0,
+        "why": "used to + base."
+      },
+      {
+        "q": "Negativo:",
+        "options": [
+          "didn't use to",
+          "didn't used to",
+          "don't used to"
+        ],
+        "answer": 0,
+        "why": "didn't use to."
+      },
+      {
+        "q": "«Nowadays» significa:",
+        "options": [
+          "hoy en día",
+          "ayer",
+          "mañana"
+        ],
+        "answer": 0,
+        "why": "nowadays."
+      },
+      {
+        "q": "She ___ live here.",
+        "options": [
+          "used to",
+          "use to",
+          "is used to"
+        ],
+        "answer": 0,
+        "why": "used to."
+      },
+      {
+        "q": "Pregunta:",
+        "options": [
+          "Did you use to...?",
+          "Did you used to...?",
+          "Do you used to...?"
+        ],
+        "answer": 0,
+        "why": "Did you use to...?"
+      }
+    ]
+  },
+  {
+    "id": "g0096",
+    "title": "Negativo",
+    "level": "B1",
+    "rule": "I didn't use to play tennis.",
+    "exceptions": [],
+    "examples": [
+      "I used to play tennis.",
+      "She used to live here.",
+      "Did you use to smoke?"
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "I ___ play tennis.",
+        "options": [
+          "used to",
+          "use to",
+          "am used to"
+        ],
+        "answer": 0,
+        "why": "used to + base."
+      },
+      {
+        "q": "Negativo:",
+        "options": [
+          "didn't use to",
+          "didn't used to",
+          "don't used to"
+        ],
+        "answer": 0,
+        "why": "didn't use to."
+      },
+      {
+        "q": "«Nowadays» significa:",
+        "options": [
+          "hoy en día",
+          "ayer",
+          "mañana"
+        ],
+        "answer": 0,
+        "why": "nowadays."
+      },
+      {
+        "q": "She ___ live here.",
+        "options": [
+          "used to",
+          "use to",
+          "is used to"
+        ],
+        "answer": 0,
+        "why": "used to."
+      },
+      {
+        "q": "Pregunta:",
+        "options": [
+          "Did you use to...?",
+          "Did you used to...?",
+          "Do you used to...?"
+        ],
+        "answer": 0,
+        "why": "Did you use to...?"
+      }
+    ]
+  },
+  {
+    "id": "g0097",
+    "title": "Get used to + -ing",
+    "level": "B1",
+    "rule": "I am getting used to living here.",
+    "exceptions": [],
+    "examples": [
+      "I am getting used to living here.",
+      "She is used to working late.",
+      "It was hard at first."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "I am getting used ___ living here.",
+        "options": [
+          "to",
+          "for",
+          "at"
+        ],
+        "answer": 0,
+        "why": "get used to."
+      },
+      {
+        "q": "She is used to ___ late.",
+        "options": [
+          "working",
+          "work",
+          "works"
+        ],
+        "answer": 0,
+        "why": "be used to + -ing."
+      },
+      {
+        "q": "«Get used to» significa:",
+        "options": [
+          "acostumbrarse",
+          "solía",
+          "usar"
+        ],
+        "answer": 0,
+        "why": "acostumbrarse."
+      },
+      {
+        "q": "«Be used to» significa:",
+        "options": [
+          "estar acostumbrado",
+          "solía",
+          "usar"
+        ],
+        "answer": 0,
+        "why": "estar acostumbrado."
+      },
+      {
+        "q": "It was ___ at first.",
+        "options": [
+          "hard",
+          "easy",
+          "difficult"
+        ],
+        "answer": 0,
+        "why": "hard = difícil."
+      }
+    ]
+  },
+  {
+    "id": "g0098",
+    "title": "Be used to + -ing",
+    "level": "B1",
+    "rule": "I am used to working late.",
+    "exceptions": [],
+    "examples": [
+      "I am getting used to living here.",
+      "She is used to working late.",
+      "It was hard at first."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "I am getting used ___ living here.",
+        "options": [
+          "to",
+          "for",
+          "at"
+        ],
+        "answer": 0,
+        "why": "get used to."
+      },
+      {
+        "q": "She is used to ___ late.",
+        "options": [
+          "working",
+          "work",
+          "works"
+        ],
+        "answer": 0,
+        "why": "be used to + -ing."
+      },
+      {
+        "q": "«Get used to» significa:",
+        "options": [
+          "acostumbrarse",
+          "solía",
+          "usar"
+        ],
+        "answer": 0,
+        "why": "acostumbrarse."
+      },
+      {
+        "q": "«Be used to» significa:",
+        "options": [
+          "estar acostumbrado",
+          "solía",
+          "usar"
+        ],
+        "answer": 0,
+        "why": "estar acostumbrado."
+      },
+      {
+        "q": "It was ___ at first.",
+        "options": [
+          "hard",
+          "easy",
+          "difficult"
+        ],
+        "answer": 0,
+        "why": "hard = difícil."
+      }
+    ]
+  },
+  {
+    "id": "g0099",
+    "title": "Have something done",
+    "level": "B1",
+    "rule": "I had my car repaired.",
+    "exceptions": [],
+    "examples": [
+      "I had my car repaired.",
+      "She made me laugh.",
+      "Let me go."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "I had my car ___.",
+        "options": [
+          "repaired",
+          "repair",
+          "repairing"
+        ],
+        "answer": 0,
+        "why": "have + participio."
+      },
+      {
+        "q": "«Make somebody do»:",
+        "options": [
+          "make me laugh",
+          "make me to laugh",
+          "make me laughing"
+        ],
+        "answer": 0,
+        "why": "make + base."
+      },
+      {
+        "q": "«Let somebody do»:",
+        "options": [
+          "let me go",
+          "let me to go",
+          "let me going"
+        ],
+        "answer": 0,
+        "why": "let + base."
+      },
+      {
+        "q": "She had her hair ___.",
+        "options": [
+          "cut",
+          "cutted",
+          "cutting"
+        ],
+        "answer": 0,
+        "why": "cut."
+      },
+      {
+        "q": "«Causative» describe:",
+        "options": [
+          "acciones causadas",
+          "pasado",
+          "futuro"
+        ],
+        "answer": 0,
+        "why": "acciones causadas."
+      }
+    ]
+  },
+  {
+    "id": "g0100",
+    "title": "Make / let",
+    "level": "B1",
+    "rule": "Make me laugh. Let me go.",
+    "exceptions": [],
+    "examples": [
+      "I had my car repaired.",
+      "She made me laugh.",
+      "Let me go."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "I had my car ___.",
+        "options": [
+          "repaired",
+          "repair",
+          "repairing"
+        ],
+        "answer": 0,
+        "why": "have + participio."
+      },
+      {
+        "q": "«Make somebody do»:",
+        "options": [
+          "make me laugh",
+          "make me to laugh",
+          "make me laughing"
+        ],
+        "answer": 0,
+        "why": "make + base."
+      },
+      {
+        "q": "«Let somebody do»:",
+        "options": [
+          "let me go",
+          "let me to go",
+          "let me going"
+        ],
+        "answer": 0,
+        "why": "let + base."
+      },
+      {
+        "q": "She had her hair ___.",
+        "options": [
+          "cut",
+          "cutted",
+          "cutting"
+        ],
+        "answer": 0,
+        "why": "cut."
+      },
+      {
+        "q": "«Causative» describe:",
+        "options": [
+          "acciones causadas",
+          "pasado",
+          "futuro"
+        ],
+        "answer": 0,
+        "why": "acciones causadas."
+      }
+    ]
+  },
+  {
+    "id": "g0101",
+    "title": "Contrast",
+    "level": "B1",
+    "rule": "however, although, despite.",
+    "exceptions": [],
+    "examples": [
+      "However, I disagree.",
+      "Therefore, we must act.",
+      "Although it was raining, we went out."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«However» expresa:",
+        "options": [
+          "contraste",
+          "resultado",
+          "ejemplo"
+        ],
+        "answer": 0,
+        "why": "contraste."
+      },
+      {
+        "q": "«Therefore» expresa:",
+        "options": [
+          "resultado",
+          "contraste",
+          "ejemplo"
+        ],
+        "answer": 0,
+        "why": "resultado."
+      },
+      {
+        "q": "«Although» + ___",
+        "options": [
+          "oración",
+          "sustantivo",
+          "adjetivo"
+        ],
+        "answer": 0,
+        "why": "oración."
+      },
+      {
+        "q": "«Despite» + ___",
+        "options": [
+          "sustantivo",
+          "oración",
+          "verbo"
+        ],
+        "answer": 0,
+        "why": "sustantivo."
+      },
+      {
+        "q": "«Moreover» expresa:",
+        "options": [
+          "añadido",
+          "contraste",
+          "resultado"
+        ],
+        "answer": 0,
+        "why": "añadido."
+      }
+    ]
+  },
+  {
+    "id": "g0102",
+    "title": "Result",
+    "level": "B1",
+    "rule": "therefore, so, thus.",
+    "exceptions": [],
+    "examples": [
+      "However, I disagree.",
+      "Therefore, we must act.",
+      "Although it was raining, we went out."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«However» expresa:",
+        "options": [
+          "contraste",
+          "resultado",
+          "ejemplo"
+        ],
+        "answer": 0,
+        "why": "contraste."
+      },
+      {
+        "q": "«Therefore» expresa:",
+        "options": [
+          "resultado",
+          "contraste",
+          "ejemplo"
+        ],
+        "answer": 0,
+        "why": "resultado."
+      },
+      {
+        "q": "«Although» + ___",
+        "options": [
+          "oración",
+          "sustantivo",
+          "adjetivo"
+        ],
+        "answer": 0,
+        "why": "oración."
+      },
+      {
+        "q": "«Despite» + ___",
+        "options": [
+          "sustantivo",
+          "oración",
+          "verbo"
+        ],
+        "answer": 0,
+        "why": "sustantivo."
+      },
+      {
+        "q": "«Moreover» expresa:",
+        "options": [
+          "añadido",
+          "contraste",
+          "resultado"
+        ],
+        "answer": 0,
+        "why": "añadido."
+      }
+    ]
+  },
+  {
+    "id": "g0103",
+    "title": "Academic verbs",
+    "level": "B1",
+    "rule": "analyze, evaluate, conclude.",
+    "exceptions": [],
+    "examples": [
+      "We need to analyze the data.",
+      "The evidence supports the hypothesis.",
+      "We can conclude that..."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Analyze» significa:",
+        "options": [
+          "analizar",
+          "concluir",
+          "probar"
+        ],
+        "answer": 0,
+        "why": "analizar."
+      },
+      {
+        "q": "«Hypothesis» significa:",
+        "options": [
+          "hipótesis",
+          "teoría",
+          "evidencia"
+        ],
+        "answer": 0,
+        "why": "hipótesis."
+      },
+      {
+        "q": "«Evidence» significa:",
+        "options": [
+          "evidencia",
+          "hipótesis",
+          "teoría"
+        ],
+        "answer": 0,
+        "why": "evidencia."
+      },
+      {
+        "q": "«Conclude» significa:",
+        "options": [
+          "concluir",
+          "analizar",
+          "probar"
+        ],
+        "answer": 0,
+        "why": "concluir."
+      },
+      {
+        "q": "«Significant» significa:",
+        "options": [
+          "significativo",
+          "pequeño",
+          "cierto"
+        ],
+        "answer": 0,
+        "why": "significativo."
+      }
+    ]
+  },
+  {
+    "id": "g0104",
+    "title": "Academic nouns",
+    "level": "B1",
+    "rule": "hypothesis, evidence, theory.",
+    "exceptions": [],
+    "examples": [
+      "We need to analyze the data.",
+      "The evidence supports the hypothesis.",
+      "We can conclude that..."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Analyze» significa:",
+        "options": [
+          "analizar",
+          "concluir",
+          "probar"
+        ],
+        "answer": 0,
+        "why": "analizar."
+      },
+      {
+        "q": "«Hypothesis» significa:",
+        "options": [
+          "hipótesis",
+          "teoría",
+          "evidencia"
+        ],
+        "answer": 0,
+        "why": "hipótesis."
+      },
+      {
+        "q": "«Evidence» significa:",
+        "options": [
+          "evidencia",
+          "hipótesis",
+          "teoría"
+        ],
+        "answer": 0,
+        "why": "evidencia."
+      },
+      {
+        "q": "«Conclude» significa:",
+        "options": [
+          "concluir",
+          "analizar",
+          "probar"
+        ],
+        "answer": 0,
+        "why": "concluir."
+      },
+      {
+        "q": "«Significant» significa:",
+        "options": [
+          "significativo",
+          "pequeño",
+          "cierto"
+        ],
+        "answer": 0,
+        "why": "significativo."
+      }
+    ]
+  },
+  {
+    "id": "g0105",
+    "title": "Reading strategies",
+    "level": "B1",
+    "rule": "skim for gist, scan for detail.",
+    "exceptions": [],
+    "examples": [
+      "Skim the text first.",
+      "Scan for specific information.",
+      "Review your answers."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Skim» significa:",
+        "options": [
+          "leer por encima",
+          "buscar específico",
+          "revisar"
+        ],
+        "answer": 0,
+        "why": "leer por encima."
+      },
+      {
+        "q": "«Scan» significa:",
+        "options": [
+          "buscar específico",
+          "leer por encima",
+          "revisar"
+        ],
+        "answer": 0,
+        "why": "buscar específico."
+      },
+      {
+        "q": "«Strategy» significa:",
+        "options": [
+          "estrategia",
+          "resultado",
+          "pregunta"
+        ],
+        "answer": 0,
+        "why": "estrategia."
+      },
+      {
+        "q": "Divide el tiempo ___",
+        "options": [
+          "equally",
+          "equal",
+          "equality"
+        ],
+        "answer": 0,
+        "why": "equally."
+      },
+      {
+        "q": "«Review» significa:",
+        "options": [
+          "revisar",
+          "leer",
+          "buscar"
+        ],
+        "answer": 0,
+        "why": "revisar."
+      }
+    ]
+  },
+  {
+    "id": "g0106",
+    "title": "Time management",
+    "level": "B1",
+    "rule": "Divide time equally.",
+    "exceptions": [],
+    "examples": [
+      "Skim the text first.",
+      "Scan for specific information.",
+      "Review your answers."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "«Skim» significa:",
+        "options": [
+          "leer por encima",
+          "buscar específico",
+          "revisar"
+        ],
+        "answer": 0,
+        "why": "leer por encima."
+      },
+      {
+        "q": "«Scan» significa:",
+        "options": [
+          "buscar específico",
+          "leer por encima",
+          "revisar"
+        ],
+        "answer": 0,
+        "why": "buscar específico."
+      },
+      {
+        "q": "«Strategy» significa:",
+        "options": [
+          "estrategia",
+          "resultado",
+          "pregunta"
+        ],
+        "answer": 0,
+        "why": "estrategia."
+      },
+      {
+        "q": "Divide el tiempo ___",
+        "options": [
+          "equally",
+          "equal",
+          "equality"
+        ],
+        "answer": 0,
+        "why": "equally."
+      },
+      {
+        "q": "«Review» significa:",
+        "options": [
+          "revisar",
+          "leer",
+          "buscar"
+        ],
+        "answer": 0,
+        "why": "revisar."
+      }
+    ]
+  },
+  {
+    "id": "g0107",
+    "title": "Repaso",
+    "level": "B1",
+    "rule": "Repaso de todos los puntos B1.",
+    "exceptions": [],
+    "examples": [
+      "I review every day.",
+      "Practice makes perfect.",
+      "I remember the rules."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Repaso: She ___ finished.",
+        "options": [
+          "has",
+          "have",
+          "is"
+        ],
+        "answer": 0,
+        "why": "has."
+      },
+      {
+        "q": "Repaso: If it rains, we ___ stay.",
+        "options": [
+          "will",
+          "would",
+          "are"
+        ],
+        "answer": 0,
+        "why": "will."
+      },
+      {
+        "q": "Repaso: The book was ___ by Ana.",
+        "options": [
+          "written",
+          "wrote",
+          "writing"
+        ],
+        "answer": 0,
+        "why": "written."
+      },
+      {
+        "q": "Repaso: He said he ___ tired.",
+        "options": [
+          "was",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "was."
+      },
+      {
+        "q": "Repaso: I wish I ___ more time.",
+        "options": [
+          "had",
+          "have",
+          "will have"
+        ],
+        "answer": 0,
+        "why": "had."
+      }
+    ]
+  },
+  {
+    "id": "g0108",
+    "title": "Práctica",
+    "level": "B1",
+    "rule": "Ejercicios combinados.",
+    "exceptions": [],
+    "examples": [
+      "I review every day.",
+      "Practice makes perfect.",
+      "I remember the rules."
+    ],
+    "contrast": [],
+    "exercises": [
+      {
+        "q": "Repaso: She ___ finished.",
+        "options": [
+          "has",
+          "have",
+          "is"
+        ],
+        "answer": 0,
+        "why": "has."
+      },
+      {
+        "q": "Repaso: If it rains, we ___ stay.",
+        "options": [
+          "will",
+          "would",
+          "are"
+        ],
+        "answer": 0,
+        "why": "will."
+      },
+      {
+        "q": "Repaso: The book was ___ by Ana.",
+        "options": [
+          "written",
+          "wrote",
+          "writing"
+        ],
+        "answer": 0,
+        "why": "written."
+      },
+      {
+        "q": "Repaso: He said he ___ tired.",
+        "options": [
+          "was",
+          "is",
+          "are"
+        ],
+        "answer": 0,
+        "why": "was."
+      },
+      {
+        "q": "Repaso: I wish I ___ more time.",
+        "options": [
+          "had",
+          "have",
+          "will have"
+        ],
+        "answer": 0,
+        "why": "had."
+      }
+    ]
+  }
+]
