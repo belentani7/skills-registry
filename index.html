@@ -1,169 +1,87 @@
-<!DOCTYPE html>
-<html lang="es">
+<!doctype html>
+<html lang="es" dir="ltr">
 <head>
-<style>:root { --bg: #090D16; --accent: #00FF9D; --accent2: #FF0055; } body { background-color: var(--bg) !important; color: #f0f0f0 !important; font-family: system-ui, -apple-system, sans-serif; }</style><!-- BELENTANI HYPERGL -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Skills Registry — kit de higiene del ecosistema</title>
-<meta name="description" content="Registro y kit de higiene para repositorios BELENTANI / NOIACORE: hygiene.yml, .gitleaks.toml, .gitignore y reglas de Cursor, listos para copiar en cualquier repo." />
-<meta name="theme-color" content="#ffffff" />
-<meta name="color-scheme" content="light" />
-<style>
-  :root{
-    --paper:#ffffff;
-    --ink:#111111;
-    --dim:#555555;
-    --faint:#949494;
-    --line:#e2e2e2;
-    --mark:#e8442a;
-    --mono:"Cascadia Mono",Consolas,"Courier New",monospace;
-    --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
-    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
-  a{color:inherit}
-  .skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:100}
-  .skip:focus{left:1rem;top:1rem}
-  :focus-visible{outline:2px solid var(--mark);outline-offset:3px}
-  .shell{max-width:1000px;margin:0 auto;padding:0 clamp(20px,4vw,44px)}
-
-  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--ink)}
-  .top .mark{font-family:var(--mono);font-size:.66rem;letter-spacing:.24em;text-transform:uppercase}
-  .top nav{display:flex;gap:22px;font-size:.8rem;color:var(--dim)}
-  .top nav a{text-decoration:none}
-  .top nav a:hover{color:var(--ink)}
-
-  .hero{padding:clamp(48px,9vw,96px) 0 clamp(28px,4vw,44px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.5fr);gap:clamp(16px,4vw,48px);align-items:end}
-  .hero h1{font-size:clamp(2.4rem,6.4vw,4.6rem);line-height:.95;letter-spacing:-.045em;font-weight:800;max-width:14ch}
-  .hero h1 span{color:var(--mark)}
-  .hero p{margin-top:20px;color:var(--dim);max-width:52ch}
-  .hero .n{font-family:var(--mono);font-size:.66rem;color:var(--faint);text-align:right;line-height:2}
-  .hero .n b{display:block;font-family:var(--serif);font-size:2.6rem;color:var(--ink);font-weight:400;line-height:1}
-  @media (max-width:780px){.hero{grid-template-columns:1fr}.hero .n{display:none}}
-
-  .kits{list-style:none;border-top:1px solid var(--ink)}
-  .kit{display:grid;grid-template-columns:2rem minmax(0,1fr) minmax(0,1.4fr);gap:clamp(10px,2vw,28px);align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none}
-  .kit .i{font-family:var(--mono);font-size:.66rem;color:var(--faint)}
-  .kit code{font-family:var(--mono);font-size:.86rem;color:var(--ink)}
-  .kit:hover code,.kit:focus-visible code{color:var(--mark)}
-  .kit p{color:var(--dim);font-size:.88rem}
-  @media (max-width:700px){.kit{grid-template-columns:1.6rem 1fr}.kit p{grid-column:2}}
-
-  section{padding:clamp(26px,4vw,44px) 0}
-  h2{font-family:var(--mono);font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--dim);font-weight:400;border-top:1px solid var(--line);padding-top:12px;margin-bottom:16px}
-
-  .term{border:1px solid var(--ink)}
-  .term .bar{padding:7px 12px;border-bottom:1px solid var(--line);font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--faint)}
-  .term pre{padding:14px 16px;font-family:var(--mono);font-size:.76rem;line-height:1.95;overflow-x:auto}
-  .term pre i{color:var(--faint);font-style:normal}
-  .term pre b{color:var(--mark);font-weight:400}
-
-  .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
-  @media (max-width:720px){.cols{grid-template-columns:1fr}}
-  .cols p{color:var(--dim);font-size:.88rem}
-  .cols p+p{margin-top:8px}
-  .cols strong{color:var(--ink);font-weight:600}
-
-  footer{border-top:1px solid var(--ink);padding:16px 0 32px;font-size:.74rem;color:var(--faint);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px 20px}
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
-</style>
+  <title>Skills Registry — estándar de higiene</title>
+  <meta name="description" content="Kit de higiene para repositorios BELENTANI / NOIACORE: reglas, detección de secretos y configuración listas para aplicar.">
+  <meta name="theme-color" content="#0b0a0c">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Skills Registry — estándar de higiene">
+  <meta property="og:description" content="Cuatro archivos para mantener consistente la higiene de los repositorios del ecosistema.">
+  <meta property="og:type" content="website">
+  <style>
+    :root { color-scheme: dark; --bg:#0b0a0c; --surface:#121114; --surface2:#19171b; --ink:#f3efeb; --muted:#c2b9b5; --quiet:#968d8a; --line:rgba(243,239,235,.14); --red:#ff4b5e; --gold:#efcf82; --cyan:#78dfd3; --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace; --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif; --sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; }
+    *,*::before,*::after{box-sizing:border-box} html{scroll-behavior:smooth;background:var(--bg)} body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased} a{color:inherit} button{font:inherit} :focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+    .skip{position:absolute;z-index:5;top:1rem;left:1rem;padding:.7rem 1rem;transform:translateY(-180%);border-radius:.5rem;background:var(--gold);color:#171316}.skip:focus{transform:translateY(0)}
+    .shell{width:min(1120px,100% - 48px);margin-inline:auto}.topbar{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:2rem;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:.75rem;font:600 .75rem var(--mono);letter-spacing:.12em;text-decoration:none;text-transform:uppercase}.brand-mark{display:grid;width:30px;aspect-ratio:1;place-items:center;border:1px solid var(--red);border-radius:50%;color:var(--red);font:500 1rem var(--serif)}.nav{display:flex;gap:clamp(1rem,3vw,2rem)}.nav a{min-height:44px;display:inline-flex;align-items:center;color:var(--muted);font-size:.78rem;text-decoration:none}.nav a:hover{color:var(--ink)}
+    .hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.55fr);align-items:end;gap:clamp(2rem,7vw,7rem);padding-block:clamp(4.5rem,11vw,8.5rem) clamp(3rem,7vw,5.5rem);overflow:hidden}.hero::after{content:"";position:absolute;right:5%;top:8%;width:clamp(180px,28vw,330px);aspect-ratio:1;border:1px solid rgba(255,75,94,.19);border-radius:50%;box-shadow:0 0 0 24px rgba(255,75,94,.025),0 0 0 60px rgba(255,75,94,.016);pointer-events:none}.hero-copy,.hero-aside{position:relative;z-index:1}.eyebrow{margin:0 0 1.2rem;color:var(--gold);font:600 .67rem var(--mono);letter-spacing:.19em;text-transform:uppercase}.hero h1{max-width:11ch;margin:0;font:400 clamp(3.2rem,8vw,7rem)/.88 var(--serif);letter-spacing:-.05em}.hero h1 span{color:var(--red)}.lead{max-width:58ch;margin:1.5rem 0 0;color:var(--muted);font-size:clamp(1rem,1.5vw,1.15rem)}.hero-aside{justify-self:end;max-width:250px;padding:1rem 0 0 1.25rem;border-left:1px solid var(--red);color:var(--muted);font-size:.82rem}.hero-aside b{display:block;margin-bottom:.55rem;color:var(--ink);font:400 2.2rem/1 var(--serif)}.hero-aside a{display:inline-flex;min-height:44px;align-items:center;margin-top:.8rem;color:var(--gold);font:600 .66rem var(--mono);letter-spacing:.08em;text-decoration:none;text-transform:uppercase}.hero-aside a span{margin-left:.55rem;color:var(--red);font-size:1rem}
+    section{padding-block:1.75rem 3.5rem}.section-head{display:flex;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1.2rem}.section-head h2{margin:0;font:400 clamp(1.7rem,3vw,2.4rem)/1 var(--serif);letter-spacing:-.025em}.section-head p{margin:0;color:var(--quiet);font: .65rem var(--mono);letter-spacing:.1em;text-transform:uppercase}.kits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));list-style:none;margin:0;padding:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}.kit{position:relative;min-height:185px;display:flex;flex-direction:column;padding:1.3rem 1.4rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg);text-decoration:none;transition:background .18s ease}.kit:hover{background:var(--surface)}.kit::before{content:"";position:absolute;top:0;left:0;width:2.3rem;height:2px;background:var(--kit-accent,var(--red));transition:width .2s ease}.kit:hover::before{width:100%}.kit-top{display:flex;align-items:center;justify-content:space-between;gap:1rem}.kit-num{color:var(--quiet);font: .67rem var(--mono)}.kit-label{color:var(--kit-accent,var(--gold));font:600 .62rem var(--mono);letter-spacing:.12em;text-transform:uppercase}.kit code{margin-top:1.8rem;color:var(--ink);font:500 clamp(.9rem,1.7vw,1.05rem) var(--mono);overflow-wrap:anywhere}.kit p{max-width:54ch;margin:.65rem 0 0;color:var(--muted);font-size:.82rem}.kit-arrow{position:absolute;right:1.35rem;bottom:1.25rem;color:var(--kit-accent,var(--red));font-size:1rem}.section-rule{border-top:1px solid var(--line);padding-top:1rem}.usage{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:start}.terminal{overflow:hidden;border:1px solid var(--line);border-radius:.55rem;background:#100f12}.terminal-bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem .9rem;border-bottom:1px solid var(--line);color:var(--muted);font: .62rem var(--mono);letter-spacing:.1em;text-transform:uppercase}.copy{min-height:40px;padding:.35rem .7rem;border:1px solid rgba(239,207,130,.45);border-radius:.35rem;background:transparent;color:var(--gold);cursor:pointer;font:600 .62rem var(--mono);text-transform:uppercase}.copy:hover{background:rgba(239,207,130,.1)}pre{overflow-x:auto;margin:0;padding:1rem;font: .72rem/1.9 var(--mono);color:var(--ink)}pre .comment{color:var(--quiet)}pre .cmd{color:var(--cyan)}.usage-notes{display:grid;gap:1.1rem}.note{padding:0 0 1rem;border-bottom:1px solid var(--line)}.note:last-child{border-bottom:0}.note h3{margin:0 0 .35rem;color:var(--ink);font:500 1.1rem var(--serif)}.note p{margin:0;color:var(--muted);font-size:.83rem}.note a{color:var(--gold);text-underline-offset:3px}
+    .docs{display:flex;flex-wrap:wrap;border-top:1px solid var(--line)}.doc{flex:1 1 220px;min-height:85px;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--muted);text-decoration:none}.doc:hover{background:var(--surface);color:var(--ink)}.doc code{font: .75rem var(--mono);overflow-wrap:anywhere}.doc span{color:var(--red)}.footer{display:flex;justify-content:space-between;gap:1.5rem;padding-block:1.4rem 2.5rem;border-top:1px solid var(--line);color:var(--quiet);font-size:.7rem}.footer p{margin:0}
+    @media(max-width:720px){.shell{width:min(100% - 32px,1120px)}.hero{grid-template-columns:1fr;gap:1.4rem}.hero::after{right:-10%;top:3%}.hero-aside{justify-self:start}.usage{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.nav{gap:.75rem}.nav a{font-size:.68rem}.nav a:last-child{display:none}}
+    @media(max-width:520px){.kits{grid-template-columns:1fr}.kit{min-height:165px}.footer{flex-direction:column;gap:.45rem}.terminal-bar{align-items:flex-start}.hero h1{font-size:clamp(3.3rem,16vw,5rem)}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+  </style>
 </head>
 <body>
-<a class="skip" href="#kit">Ir al kit</a>
-
-<div class="top shell">
-  <span class="mark">Skills Registry</span>
-  <nav aria-label="Principal">
-    <a href="#kit">Kit</a>
-    <a href="#uso">Uso</a>
-    <a href="../belentani-forge/index.html">Forge</a>
-    <a href="../04_plataforma/index.html">Plataforma</a>
-  </nav>
-</div>
-
-<main class="shell">
-  <header class="hero">
-    <div>
-      <p style="font-family:var(--mono);font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mark);margin-bottom:14px">Higiene de repositorios</p>
-      <h1 id="titulo">Cuatro archivos que <span>ordenan</span> un repositorio.</h1>
-      <p>El registro de higiene del ecosistema: qué se ignora, qué se detecta antes de un commit y qué reglas sigue el editor. Se copian tal cual en la raíz de cualquier repositorio.</p>
-    </div>
-    <div class="n" aria-hidden="true"><b>4</b>archivos<br />1 estándar</div>
+  <a class="skip" href="#kit">Ir al kit</a>
+  <header class="topbar shell">
+    <a class="brand" href="index.html" aria-label="Skills Registry, inicio"><span class="brand-mark" aria-hidden="true">S</span><span>Belentani <span style="color:var(--quiet)">/ Skills Registry</span></span></a>
+    <nav class="nav" aria-label="Navegación principal"><a href="#kit">El kit</a><a href="#uso">Aplicación</a><a href="#documentacion">Documentación</a></nav>
   </header>
-
-  <section aria-labelledby="kit-titulo">
-    <h2 id="kit-titulo">El kit</h2>
-    <ul class="kits" id="kit">
-      <li>
-        <a class="kit" href="hygiene.yml">
-          <span class="i">01</span>
-          <code>hygiene.yml</code>
-          <p>Estándar de higiene del repositorio, versión 1: qué se considera limpio y qué se revisa.</p>
-        </a>
-      </li>
-      <li>
-        <a class="kit" href=".gitleaks.toml">
-          <span class="i">02</span>
-          <code>.gitleaks.toml</code>
-          <p>Reglas de detección de secretos para bloquear claves antes del commit.</p>
-        </a>
-      </li>
-      <li>
-        <a class="kit" href=".gitignore">
-          <span class="i">03</span>
-          <code>.gitignore</code>
-          <p>Excluye metadatos del sistema operativo, bytecode de Python y reportes generados.</p>
-        </a>
-      </li>
-      <li>
-        <a class="kit" href=".cursor/rules/hygiene.mdc">
-          <span class="i">04</span>
-          <code>.cursor/rules/hygiene.mdc</code>
-          <p>La misma política en el editor: reglas que el agente aplica mientras trabaja.</p>
-        </a>
-      </li>
-    </ul>
-  </section>
-
-  <section id="uso" aria-labelledby="uso-titulo">
-    <h2 id="uso-titulo">Cómo se aplica</h2>
-    <div class="cols">
-      <div class="term">
-        <div class="bar">PowerShell · copiar desde belentani-forge</div>
-<pre><i># raíz del repositorio de destino</i>
-<b>Copy-Item</b> ..\belentani-forge\hygiene.yml .
-<b>Copy-Item</b> ..\belentani-forge\.gitleaks.toml .
-<b>Copy-Item</b> ..\belentani-forge\.gitignore .
-<b>New-Item</b> -ItemType Directory .cursor\rules -Force
-<b>Copy-Item</b> ..\belentani-forge\.cursor\rules\hygiene.mdc .cursor\rules\</pre>
+  <main class="shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Higiene de repositorios · estándar compartido</p>
+        <h1>Cuatro archivos. <span>Un repositorio</span> más claro.</h1>
+        <p class="lead">Reglas prácticas para decidir qué entra en Git, detectar secretos antes de un commit y mantener la política del proyecto visible mientras se trabaja.</p>
       </div>
-      <div>
-        <p><strong>No contiene secretos.</strong> Todas las reglas de gitleaks están pensadas para detectar claves expuestas en otros repositorios del ecosistema y frenarlas antes del commit.</p>
-        <p><strong>El origen es Forge.</strong> El README indica copiar los archivos desde <a href="../belentani-forge/index.html" style="color:var(--mark)">belentani-forge</a> para mantener una sola versión canónica.</p>
-        <p><strong>Idiomas.</strong> Documentación en portugués, español, inglés y catalán; los nombres de archivo y las claves se mantienen en su forma original.</p>
+      <aside class="hero-aside"><b>4 / 1</b>Cuatro archivos de configuración. Un estándar para aplicar en la raíz de cada repositorio.<br><a href="#kit">Ver los archivos <span aria-hidden="true">↓</span></a></aside>
+    </header>
+    <section id="kit" aria-labelledby="kit-title">
+      <div class="section-head"><h2 id="kit-title">El kit</h2><p>Archivos listos para revisar y aplicar</p></div>
+      <ul class="kits">
+        <li><a class="kit" href="hygiene.yml" style="--kit-accent:var(--gold)"><span class="kit-top"><span class="kit-num">01</span><span class="kit-label">Política</span></span><code>hygiene.yml</code><p>Define qué significa mantener limpio el repositorio y qué se verifica.</p><span class="kit-arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="kit" href=".gitleaks.toml" style="--kit-accent:var(--red)"><span class="kit-top"><span class="kit-num">02</span><span class="kit-label">Seguridad</span></span><code>.gitleaks.toml</code><p>Reglas para encontrar credenciales expuestas antes de que lleguen al historial.</p><span class="kit-arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="kit" href=".gitignore" style="--kit-accent:var(--cyan)"><span class="kit-top"><span class="kit-num">03</span><span class="kit-label">Control de versiones</span></span><code>.gitignore</code><p>Excluye metadatos locales, bytecode y reportes generados del control de versiones.</p><span class="kit-arrow" aria-hidden="true">↗</span></a></li>
+        <li><a class="kit" href=".cursor/rules/hygiene.mdc" style="--kit-accent:var(--gold)"><span class="kit-top"><span class="kit-num">04</span><span class="kit-label">Asistencia de código</span></span><code>.cursor/rules/hygiene.mdc</code><p>Hace que la política también esté presente en el flujo de trabajo del editor.</p><span class="kit-arrow" aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+    <section id="uso" aria-labelledby="uso-title">
+      <div class="section-head"><h2 id="uso-title">Cómo aplicarlo</h2><p>PowerShell · desde el repositorio destino</p></div>
+      <div class="usage">
+        <div class="terminal"><div class="terminal-bar"><span>Copiar desde belentani-forge</span><button class="copy" id="copy" type="button">Copiar comandos</button></div><pre id="commands"><span class="comment"># Raíz del repositorio de destino</span>
+<span class="cmd">Copy-Item</span> ..\belentani-forge\hygiene.yml .
+<span class="cmd">Copy-Item</span> ..\belentani-forge\.gitleaks.toml .
+<span class="cmd">Copy-Item</span> ..\belentani-forge\.gitignore .
+<span class="cmd">New-Item</span> -ItemType Directory .cursor\rules -Force
+<span class="cmd">Copy-Item</span> ..\belentani-forge\.cursor\rules\hygiene.mdc .cursor\rules\</pre></div>
+        <div class="usage-notes">
+          <article class="note"><h3>El origen es Forge</h3><p>El README señala <a href="../belentani-forge/index.html">belentani-forge</a> como fuente canónica para mantener una sola versión de las reglas.</p></article>
+          <article class="note"><h3>Sin secretos incluidos</h3><p>Las reglas describen cómo detectar valores sensibles; no incluyen credenciales ni valores de ejemplo reales.</p></article>
+          <article class="note"><h3>Claves intactas, docs multilingües</h3><p>La documentación puede estar en varios idiomas; nombres de archivos y claves de configuración permanecen sin traducir.</p></article>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <section aria-labelledby="arch-titulo">
-    <h2 id="arch-titulo">Documentación</h2>
-    <ul class="kits">
-      <li><a class="kit" href="README.md"><span class="i">·</span><code>README.md</code><p>Qué es el registro, su estructura y el uso previsto.</p></a></li>
-      <li><a class="kit" href="AGENTS.md"><span class="i">·</span><code>AGENTS.md</code><p>Contexto para agentes de código en este repositorio.</p></a></li>
-      <li><a class="kit" href=".env.example"><span class="i">·</span><code>.env.example</code><p>Variables previstas, sin valores.</p></a></li>
-    </ul>
-  </section>
-</main>
-
-<footer class="shell">
-  <span>© 2026 Pedro Marcos Santos Belentani · MIT</span>
-  <span>Skills Registry · higiene v1</span>
-</footer>
-  <script type="module" data-genesis-runtime src="./genesis/runtime.mjs"></script>
-
-<div style="position:fixed;bottom:20px;right:20px;background:#090D16;border:1px solid #00FF9D;color:#f0f0f0;padding:12px 18px;border-radius:12px;font-family:system-ui,sans-serif;z-index:99999;box-shadow:0 8px 32px rgba(0,255,157,0.2);display:flex;align-items:center;gap:12px;"><div style="width:10px;height:10px;background:#00FF9D;border-radius:50%;box-shadow:0 0 10px #00FF9D;"></div><span style="font-size:13px;font-weight:600;">BELENTANI MAX+ | Tutor IA & Terminal</span></div>
+    </section>
+    <section id="documentacion" aria-labelledby="docs-title">
+      <div class="section-head"><h2 id="docs-title">Documentación</h2><p>Contexto y configuración del proyecto</p></div>
+      <div class="docs"><a class="doc" href="README.md"><code>README.md</code><span aria-hidden="true">↗</span></a><a class="doc" href="AGENTS.md"><code>AGENTS.md</code><span aria-hidden="true">↗</span></a><a class="doc" href="hygiene.yml"><code>hygiene.yml</code><span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer class="footer shell"><p>© 2026 Pedro Marcos Santos Belentani · MIT</p><p>Skills Registry · higiene v1</p></footer>
+  <script>
+    const copyButton = document.getElementById('copy');
+    copyButton.addEventListener('click', async () => {
+      const commands = document.getElementById('commands').innerText.trim();
+      try {
+        await navigator.clipboard.writeText(commands);
+        copyButton.textContent = 'Copiado';
+      } catch {
+        copyButton.textContent = 'No se pudo copiar';
+      }
+      window.setTimeout(() => { copyButton.textContent = 'Copiar comandos'; }, 2200);
+    });
+  </script>
 </body>
 </html>
