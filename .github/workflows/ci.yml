@@ -1,15 +1,34 @@
+name: CI
+on: [push, pull_request]
 permissions:
   contents: read
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
-
-name: CI
-on: [push]
 jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - run: echo "CI placeholder"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Registry contract
+        run: python -m unittest discover -v
+      - name: Reproducible dependency install
+        run: npm ci --ignore-scripts
+      - name: TypeScript validation
+        run: npm run typecheck
+      - name: CLI functional and security regressions
+        run: npm test
+      - name: Build and verify actual registry
+        run: |
+          npm run build
+          node dist/index.js --version
+          SKILLS_REGISTRY_FILE=registry.json node dist/index.js info repo-hygiene
+          SKILLS_REGISTRY_FILE=registry.json node dist/index.js search offline
