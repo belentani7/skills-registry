@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "updated": "2026-11-16",
-  "count": 1,
+  "updated": "2026-12-21",
+  "count": 2,
   "skills": [
     {
       "name": "meta-skill",
@@ -11,7 +11,30 @@
       "license": "MIT",
       "source": "https://github.com/belentani7/meta-skill/blob/main/meta-skill/SKILL.md",
       "repository": "https://github.com/belentani7/meta-skill",
-      "tags": ["routing", "model-selection", "token-budget", "offline", "zero-dependencies"]
+      "tags": [
+        "routing",
+        "model-selection",
+        "token-budget",
+        "offline",
+        "zero-dependencies"
+      ]
+    },
+    {
+      "name": "repo-hygiene",
+      "version": "1.0.0",
+      "category": "Repository Maintenance",
+      "description": "Offline checklist for safe Git inventory, branch recovery, private-to-public consolidation and verification of canonical main without destructive actions.",
+      "license": "MIT",
+      "source": "https://github.com/belentani7/skills-registry/blob/main/skills/repo-hygiene/SKILL.md",
+      "repository": "https://github.com/belentani7/skills-registry",
+      "tags": [
+        "git",
+        "audit",
+        "consolidation",
+        "security",
+        "offline",
+        "non-destructive"
+      ]
     }
   ]
 }
