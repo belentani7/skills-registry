@@ -34,6 +34,22 @@ class RegistryTests(unittest.TestCase):
                     self.assertEqual(url.hostname, "github.com")
                     self.assertIsNone(url.username)
 
+    def test_schema_category_and_source_contract(self):
+        self.assertRegex(self.registry["schema_version"], r"^\d+\.\d+\.\d+$")
+        self.assertGreater(len(self.skills), 0)
+        for skill in self.skills:
+            with self.subTest(skill=skill["name"]):
+                self.assertRegex(skill["name"], r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+                self.assertIsInstance(skill["category"], str)
+                self.assertTrue(skill["category"].strip())
+                repository, source = map(urlparse, (skill["repository"], skill["source"]))
+                for url in (repository, source):
+                    self.assertEqual(url.scheme, "https")
+                    self.assertEqual(url.netloc, "github.com")
+                    self.assertFalse(url.query or url.fragment)
+                self.assertTrue(source.path.startswith(repository.path.rstrip("/") + "/blob/"))
+                self.assertTrue(source.path.endswith("/SKILL.md"))
+
     def test_local_skill_documents(self):
         local = [skill for skill in self.skills if skill["source"].startswith(PREFIX)]
         self.assertTrue(local)
